@@ -1,0 +1,257 @@
+{
+ "schema": "rebaseguard.p5x.final_archival_closure.commit_ledger.v1",
+ "classification": "FINAL_ARCHIVAL_CLOSURE_RECORD",
+ "merge_base": "0000000000000000000000000000000000000000",
+ "head": "0000000000000000000000000000000000000000",
+ "checkpoint_k": "0000000000000000000000000000000000000000",
+ "production_result": "0000000000000000000000000000000000000000",
+ "commits_total": 35,
+ "commits": [
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "P5X Checkpoint A: pre-result temporal anchor for the Level-4 successor campaign on global nonlinear dynamics",
+   "phase": "Checkpoint A",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "record the P5X Checkpoint A anchor hash",
+   "phase": "Checkpoint A (hash record)",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "P5X Checkpoint B: human proofs complete, single-cell certified stop-gate FAILS",
+   "phase": "Checkpoint B result",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "Checkpoint B - R-A pre-result certified-method repair anchor",
+   "phase": "Checkpoint B (R-A' anchor)",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "R-A result checkpoint: repaired certified method PASSES the stop-gate",
+   "phase": "R-A'",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "Checkpoint C - P5X compute optimization R1 pre-result anchor",
+   "phase": "Checkpoint C (R1 anchor)",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-02",
+   "subject": "R1 benchmark result: drift-explicit resolvent reduction PASSES, 5.29x CPU speedup",
+   "phase": "R1",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint D - P5X compute optimization R2 pre-result anchor",
+   "phase": "Checkpoint D (R2 anchor)",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R2 benchmark result: 14.45x on CUSUM, but the campaign bottleneck is SR",
+   "phase": "R2",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint E - P5X R3 SR symbolic feasibility pre-result anchor",
+   "phase": "Checkpoint E (R3 anchor)",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R3 result: SR local symbolic architecture is sound but fails the cost gate",
+   "phase": "R3",
+   "branch": "origin/main"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint F - P5X R4 xi-reformulation pre-result anchor",
+   "phase": "Checkpoint F (R4 anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R4 result: the xi reformulation ELIMINATES the z-panel bottleneck (1255x), but the gate FAILS on conditioning",
+   "phase": "R4",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint G - P5X R5 scaled-tail pre-result anchor",
+   "phase": "Checkpoint G (R5 anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R5 result: the tail-scaled repair works (amp 2.14e17 -> 1.00e2) but the FROZEN GATE FAILS on the erfcx evaluator",
+   "phase": "R5",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint H - P5X R6 minimal-evaluator pre-result anchor",
+   "phase": "Checkpoint H (R6 anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R6 result: GATE PASS - the conditioning blocker is CLOSED (amp 2.14e17 -> 1.00e2)",
+   "phase": "R6",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint I - SR full-cell prototype pre-result anchor",
+   "phase": "Checkpoint I (SR prototype anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "SR full-cell prototype: FAIL on two numerical blockers; tractability and science both established",
+   "phase": "SR prototype",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "SR prototype repair-options audit: refinement alone is ruled out for B2",
+   "phase": "SR repair-options audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R7 pre-freeze audit: B1 one-sided reduction PASSES, B2-b centred residual FAILS",
+   "phase": "R7",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X B2 stable-basis feasibility audit: Bernstein certification is VIABLE (CASE 1)",
+   "phase": "Bernstein (B2) basis audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint J - P5X R8 SR certification pre-result anchor",
+   "phase": "Checkpoint J (R8 anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "R8 result: LOCAL CERTIFICATION GATE PASSES; SR full-cell prototype FAILS on F3/F7",
+   "phase": "R8",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Fix the R8 disclosure test's literal match",
+   "phase": "R8 test-literal fix",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit direct residual oscillation certification",
+   "phase": "direct-residual audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit displacement-correlated derivative certification",
+   "phase": "displacement-correlated audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit tight two-sided SR resolvent bound",
+   "phase": "two-sided resolvent audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit F3 provenance and theorem consumer",
+   "phase": "F3 provenance audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit G3 consumer binding region",
+   "phase": "G3 consumer audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X calibrate G3 successor before freeze",
+   "phase": "G3 pre-freeze calibration",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit far-field SR minus-edge localization",
+   "phase": "far-field edge audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "P5X audit final scientific scope and disposition",
+   "phase": "final scope/disposition audit",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "Checkpoint K - CUSUM global production cover, binding pre-result anchor",
+   "phase": "Checkpoint K (production anchor)",
+   "branch": "p5x-compute-opt-r1"
+  },
+  {
+   "commit": "0000000000000000000000000000000000000000",
+   "date": "2026-09-03",
+   "subject": "CUSUM m=1 global production result: 46/47 cells pass, cell 46 FAILS",
+   "phase": "CUSUM production result",
+   "branch": "p5x-compute-opt-r1"
+  }
+ ],
+ "unmapped_subjects": []
+}
