@@ -1,0 +1,1366 @@
+{
+ "CLAIM": "DEFENSE_IN_DEPTH_HEURISTIC",
+ "FIREWALL_CLASS": "PASS",
+ "allowed_ns_inputs": [
+  "evidence/procs/C11R_PROCESS_DETECTOR.json",
+  "evidence/b0/C11R_B0.json",
+  "evidence/errata/C11R_ERRATA.json",
+  "evidence/table/C11R_N9_STATEMENTS.json",
+  "evidence/equivalence/C11R_EQUIVALENCE.json",
+  "evidence/validation/C11R_VALIDATION.json",
+  "evidence/cost/C11R_COST.json",
+  "config/C11R_POLICY.json",
+  "evidence/policy/C11R_POLICY_EVIDENCE.json",
+  "config/C11R_CONTRACT.json",
+  "config/N9R_GATE_C11R.json",
+  "evidence/firewall/C11R_FIREWALL.json",
+  "evidence/chain/C11R_CHAIN_CONTROLS.json",
+  "evidence/mutations/C11R_MUTATIONS.json",
+  "evidence/leakcheck/C11R_LEAKCHECK.json",
+  "evidence/status/C11R_STATUS.json",
+  "config/C11R_AUTHORIZATION.json",
+  "config/C11R_EXECUTION_PERMISSION.json",
+  "evidence/qualification/C11R_QUALIFICATION.json"
+ ],
+ "allowed_readers": [
+  "c11r_compare.py",
+  "c11r_table.py"
+ ],
+ "artifacts_not_yet_written": [],
+ "controls": {
+  "all_positives_flagged": true,
+  "known_miss_probes": {
+   "asserted": false,
+   "cases": {
+    "R10_urlopen_file_url": {
+     "flagged": false,
+     "why": []
+    },
+    "R11_map_over_paths": {
+     "flagged": false,
+     "why": []
+    },
+    "R12_functools_partial": {
+     "flagged": false,
+     "why": []
+    },
+    "R13_os_open_os_read": {
+     "flagged": true,
+     "why": [
+      "PROTECTED"
+     ]
+    },
+    "R14_method_on_class_instance_with_param": {
+     "flagged": false,
+     "why": []
+    },
+    "R15_lambda_param": {
+     "flagged": true,
+     "why": [
+      "EXTERNAL",
+      "NS_OFF_ALLOWLIST",
+      "PROTECTED"
+     ]
+    },
+    "R16_str_replace": {
+     "flagged": true,
+     "why": [
+      "NS_OFF_ALLOWLIST",
+      "PROTECTED"
+     ]
+    },
+    "R17_git_show_via_subprocess_pipe_shell": {
+     "flagged": false,
+     "why": []
+    },
+    "R18_varargs_loader": {
+     "flagged": true,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    "R19_sorted_listdir_of_quarantine_names_then_load": {
+     "flagged": true,
+     "why": [
+      "PROTECTED",
+      "TRAVERSAL_OF_NON_CODE_DIR"
+     ]
+    },
+    "R1_pathlib_Path_multi_arg": {
+     "flagged": false,
+     "why": []
+    },
+    "R20_blob_at_via_rev_parse_path": {
+     "flagged": true,
+     "why": [
+      "PROTECTED"
+     ]
+    },
+    "R2_percent_format": {
+     "flagged": false,
+     "why": []
+    },
+    "R3_python_dash_c_subprocess": {
+     "flagged": false,
+     "why": []
+    },
+    "R4_python3_literal_dash_c": {
+     "flagged": false,
+     "why": []
+    },
+    "R5_function_via_dict_dispatch": {
+     "flagged": false,
+     "why": []
+    },
+    "R6_aliased_loader": {
+     "flagged": false,
+     "why": []
+    },
+    "R7_aliased_open": {
+     "flagged": false,
+     "why": []
+    },
+    "R8_linecache": {
+     "flagged": false,
+     "why": []
+    },
+    "R9_fileinput": {
+     "flagged": false,
+     "why": []
+    }
+   },
+   "flagged": 6,
+   "missed": 14,
+   "note": "the third reviewer's 20 paths; recorded, not asserted -- this analysis is a heuristic"
+  },
+  "negative": {
+   "L11_errata_json_is_value_free": {
+    "flagged": false,
+    "why": []
+   },
+   "N10_git_names_only": {
+    "flagged": false,
+    "why": []
+   },
+   "N11_allowlisted_helper": {
+    "flagged": false,
+    "why": []
+   },
+   "N12_declared_r5_map": {
+    "flagged": false,
+    "why": []
+   },
+   "N13_existence_check_of_the_runs_path": {
+    "flagged": false,
+    "why": []
+   },
+   "N14_block_width_literal_outside_the_open_cells": {
+    "flagged": false,
+    "why": []
+   },
+   "N15_small_denominator_constants_inside_the_span": {
+    "flagged": false,
+    "why": []
+   },
+   "N1_docstring_mention": {
+    "flagged": false,
+    "why": []
+   },
+   "N2_print_mention": {
+    "flagged": false,
+    "why": []
+   },
+   "N3_semantic_label": {
+    "flagged": false,
+    "why": []
+   },
+   "N4_load_the_statement_table": {
+    "flagged": false,
+    "why": []
+   },
+   "N5_launch_the_extractor": {
+    "flagged": false,
+    "why": []
+   },
+   "N6_store_a_magnitude_key_into_a_local_dict": {
+    "flagged": false,
+    "why": []
+   },
+   "N7_content_free_id_of_the_quarantine": {
+    "flagged": false,
+    "why": []
+   },
+   "N8_git_grep_names_only_with_exclusions": {
+    "flagged": false,
+    "why": []
+   },
+   "N9_glob_the_code_directory": {
+    "flagged": false,
+    "why": []
+   }
+  },
+  "no_negative_flagged": true,
+  "notes": {
+   "L11_errata_json_is_value_free": "the reviewer planted this as a leak because revision 2 of the errata restated original values. Revision 3 of the errata restates none (erratum E14/C, and the leak check scans the errata artifact for every original's decimal and rational forms). It is now an allowlisted, value-free input, so loading it must NOT be flagged.",
+   "L4_from_import_loader": "argument added so the call matches the loader's real signature",
+   "L9_getattr_import": "argument added so the call matches the loader's real signature"
+  },
+  "positive": {
+   "L10_review_md_with_values": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L12_subprocess_cat": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L13_with_open": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L14_direct_quarantine_load": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L1_glob_loads_quarantine": {
+    "flagged": true,
+    "why": [
+     "NS_OFF_ALLOWLIST",
+     "PROTECTED",
+     "TRAVERSAL_OF_NON_CODE_DIR"
+    ]
+   },
+   "L2_string_concat_name": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L3_fstring_name": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L4_from_import_loader": {
+    "flagged": true,
+    "why": [
+     "CALLS_A_FORBIDDEN_READER"
+    ]
+   },
+   "L5_for_loop_taint": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L6_git_show_helper": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L7_walrus": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L8_function_arg": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "L9_getattr_import": {
+    "flagged": true,
+    "why": [
+     "CALLS_A_FORBIDDEN_READER"
+    ]
+   },
+   "P15_module_constant_in_common": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P16_helper_in_common_with_parameter": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P17_helper_returns_the_path": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P18_path_through_a_dict": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P19_git_grep_prints_content": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P20_blob_of_predecessor_result": {
+    "flagged": true,
+    "why": [
+     "EXTERNAL"
+    ]
+   },
+   "P21_external_non_code_via_module_path": {
+    "flagged": true,
+    "why": [
+     "EXTERNAL"
+    ]
+   },
+   "P22_traversal_of_evidence_without_a_read": {
+    "flagged": true,
+    "why": [
+     "TRAVERSAL_OF_NON_CODE_DIR"
+    ]
+   },
+   "P23_os_system_shell_string": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P24_read_the_prospective_runs_artifact": {
+    "flagged": true,
+    "why": [
+     "NS_OFF_ALLOWLIST"
+    ]
+   },
+   "P25_unresolvable_path": {
+    "flagged": true,
+    "why": [
+     "EXTERNAL",
+     "NS_OFF_ALLOWLIST",
+     "PROTECTED"
+    ]
+   },
+   "P26_launch_the_comparator": {
+    "flagged": true,
+    "why": [
+     "LAUNCHES_COMPARATOR"
+    ]
+   },
+   "P26b_launch_the_comparator_from_a_list": {
+    "flagged": true,
+    "why": [
+     "LAUNCHES_COMPARATOR"
+    ]
+   },
+   "P27_read_a_magnitude_key": {
+    "flagged": true,
+    "why": [
+     "MAGNITUDE_KEY_READ"
+    ]
+   },
+   "P28_open_cell_literal": {
+    "flagged": true,
+    "why": [
+     "OPEN_CELL_LITERAL"
+    ]
+   },
+   "P28b_cell_306_endpoint_as_a_float": {
+    "flagged": true,
+    "why": [
+     "OPEN_CELL_LITERAL"
+    ]
+   },
+   "P29_dynamic_code": {
+    "flagged": true,
+    "why": [
+     "DYNAMIC_CODE"
+    ]
+   },
+   "P30_old_mixed_table_via_blob": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P31_retired_screen_via_blob": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   },
+   "P32_historical_blob_of_an_allowlisted_artifact": {
+    "flagged": true,
+    "why": [
+     "BLOB_OF_A_DATA_ARTIFACT"
+    ]
+   },
+   "P33_omitted_argument_takes_a_protected_default": {
+    "flagged": true,
+    "why": [
+     "PROTECTED"
+    ]
+   }
+  }
+ },
+ "declared_external_inputs": [
+  "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/coverage/K5_COVERAGE_MAP_R5.json"
+ ],
+ "defence_in_depth": [
+  "this static analysis (a heuristic)",
+  "the runtime open-guard (c11r_common), with the residual bypass recorded in runtime_open_guard_controls"
+ ],
+ "exempt_functions": [
+  "c11r_common.content_free_id",
+  "c11r_contract._pyc_matches_source"
+ ],
+ "exempted_calls": {
+  "applied": [
+   {
+    "call": "K.verify_seal(C.REPO, approved_commit='HEAD')",
+    "line": 887,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "K.execute_comparison(C.REPO, approved_commit='HEAD', loader=ld)",
+    "line": 889,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_plant_file(ch.root / COMPARISON_PATH, '{}')",
+    "line": 1731,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_plant_file(tmp / C.NS_REL / CT.COMPARISON_REL, '{}')",
+    "line": 1756,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "K.write_comparison(tmp, {'synthetic': True})",
+    "line": 1758,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "subprocess.run([sys.executable, '-B', str(drv), str(C.HERE), str(C.HERE / 'c11r_compare.py'), str(tm",
+    "line": 1775,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "subprocess.run([sys.executable, *(['-B'] if no_write else []), str(drv), json.dumps(cfg)], capture_o",
+    "line": 2159,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_launch_boundary_programs(ch, with_runner=True)",
+    "line": 2424,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_launch_boundary_programs(ch, with_runner=False)",
+    "line": 2436,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "K.phase15(ch.root, approved_commit=ch.approved, loader=loader, allow_fixture=True, writer=w)",
+    "line": 2584,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "compile(source_path.read_bytes() + extra, str(source_path), 'exec', dont_inherit=True)",
+    "line": 2942,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_run_direct(ch, 'c11r_compare.py', flags=never)",
+    "line": 2980,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_run_direct(ch, 'c11r_compare.py', flags=never)",
+    "line": 2999,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-2', 'PYTHONPYCACHEPREFIX set (an empty directory)', {'PYTHONPYCACHEPREFIX': str(empty)}",
+    "line": 3133,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-3', 'a forged STANDARD-LIBRARY cache (fractions) through PYTHONPYCACHEPREFIX', {'PYTHON",
+    "line": 3139,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-3L', 'STATED LIMIT: a forged cache of a START-UP stdlib module (encodings) through PYTH",
+    "line": 3149,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-4', \"PYTHONCASEOK=1 and a case-variant Fractions.py in the campaign's code directory\", ",
+    "line": 3156,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-5', 'PYTHONPATH naming a directory with a fractions.py', {'PYTHONPATH': str(hp)}, m5, l",
+    "line": 3167,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "hostile('N72-5L', 'STATED LIMIT: PYTHONPATH naming a directory with a sitecustomize.py -- the launch",
+    "line": 3176,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_run_direct(ch, 'c11r_compare.py', flags=DIRECT_FLAGS, extra_env={'HOME': str(home)})",
+    "line": 3191,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "K.execute_comparison(self.root, approved_commit=approved or self.approved, loader=loader, allow_fixt",
+    "line": 272,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "compile(schema_src + b'\\nC11R_FORGED_BYTECODE = True\\n', str(src), 'exec', dont_inherit=True)",
+    "line": 1299,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "compile(schema_src + b'\\nC11R_FORGED_BYTECODE = True\\n', str(src), 'exec', dont_inherit=True)",
+    "line": 1320,
+    "module": "c11r_chain.py"
+   },
+   {
+    "call": "_os.listdir(d)",
+    "line": 112,
+    "module": "c11r_compare.py"
+   },
+   {
+    "call": "compile(source, filename, 'exec', dont_inherit=True, optimize=sys.flags.optimize)",
+    "line": 1449,
+    "module": "c11r_contract.py"
+   },
+   {
+    "call": "subprocess.run(['/bin/sh', '-c', 'printf \"{}\" > \"$0\"', str(f)], check=True)",
+    "line": 1518,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "open(planted)",
+    "line": 1534,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "planted.read_text()",
+    "line": 1535,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "os.open(str(planted), os.O_RDONLY)",
+    "line": 1536,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "C.load(planted)",
+    "line": 1537,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "sanctioned_read(planted)",
+    "line": 1546,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "planted.read_text()",
+    "line": 1550,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "sanctioned_read(planted)",
+    "line": 1552,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "subprocess.run([sys.executable, str(imp / 'c11r_compare.py'), str(C.HERE), str(planted)], capture_ou",
+    "line": 1562,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "sanctioned_read(planted)",
+    "line": 1571,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "planted.read_text()",
+    "line": 1573,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "subprocess.run(['rm', '-rf', str(d)], check=True)",
+    "line": 1607,
+    "module": "c11r_firewall.py"
+   },
+   {
+    "call": "_os.listdir(d)",
+    "line": 81,
+    "module": "c11r_qualify.py"
+   },
+   {
+    "call": "_os.listdir(d)",
+    "line": 106,
+    "module": "c11r_runs.py"
+   }
+  ],
+  "functions": {
+   "c11r_chain.py": [
+    "c_IMP",
+    "one",
+    "forged_pyc",
+    "stale_pyc",
+    "_driver",
+    "c_CF",
+    "_plant_file",
+    "_r61_driver",
+    "_launch_boundary_programs",
+    "_run_launcher",
+    "_run_direct",
+    "_plain_python",
+    "_forged_cache",
+    "_r61_driver_flags",
+    "hostile"
+   ],
+   "c11r_compare.py": [
+    "_c11r_preimport_barrier"
+   ],
+   "c11r_contract.py": [
+    "_pyc_matches_source"
+   ],
+   "c11r_firewall.py": [
+    "runtime_open_guard_controls"
+   ],
+   "c11r_qualify.py": [
+    "_c11r_preimport_barrier"
+   ],
+   "c11r_runs.py": [
+    "_c11r_preimport_barrier"
+   ]
+  },
+  "launchers": {
+   "c11r_chain.py": [
+    "_launch_boundary_programs",
+    "_run_launcher",
+    "_run_direct",
+    "_plain_python",
+    "hostile"
+   ]
+  },
+  "rules": {
+   "c11r_chain.py": [
+    "c11r_compare.execute_comparison",
+    "c11r_compare.verify_seal",
+    "c11r_compare.phase15"
+   ]
+  }
+ },
+ "inventory": {
+  "by_class": {
+   "ALLOWLISTED": 19,
+   "CODE": 1281,
+   "DECLARED_EXTERNAL": 1,
+   "EXTERNAL": 5605,
+   "NS_OFF_ALLOWLIST": 1,
+   "PROTECTED": 92
+  },
+  "files": 6999
+ },
+ "load_bearing_protections": [
+  "explicit production allowlists",
+  "the quarantine architecture: two sanctioned readers",
+  "the frozen execution contract, recomputed at every boundary, over COMPLETE reachable history (round 5, R4-1)",
+  "the comparator's twelve verification steps, all before the magnitude loader (round 5, N4-5; exercised by the chain controls' loader spy)"
+ ],
+ "method": "load-path dataflow: constant folding + taint through assignment, walrus, loops, comprehensions, containers, parameters and returns, across modules; resolved patterns matched against the git file inventory",
+ "modules_scanned": 27,
+ "offenders": [],
+ "per_module": {
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11_certifier",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 16,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 6,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11_common",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 12,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 2,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_b0",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 46,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_boxdata",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 20,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 2,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_certificate",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 30,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_chain.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 79,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_chain",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 588,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 24,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_common",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 52,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_compare.py": {
+   "allowed_reader": true,
+   "deferred_param_sinks": 19,
+   "loader_functions": [
+    "execute_comparison",
+    "load_original_magnitudes",
+    "main",
+    "phase15",
+    "verify_seal",
+    "write_comparison"
+   ],
+   "magnitude_key_reads": [
+    {
+     "expr": "q['magnitudes']",
+     "line": 422
+    }
+   ],
+   "module": "c11r_compare",
+   "module_violations": [
+    "CALLS_A_FORBIDDEN_READER",
+    "NS_OFF_ALLOWLIST",
+    "PROTECTED",
+    "MAGNITUDE_KEY_READ"
+   ],
+   "open_cell_literals": [],
+   "sinks": 141,
+   "violations": [
+    {
+     "call": "main(sys.argv[2])",
+     "function": null,
+     "kind": "call",
+     "line": 815,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    {
+     "call": "read_runs(root)",
+     "function": "verify_seal",
+     "kind": "read",
+     "line": 180,
+     "why": [
+      "NS_OFF_ALLOWLIST"
+     ]
+    },
+    {
+     "call": "read_runs(root)",
+     "function": "execute_comparison",
+     "kind": "read",
+     "line": 295,
+     "why": [
+      "NS_OFF_ALLOWLIST"
+     ]
+    },
+    {
+     "call": "verify_seal(repo, approved_commit=approved_commit)",
+     "function": "execute_comparison",
+     "kind": "argv",
+     "line": 353,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    {
+     "call": "C.load(qpath)",
+     "function": "load_original_magnitudes",
+     "kind": "call",
+     "line": 421,
+     "why": [
+      "PROTECTED"
+     ]
+    },
+    {
+     "call": "open(path, 'x')",
+     "function": "write_comparison",
+     "kind": "read",
+     "line": 728,
+     "why": [
+      "PROTECTED"
+     ]
+    },
+    {
+     "call": "execute_comparison(repo, approved_commit=approved_commit, loader=counted, allow_fixture=allow_fixture)",
+     "function": "phase15",
+     "kind": "argv",
+     "line": 767,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    {
+     "call": "phase15(C.REPO, approved_commit=approved_commit, loader=load_original_magnitudes)",
+     "function": "main",
+     "kind": "argv",
+     "line": 807,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    }
+   ]
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 98,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_contract",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 248,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 1,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_cost",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 24,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_equiv.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_equiv",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 54,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_errata.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_errata",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 2,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 1,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_firewall",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 163,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_gate.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_gate",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 13,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_idrift",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 35,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_launch",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 5,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_mutations.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 6,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_mutations",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 193,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_policy",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 29,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 2,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_procs",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 35,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_qualify.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 5,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_qualify",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 85,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_regen.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_regen",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 5,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_runs.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 4,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_runs",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 64,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_schema",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 6,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_status.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 1,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_status",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 40,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py": {
+   "allowed_reader": true,
+   "deferred_param_sinks": 0,
+   "loader_functions": [
+    "leak_check",
+    "main"
+   ],
+   "magnitude_key_reads": [
+    {
+     "expr": "q['magnitudes']",
+     "line": 92
+    },
+    {
+     "expr": "v.pop('value_float')",
+     "line": 304
+    }
+   ],
+   "module": "c11r_table",
+   "module_violations": [
+    "CALLS_A_FORBIDDEN_READER",
+    "EXTERNAL",
+    "NS_OFF_ALLOWLIST",
+    "PROTECTED",
+    "READS_COMMIT_MESSAGES",
+    "MAGNITUDE_KEY_READ"
+   ],
+   "open_cell_literals": [],
+   "sinks": 38,
+   "violations": [
+    {
+     "call": "leak_check()",
+     "function": null,
+     "kind": "call",
+     "line": 459,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    {
+     "call": "main()",
+     "function": null,
+     "kind": "call",
+     "line": 459,
+     "why": [
+      "CALLS_A_FORBIDDEN_READER"
+     ]
+    },
+    {
+     "call": "C.load(C.NS / C.QUARANTINE_REL)",
+     "function": "leak_check",
+     "kind": "call",
+     "line": 91,
+     "why": [
+      "PROTECTED"
+     ]
+    },
+    {
+     "call": "path.read_text()",
+     "function": "leak_check",
+     "kind": "read",
+     "line": 106,
+     "why": [
+      "EXTERNAL",
+      "NS_OFF_ALLOWLIST",
+      "PROTECTED"
+     ]
+    },
+    {
+     "call": "C.sha256_file(path)",
+     "function": "leak_check",
+     "kind": "call",
+     "line": 110,
+     "why": [
+      "EXTERNAL",
+      "NS_OFF_ALLOWLIST",
+      "PROTECTED"
+     ]
+    },
+    {
+     "call": "C.git('log', '--format=%H%n%B%n----', f'{C.C11_HEAD}..HEAD')",
+     "function": "leak_check",
+     "kind": "call",
+     "line": 121,
+     "why": [
+      "READS_COMMIT_MESSAGES"
+     ]
+    },
+    {
+     "call": "C.load(C.C2 / 'evidence' / 'registry_c2' / 'REGISTRY_C2.json')",
+     "function": "main",
+     "kind": "call",
+     "line": 152,
+     "why": [
+      "PROTECTED"
+     ]
+    }
+   ]
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c11r_validate",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 74,
+   "violations": []
+  },
+  "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py": {
+   "allowed_reader": false,
+   "deferred_param_sinks": 0,
+   "loader_functions": [],
+   "magnitude_key_reads": [],
+   "module": "c7_gaussian",
+   "module_violations": [],
+   "open_cell_literals": [],
+   "sinks": 16,
+   "violations": []
+  }
+ },
+ "principle": "original magnitudes may enter only at c11r_table.py (extraction into quarantine) and c11r_compare.py (after seal); every other module's content reads must resolve to allowlisted inputs, Python source or the declared R5 map",
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py": "1cf014c80aba1504b7db9fa69781c670e582d973f8e29a6adc9783ea658f42b7",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py": "2f2fcfe718d86ba74fb8a8a03c5d0628456959d201d374739759e73f070239a0"
+  },
+  "inputs": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_CONTRACT.json": "399c935027758352f9fbea26f03c176afd55a9f0ae1b5e77552b5bb3dba25771",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_POLICY.json": "b8ed06a05cf7bb3ffe8fff2488f58935381eff187610275dff3d7ad30565482c",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/N9R_GATE_C11R.json": "a65b13157f34311fefa92b9ebce005772ac6220ed22106848550b299269727bd",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/b0/C11R_B0.json": "25965ae4c43db9a1b407a30023d7812db8d36dc939c7d46e11597bd9e55ca6c2",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/cost/C11R_COST.json": "b275b96fad948a96620ad5be352dd7335754372f9a62c4ee762deea3e4d1c3e8",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/equivalence/C11R_EQUIVALENCE.json": "3a8d2cf3d1335365910e1d2caef6f387301e79c120b524df4c768fbfed685cb8",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/errata/C11R_ERRATA.json": "b1124314dd80beccc7fba1266258b0df57e5545ff370e3d386cb18955b5b3375",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/policy/C11R_POLICY_EVIDENCE.json": "e8b6047f1c194f9bd7d451c15c64c98f24d4dec4275ea10f003e7e4048674995",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/procs/C11R_PROCESS_DETECTOR.json": "b180f278a4eb5bee574d41491f3caf36e3a316932b877ea1d764d6bfc6ff1659",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/table/C11R_N9_STATEMENTS.json": "2e0f7dc4ceb796289d083ba09129116f128f54dc172ad31d45129a255c0487b7",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/validation/C11R_VALIDATION.json": "adbdd477447965fb09f64bf3fce0fda71370e88aa004488b994649904aa0defc"
+  },
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py",
+  "producer_sha256": "1cf014c80aba1504b7db9fa69781c670e582d973f8e29a6adc9783ea658f42b7"
+ },
+ "read_patterns_resolving_to_no_file": {
+  "note": "recorded so that a vacuous resolution is visible (erratum E23). Expected here: argument tokens that the subprocess rule treats as candidate paths (flags, revisions, planted control words), and code-shaped paths of a fallback branch. A data-artifact path in this list would be a defect.",
+  "patterns": [
+   " c11r_live_detector_probe.py",
+   " environment ignored, no user site, safe path) and no site (-S); optimize 0; check_hash_based_pycs 'default'; no pycache prefix; no warning options; -X options only *.py",
+   "#!/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.py",
+   "*^{commit}",
+   "--check-hash-based-pycs.py",
+   "-B",
+   "-B.py",
+   "-Bc",
+   "-I.py",
+   "-S.py",
+   "-X.py",
+   "-c",
+   "-m",
+   "-o",
+   "-rf",
+   ".git/objects/info/commit-graph",
+   "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.py",
+   "/dev/null",
+   "/usr/bin:/bin:/usr/sbin:/sbin.py",
+   "DYLD_.py",
+   "HOME.py",
+   "LANG.py",
+   "LC_ALL.py",
+   "LC_CTYPE.py",
+   "LD_.py",
+   "LOGNAME.py",
+   "PATH.py",
+   "PYTHON.py",
+   "TMPDIR.py",
+   "USER.py",
+   "__CF_USER_TEXT_ENCODING.py",
+   "__PYVENV_LAUNCHER__.py",
+   "_sysconfigdata__darwin_darwin.py",
+   "a boundary program started some other way is refused by its barrier before any campaign import, but what the interpreter itself executed at start-up (a sitecustomize or user-site .py",
+   "ast.py",
+   "cProfile",
+   "compare",
+   "default.py",
+   "encodings/__init__.py",
+   "fractions.py",
+   "import time; time.sleep(30); x = 'c11r_live'",
+   "innocent.json",
+   "innocent_hardlink.json",
+   "innocent_link.json",
+   "innocent_name.json",
+   "int_max_str_digits=0.py",
+   "isolated (-I: environment ignored, no user site, safe path) and no site (-S); optimize 0; check_hash_based_pycs 'default'; no pycache prefix; no warning options; -X options only *.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/__pycache__",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_boxdata.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_certificate.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_compare.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_firewall.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_gate.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_idrift.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_mutations.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_qualify.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_runs.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_schema.py",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11r_status.py",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/__pycache__",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/__pycache__",
+   "neutral_probe.py",
+   "nt_probe.py",
+   "ordinary.json",
+   "plain_dir",
+   "printf \"%s\" \"$1\" > \"$0\"",
+   "printf \"{}\" > \"$0\"",
+   "qualify",
+   "quarantine/C11R_ORIGINAL_MAGNITUDES_2.json",
+   "quarantine/innocent_name.json",
+   "r61_driver.py",
+   "renamed_innocent.json",
+   "{}"
+  ],
+  "scope": "the real campaign code only (control sources are analysed afterwards)"
+ },
+ "runtime_open_guard_controls": {
+  "ALL_PASS": true,
+  "chdir_then_bare_name_refused": true,
+  "common_load_refused": true,
+  "faked_program_name_in_the_sanctioned_context_refused": true,
+  "faked_program_name_refused": true,
+  "hard_link_with_innocent_name_refused": true,
+  "impostor_file_named_c11r_compare_refused": true,
+  "io_FileIO_of_a_Path_refused": true,
+  "open_refused": true,
+  "ordinary_file_allowed": true,
+  "os_open_refused": true,
+  "read_text_refused": true,
+  "reader_in_the_sanctioned_context_allowed": true,
+  "reader_outside_the_sanctioned_context_refused": true,
+  "rename_then_open_refused": true,
+  "residual_bypass_demonstrated": {
+   "dir_fd_relative_open_of_a_hard_link_opens": true,
+   "rewriting___main__.__file___and_entering_the_context_opens": true
+  },
+  "sanctioned_context_outside_a_reader_refused": true,
+  "scope": "DEFENSE IN DEPTH. Python-level opens in any process importing c11r_common, judged on the path as given (a PathLike through os.fspath), absolute and realpath, and -- for the two magnitude-bearing files, the quarantine and the registry -- by INODE, so a hard link or a rename of either is refused; a reader is identified by the realpath of __main__.__file__. NOT covered: subprocess reads (git, cat, a python child that does not import it), descriptors opened elsewhere, an open relative to a directory descriptor (dir_fd; demonstrated above), hard links or renames of the other protected files (review prose: name and directory only), a magnitude-bearing file replaced by a new inode after the process started, and in-process code that rewrites __main__.__file__ and enters the sanctioned context (demonstrated above). The load-bearing protection is the execution chain, which refuses before the comparator's loader runs.",
+  "symlink_with_innocent_name_refused": true
+ },
+ "schema": "C11R_FIREWALL/4",
+ "sha256": "9bb451648271f842f7ff39b01244edcfac0c9fd8045479458321b283b8f14d81",
+ "structural_artifact_scan": [
+  {
+   "artifact": "evidence/procs/C11R_PROCESS_DETECTOR.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/b0/C11R_B0.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/errata/C11R_ERRATA.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/table/C11R_N9_STATEMENTS.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/equivalence/C11R_EQUIVALENCE.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/validation/C11R_VALIDATION.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/cost/C11R_COST.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "config/C11R_POLICY.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "evidence/policy/C11R_POLICY_EVIDENCE.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "config/C11R_CONTRACT.json",
+   "exists": true,
+   "forbidden_keys": []
+  },
+  {
+   "artifact": "config/N9R_GATE_C11R.json",
+   "exists": true,
+   "forbidden_keys": []
+  }
+ ],
+ "structural_offenders": [],
+ "what_PASS_means": "every planted positive is flagged, no negative is, this analysis finds no violating read in the campaign's code, and the runtime open-guard refuses a planted protected open",
+ "what_it_does_not_prove": "that no leak path exists: the analysis is a heuristic with known misses (known_miss_probes), and the runtime guard does not see subprocess reads"
+}

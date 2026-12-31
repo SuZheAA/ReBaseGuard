@@ -1,0 +1,19 @@
+{
+  "functions": [
+    {
+      "function": "Assert-RootEvidenceSpace",
+      "identical": true
+    },
+    {
+      "function": "Assert-ArchiveSpace",
+      "identical": true
+    },
+    {
+      "function": "Invoke-RootRecordedOperation",
+      "identical": true
+    }
+  ],
+  "new_tests": 0,
+  "source": "0000000000000000000000000000000000000000",
+  "tests_reused": 10
+}

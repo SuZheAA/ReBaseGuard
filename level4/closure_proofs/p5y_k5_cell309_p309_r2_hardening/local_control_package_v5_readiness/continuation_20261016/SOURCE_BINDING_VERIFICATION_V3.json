@@ -1,0 +1,15 @@
+{
+  "scope": "NEW_PACKAGE_SOURCE_PRIVATE_PAYLOAD_AND_COMMIT_VERIFICATION",
+  "package_commit": "0000000000000000000000000000000000000000",
+  "input_source_commit": "0000000000000000000000000000000000000000",
+  "manifest_files_verified": 156,
+  "changed_files_only_v5": 129,
+  "all_template_renderings_exact": true,
+  "private_payload_verified": 5,
+  "original_protected_paths_changed": 0,
+  "raw_xml_commit_not_ancestor": true,
+  "fresh_UAC_not_started": true,
+  "unchanged_tests_not_repeated": true,
+  "admission": "BLOCKED",
+  "I1_I7": "OPEN"
+}
