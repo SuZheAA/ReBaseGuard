@@ -1,3 +1,0 @@
-=== trusted-domain suite (post-binding) ===
-............                                                             [100%]
-84 passed in 0.13s
