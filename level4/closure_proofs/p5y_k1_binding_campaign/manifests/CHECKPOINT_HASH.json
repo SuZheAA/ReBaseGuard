@@ -1,8 +1,0 @@
-{
- "schema": "rebaseguard.p5y.k1.hash.v1",
- "anchor_commit": "0000000000000000000000000000000000000000",
- "CHECKPOINT_HASH": "ababbef4d42ad5a7a61e87279eb895c1b2d0ecfe67454f18c85acf6d57cd5c1d",
- "n_files": 18,
- "P5Y_K1_CHECKPOINT_STATUS": "FROZEN",
- "P5Y_PRODUCTION_RUN": "NO"
-}
