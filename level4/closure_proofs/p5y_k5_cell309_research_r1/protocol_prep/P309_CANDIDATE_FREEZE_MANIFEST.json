@@ -1,0 +1,300 @@
+{
+ "schema": "P309_CANDIDATE_FREEZE_MANIFEST/1",
+ "status": "CANDIDATE (not frozen, not authorized)",
+ "repository_head": "0000000000000000000000000000000000000000",
+ "lock": {
+  "evidence_code_state": "0000000000000000000000000000000000000000",
+  "producer_fingerprint": "377057bef1d1f21be4db38488235596c0e4134bb75ffdced08e667e6c48cc8db"
+ },
+ "verifier_settings": {
+  "taylor_order_N": 8,
+  "max_depth": 24,
+  "initial_cell_width": "1/4",
+  "procs": 1
+ },
+ "runtime": {
+  "python_of_this_generator_run (NOT the qualification interpreter; the formal campaign records it per QC10)": "3.11.15",
+  "implementation": "CPython",
+  "stdlib_only": true,
+  "network": "none required",
+  "workers_max": 4
+ },
+ "code_pins": [
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_kernel.py",
+   "git_blob": "c37df7b800fbe860d53a1cc2f9ac999576e63848",
+   "sha256": "a4c1a2898a36c5a60862d737c4c1e138e7eab717931f311a418887899d5dd745"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_float.py",
+   "git_blob": "d4e4ad2d38f798a87c8c957034fddeaa7f76df19",
+   "sha256": "1489788546bacdccb9e627304700c331e6c3a7e8050371ebbce21f6108e13167"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_envelope.py",
+   "git_blob": "66920df3eddf1ab5d2ddddce4ccd9e23f5c45b17",
+   "sha256": "c251ffffc8767bef1e7c3d8cbc8e6989edf8cc66242f1ca1faa9e12fc9770c9e"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_certify.py",
+   "git_blob": "d19877dc1cbf790746128ddf4c9cebe866e5d2d9",
+   "sha256": "46a4668c0bcd360c73c9f241a52461a9ae5816684e20e97f9e7b156a27daeff7"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_assemble.py",
+   "git_blob": "989905300d07b2525261d431ee106323f4df81a6",
+   "sha256": "196d2eb4ce2ee61dd6433ca7be923056e02eb775d9082e9569bcb756e712f819"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_gate.py",
+   "git_blob": "f1a9e493502ba672d2b68b4fe00d70509aea5e88",
+   "sha256": "c921a5cb4ad69a85a64e6216ac09925c7bc96cf602590365eb2e802963e328f1"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_adapter.py",
+   "git_blob": "20ef9bcf82c5f3fab03928c09dd7094a8dde60ec",
+   "sha256": "5afb2680fe3ba038928e2ef1c21d09061a973e2497d4b861c6f7cd48348a5fc7"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/srk_decoy_suite.py",
+   "git_blob": "7d9ab495ba1791a2007c3f88a73c99ac62fe1c6e",
+   "sha256": "e556425bd33c26835f9dc2d7c4ba908aa065904565c3d63fbbfdfac5b3f6b7d0"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/code/self_audit.py",
+   "git_blob": "c5f4ffccec35f007b0ccebe3364da42248cb9c27",
+   "sha256": "f942a7fdb34bc3911ab6ed48520141599af8704679f499fc638bf011bce6c140"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/code/verifier_probe_envelope.py",
+   "git_blob": "0e97ce75283ee1939b8c270b813c11669661c752",
+   "sha256": "a2ae43f840fd5cd0397fa896c8a1c439b29dea95eb4b0130f7377ca5449b2ef3"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/code/q309_guard.py",
+   "git_blob": "a9824194a8baea66472cc2d741d70c8aaa73f8cc",
+   "sha256": "b0f45a21c2cf642ab79133acbacc2856a35543053486a35b7c53723ead8e5b01"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/verify/srk_verify_indep.py",
+   "git_blob": "03cc981e50025270872ffb418760fea0ee66ab37",
+   "sha256": "a32d5d397893a1fc698d3609f59cb65aab3bc4fe1445c51c676fd9ad54652333"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/verify/run_verify_all.py",
+   "git_blob": "8acc82d5418f72edccde6940352ac5ca7b665e56",
+   "sha256": "3455c1414464290a306384770a056c2e4a7e3c2210965eac49500809f9a7ce05"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_verify_selftests.py",
+   "git_blob": "5caf5cbc63b2001059edd0d8f2debba57c51ded9",
+   "sha256": "8357be8539ed408b449c486387907b9dd3e0df03ccf0c846fec18ccfae48e2c3"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/impl/SRK_CERT_SPEC.md",
+   "git_blob": "a94c5e733ca7c4309e51fe689679ee2ff2d517db",
+   "sha256": "34f8285233d983e8dcea6bd823ee4274026ee0a81ac3136b3ff8bbe659a09dfc"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/theory/THEOREM_SRK.md",
+   "git_blob": "9df02ab81a08120c7c28d7cb008c7d20b578b46f",
+   "sha256": "010802c494b641e0cd2a1b99df06d0344b5e7e95d00284d90e14304803f6a650"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/config/SRK_DECOY_DECLARATION.json",
+   "git_blob": "2fed93c2c6be0e123de895fa07c497aefc7bb65b",
+   "sha256": "1cbb6fe36ca824f850395dba1d66e8ac0fda7ba8ae3da847e1dca540edc7c6d7"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/config/SRK_DECOY_DECLARATION_A1.json",
+   "git_blob": "1231afcf0551f3ff4e2475971cf48b786c6ce665",
+   "sha256": "c7e8698f54372a71d808c0157ca7feef3cf42fd054ba32cfd03d92f0a2cb1376"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/config/TARGET_QUARANTINE_309.json",
+   "git_blob": "0c843f6441c21255029eb230e1b10e10e9c8b811",
+   "sha256": "5089b65e04a25bcb99a3e99d0db90d829778473b5865f1168c20f813869de989"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_q309_guard.py",
+   "git_blob": "e00e5c0a6c1fbd287ee6b587ab89a0de6099c0f7",
+   "sha256": "5ce13d57ae3e1e285f691357122301e4fbd4bc2b787084ddf20621fcefb2fd1c"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_port_identity.py",
+   "git_blob": "cc68085b6be77bdbc54afac6356afd31182950f0",
+   "sha256": "d245580c6e6781761c003d7a9ca52d46fbaeb34d18f78958e8627ae300af6131"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_envelope.py",
+   "git_blob": "a74d231624afe9e582f0eefd489453dd82970fc4",
+   "sha256": "f0cb74bbe7fe4f6874c21b56a752dffd35e5140054a1981ba21a47780f6c084f"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_fsm_truth.py",
+   "git_blob": "698808a71214f157e8e5cd9443c52757e92bb786",
+   "sha256": "6e612d7a6566b9e53ee80efcf397ed08123950bd8199f9c3d65064003875b13a"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_assembly_twosided.py",
+   "git_blob": "a98b6d1fcd05c81c7137f503733fdf8af1aabf83",
+   "sha256": "e88b911499afaabbc067e5ce1fb3cec481dd1298a4ba2d8ca2f997e343c928b0"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_adapter.py",
+   "git_blob": "758d0223c039bad3e2b12bc6d08f895eccaa7624",
+   "sha256": "a9a5dac8a9f410f9f24e1d5c110b5826c40a484ad13bcdeb785dbc8b3b06a74d"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_gate.py",
+   "git_blob": "7f5c617b72cd978a1f27d416cd72e1da3d38a7bf",
+   "sha256": "dbabfe4a36ea2cd5061c5bfcb4d87c07c66938c93646549c41de6a02d167ca2d"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_wrec_refusal.py",
+   "git_blob": "09ca4039f315b4c0a9f6a34bd5432e0e08df1ec3",
+   "sha256": "701fd86bd57b48a4297b1038d06824b4665f1b14fb0a484fadbd3d472263fd10"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/test_srk_cert_mutants.py",
+   "git_blob": "e95aecc66bef6a6b536fc0a523e68129aadfeff3",
+   "sha256": "09f1c4d8151863d70df1dc8460e880e37189d6cd17e17deaeef24b1ac4d62eaa"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/srk_mc_control.py",
+   "git_blob": "1a08284a6ab05837de5b820142750a5e5f9b2bdf",
+   "sha256": "0120b614f579e8fc70a247773f00111a50d1ca3bf63d7f54394b08200b861a52"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/e2e_cell_family.py",
+   "git_blob": "1fb0fb255b657534001cc6a6104a86f00849c996",
+   "sha256": "a1f2867465352834d6badf006a5ca6021b73e3bdbeb5858f4cf4c912cb5304ff"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/build_evidence_manifest.py",
+   "git_blob": "dc2a9c6ea1906fe9acb429c113bd6989479097a1",
+   "sha256": "4fae5b03d06c202fa40283112f484d96b571077cc536d4f6e2d358b84cabbc26"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/tests/planted_control_q309.py",
+   "git_blob": "9ab3b1fdef9eec80e4d95e688870d73fcb9b711e",
+   "sha256": "d5aa221d89121217c34ed3d47021b04fb94e16a1acdcb0cfb95274a435e56b7d"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/registry/PHASE3_ROUTE_COMPARISON.md",
+   "git_blob": "d7b698b97527ac6a85d738eaf2579352a24478d2",
+   "sha256": "1f44f9b34636355984d831bd1e7cd84b2732046a4b1d0f1737aa8bdf505649c6"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/ERRATA.md",
+   "git_blob": "a10299d5be863d49d4a54079f40a51baf8ea5e35",
+   "sha256": "2a2b5fb15b66f40cd19f55ae06139283cf7ef12ab6567fc2195ffeb27aac68bd"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/protocol_prep/P309_PROTOCOL.md",
+   "git_blob": "5ac10d0146eb71060ac1efac18e8875f7caf895d",
+   "sha256": "8b1d60999b4bc17a961e384826b56b8a2d013a1f61322e24d5fc2196299fbb75"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/protocol_prep/P309_FORMAL_PACKAGE.md",
+   "git_blob": "0867df9dbbd717e696b8039bbfcd75692a9a9446",
+   "sha256": "3512e7e71562483a8c13be0fde6afe137c61d9d62ce7f446ed721ac7054d6140"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/protocol_prep/P309_REVIEW_BRIEFS.md",
+   "git_blob": "dadbf178dd21a666aef3bbc4ff0c35cea63c0fe1",
+   "sha256": "723380d836cd874dd08f5caa6833a07079a67157b24956485a177b71c97e6946"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/protocol_prep/P309_OWNER_DECISIONS.md",
+   "git_blob": "613b29493c437ef082b82daf763bafa3d5bbd8eb",
+   "sha256": "87c235979958bc0fc616c41730afadcd993078eb943af6888deb3aa5cb84bf9c"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/config/SRK_DECOY_DECLARATION_A2.json",
+   "git_blob": "d30f50f7e7932728f419664ad656f07d1e728f59",
+   "sha256": "81eb0436fddd232c9b2386282e2edce3377957d27a646eaba9ae60c766e4d6fe"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell309_research_r1/registry/ROUTE_SELECTION_RULE.md",
+   "git_blob": "4fbc6c844b87842d259b8c7eb8a81d0d779bed68",
+   "sha256": "adf86da78a0bc4b955c79c918c83efedb33d73a6a65a29a20ebef9ab08c5f650"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_overnight_research/streams/C_308/LR/cusum/c1b_gauss.py",
+   "git_blob": "61d756cb8dace8c1ed3adf3eb66f1132a62e7798",
+   "sha256": "3189208d6c4ce37ce7dd1e013caf58ae454f35211fd36154b2afa8b96cd9c43f"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_m5_tail_closure/code/tct_rule.py",
+   "git_blob": "98f6eee4d867455065e20043fcf47ae54ffcad1e",
+   "sha256": "f5a343e7f7bfb742d0a41c38512e27e7311d0919b38bcea0dfe98775c73d9a3e"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_lower_front_order3/code/tc_rule.py",
+   "git_blob": "ce101d175360a3a82b7eebc5a6ac4409a41f2f1d",
+   "sha256": "8d402d11f6fc06ea2af88e3d3a01e376fefbe8ebacd8418f772116010e57afd5"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_c2_closure/code/c2_d5_forecast.py",
+   "git_blob": "18403dbec85513355414beb6869746703f7bbda2",
+   "sha256": "bd7854bce2434215c0a72eeb825ff87db4c729e80b0e4d125911e806a084f06b"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_perron_deflated_resolvent/code/deflated_consume.py",
+   "git_blob": "a0a836fa83c6d85d02bd377e8f2dc3ebfcc436ef",
+   "sha256": "ef5d0474183053bb7cde3075bda66f99211706a9bf7bf27e31fe994ff8b87e72"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_m5_tail_closure/code/tail_forecast_r2.py",
+   "git_blob": "edec817e57f162a7c2bc90300bc6dc64e8d830ff",
+   "sha256": "5ab31ae56c0174697a7f5805e212b46334803e9e3371a77f82871d60716b96cd"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_overnight_research/validation/C1B_R2_CODE_PINS.json",
+   "git_blob": "712a9d2d059a491d36f4536b4c4f72d266e3284c",
+   "sha256": "97b103617654c2f65f3fee3b35f40ab1b6428bef8a8eb1fcb9156ea7abfc3cf6"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_cell307_rlr_r1/protocol/RLR307_FREEZE.json",
+   "git_blob": "bd53e37cb15492bf7c458d5083163aee98007ead",
+   "sha256": "34309e579b7a632386e32929dc894e764216eb4c595b40e1cdc125874c6e854f"
+  }
+ ],
+ "data_pins_blob_only": [
+  {
+   "path": "level4/closure_proofs/p5y_k5_m5_tail_closure/evidence/measurement_r1/TCT_INPUTS_309.json",
+   "git_blob": "b23f2313c3b71e7dfa1e4fd54d4655c28e0b903e"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_m5_tail_closure/evidence/measurement_r1/ADOPTED_TAIL_INPUTS.json",
+   "git_blob": "0ba3c6dc876ff6b27406a584a28f7e1a80e95f62"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_operator_registry/evidence/registry_c1/REGISTRY_C1.json",
+   "git_blob": "f6d84bdb5ef078fdd51667b0d44e8622049be7e6"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/registry_c2/REGISTRY_C2.json",
+   "git_blob": "1a3adfd3d893790498f9776d32121deb76469077"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k1_cover_ledger_successor/config/cells.json",
+   "git_blob": "30e40fc0e7213fe54cc30cd1f18fa61cdbef03d8"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/coverage/K5_COVERAGE_MAP_R5.json",
+   "git_blob": "f978eeb6b41188eabaf3c6d590c9178d711f1ce6"
+  },
+  {
+   "path": "level4/closure_proofs/p5y_k5_tail_floor_r2/FLOOR_R2_SPECIFICATION.md",
+   "git_blob": "ed92993455a5cf3e6bd7d1613a87b39fe94382d5"
+  }
+ ],
+ "open_items": [
+  "K1 record manifest path/pin: to be taken verbatim from the 307 RLR input-manifest pattern at the formal freeze",
+  "sha256 of every data input: computed by the formal campaign at its own freeze (not read here)",
+  "Stage-1b RLR pins: C1B_R2_CODE_PINS.json content applies verbatim (pinned here by blob)",
+  "freeze additions (formal package section A): grant-scoped guard and verifier variant, Stage-1 driver and per-rung serializer, execution-host interpreter/platform string"
+ ]
+}

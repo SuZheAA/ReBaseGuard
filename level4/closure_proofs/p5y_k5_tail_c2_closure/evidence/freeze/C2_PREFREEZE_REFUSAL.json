@@ -1,0 +1,26 @@
+{
+ "command_refusal": "python3 -B code/c2_protocol.py check --protocol config/C2_PROTOCOL.json --expect-bound",
+ "command_tamper": "c2_protocol.py check against a protocol with one evidence pin overwritten",
+ "protocol_sha256": "c1243194375f4e4b7cdcd9a41b0f67452f9235deba38783c3f47dd609ec6f613",
+ "purpose": "demonstrates that the lifecycle refuses to run as frozen production while the protocol is UNBOUND, and that a single altered pin is caught",
+ "refusal_exit_code": 1,
+ "refusal_result": {
+  "expect_bound": true,
+  "pass": false,
+  "problems": [
+   "REFUSED: protocol is not bound to a freeze commit; evidence/freeze/C2_FREEZE_RECORD.json must bind it before frozen production may run"
+  ],
+  "protocol_sha256": "c1243194375f4e4b7cdcd9a41b0f67452f9235deba38783c3f47dd609ec6f613"
+ },
+ "schema": "rebaseguard.p5y.k5.tail-c2.prefreeze-refusal.v1",
+ "superseded_freeze_attempt": {
+  "commit": "0000000000000000000000000000000000000000",
+  "why": "its protocol pinned a c2_protocol.py that lacked the binding-integrity check. Adding that check after the commit changed the producer the protocol pins, and c2_protocol.py check refused with 'pin mismatch: code/c2_protocol.py'. The attempt is left in history and superseded rather than amended."
+ },
+ "tamper_result": {
+  "pass": false,
+  "problems": [
+   "pin mismatch: evidence/phase_d5/C2_D5_FORECAST.json"
+  ]
+ }
+}

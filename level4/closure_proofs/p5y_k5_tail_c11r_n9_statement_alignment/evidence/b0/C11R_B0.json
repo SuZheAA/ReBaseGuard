@@ -1,0 +1,213 @@
+{
+ "B0_CLASS": "PASS",
+ "LOCAL_MAIN_REF": "0000000000000000000000000000000000000000",
+ "REMOTE_MAIN_REF": "0000000000000000000000000000000000000000",
+ "campaign": "C11R -- N9 statement-alignment repair",
+ "checks": [
+  {
+   "detail": {
+    "branch": "p5y-k5-tail-c11r-n9-statement-alignment"
+   },
+   "id": "B0_01",
+   "name": "on the C11R branch",
+   "pass": true
+  },
+  {
+   "detail": {
+    "expected_c11_head": "0000000000000000000000000000000000000000",
+    "head": "0000000000000000000000000000000000000000"
+   },
+   "id": "B0_02",
+   "name": "descends from the expected C11 HEAD 440bcd91",
+   "pass": true
+  },
+  {
+   "detail": {
+    "remote_c11_ref": "0000000000000000000000000000000000000000"
+   },
+   "id": "B0_03",
+   "name": "C11 is published on origin at 440bcd91",
+   "pass": true
+  },
+  {
+   "detail": {
+    "key_occurrences": 1,
+    "method": "count-only git grep at the C11 HEAD; no content read",
+    "occurrences_with_EXECUTION_INVALID": 1
+   },
+   "id": "B0_04",
+   "name": "C11 verdict is EXECUTION_INVALID and is not rewritten as success",
+   "pass": true
+  },
+  {
+   "detail": {
+    "key_occurrences": 1,
+    "method": "count-only git grep at the C11 HEAD; no content read",
+    "occurrences_with_OPEN": 1
+   },
+   "id": "B0_05",
+   "name": "N9 is OPEN entering C11R",
+   "pass": true
+  },
+  {
+   "detail": {
+    "coverage_map_revisions_present": [
+     3,
+     4,
+     5
+    ],
+    "r5_object_at_C11_HEAD": "gitobj:f978eeb6b41188eabaf3c6d590c9178d711f1ce6",
+    "r5_object_at_HEAD": "gitobj:f978eeb6b41188eabaf3c6d590c9178d711f1ce6",
+    "schema": "rebaseguard.p5y.k5.tail-c2.coverage-map.v5"
+   },
+   "id": "B0_06",
+   "name": "r5 is the authoritative coverage map: unchanged since C11, and the latest revision",
+   "pass": true
+  },
+  {
+   "detail": {
+    "open_m5": [
+     306,
+     307,
+     308,
+     309
+    ]
+   },
+   "id": "B0_07",
+   "name": "m=5 open set is exactly {306, 307, 308, 309}",
+   "pass": true
+  },
+  {
+   "detail": {
+    "hits": []
+   },
+   "id": "B0_08",
+   "name": "no r6 coverage map exists",
+   "pass": true
+  },
+  {
+   "detail": {
+    "LOCAL_MAIN_REF": "0000000000000000000000000000000000000000",
+    "REMOTE_MAIN_REF": "0000000000000000000000000000000000000000",
+    "divergence_is_known_and_not_reconciled_here": true,
+    "expected_remote": "0000000000000000000000000000000000000000",
+    "note": "recorded separately on purpose: in a --no-local scratch clone `ls-remote origin` reads the LOCAL repository, not GitHub. This runs from the primary checkout."
+   },
+   "id": "B0_09",
+   "name": "REMOTE main is untouched at the expected commit",
+   "pass": true
+  },
+  {
+   "detail": {
+    "allow_settings": [],
+    "coverage_exact": true,
+    "json_files_scanned": 3346,
+    "json_files_total": 3356,
+    "method": "names-only git grep for an unescaped \"guard\": \"ALLOW\" key/value over every JSON file in the closure tree, tracked and untracked; protected files excluded; no content enters this process",
+    "pattern_control": {
+     "expected": [
+      "setting.json"
+     ],
+     "matched": [
+      "setting.json"
+     ],
+     "pass": true
+    },
+    "protected_json_excluded": 10
+   },
+   "id": "B0_10",
+   "name": "guard DENY: no ALLOW guard SETTING anywhere at C11R start",
+   "pass": true
+  },
+  {
+   "detail": {
+    "moved": []
+   },
+   "id": "B0_11",
+   "name": "C2-C11 integrity: no predecessor file modified",
+   "pass": true
+  },
+  {
+   "detail": {
+    "hits": [],
+    "modules_scanned": [
+     "c11r_boxdata.py",
+     "c11r_certificate.py",
+     "c11r_chain.py",
+     "c11r_common.py",
+     "c11r_compare.py",
+     "c11r_contract.py",
+     "c11r_cost.py",
+     "c11r_equiv.py",
+     "c11r_errata.py",
+     "c11r_firewall.py",
+     "c11r_gate.py",
+     "c11r_idrift.py",
+     "c11r_launch.py",
+     "c11r_mutations.py",
+     "c11r_policy.py",
+     "c11r_procs.py",
+     "c11r_qualify.py",
+     "c11r_regen.py",
+     "c11r_runs.py",
+     "c11r_schema.py",
+     "c11r_status.py",
+     "c11r_table.py",
+     "c11r_validate.py"
+    ],
+    "policy": "AWS IS FORBIDDEN for this campaign; local execution only",
+    "self_excluded": "c11r_b0.py"
+   },
+   "id": "B0_12",
+   "name": "AWS untouched: no AWS, SSH or remote-worker surface in C11R code",
+   "pass": true
+  },
+  {
+   "detail": {
+    "importlib_find_spec": {
+     "flint": false,
+     "gmpy2": false,
+     "mpmath": false,
+     "numpy": false,
+     "scipy": false,
+     "sympy": false
+    }
+   },
+   "id": "B0_13",
+   "name": "the original certifier's backend is absent, so accidental reuse cannot run",
+   "pass": true
+  },
+  {
+   "detail": {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "mechanism": "ps -axww (pid, ppid, comm) + (pid, args); no /proc on this platform",
+    "workers": []
+   },
+   "id": "B0_14",
+   "name": "no campaign worker is running (detector code/c11r_procs.py (revision 4), framework Python included)",
+   "pass": true
+  }
+ ],
+ "failed": [],
+ "predecessor": {
+  "branch": "p5y-k5-tail-c11-n9-independent-certifier",
+  "head": "0000000000000000000000000000000000000000",
+  "n9_status": "OPEN",
+  "preserved_invalid": true,
+  "verdict": "EXECUTION_INVALID"
+ },
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py": "60f51bad97c642e90f1b6d96bb038784a0c9265e2a6e7def668acf2ef52eeb85",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py": "1aa2d89a790ddfa4db0c3e7d2b8061093633809085cfa833774cd5641fa6c1c6"
+  },
+  "inputs": {},
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py",
+  "producer_sha256": "60f51bad97c642e90f1b6d96bb038784a0c9265e2a6e7def668acf2ef52eeb85"
+ },
+ "purpose": "determine whether the already-independent C11 certifier can certify THE SAME STATEMENT N9 requires: block-uniform drift over the frozen e-block, and the six operator constants for cell 306",
+ "schema": "C11R_B0/1",
+ "sha256": "9f5c34cf2aff6c53995e3899808cc111dd33ba4c990b2060de77cbe6b0c401d8"
+}

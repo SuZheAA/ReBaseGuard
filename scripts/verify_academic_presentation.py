@@ -13,23 +13,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-#: Baseline for the CURRENT publication generation's diff-check.
-#
-# This is the direct pre-publication parent of the publication lineage: the last
-# commit before publication work began, and the ``main`` tip that the current
-# publication branch fast-forwards. The diff-check asks "has this publication
-# generation touched anything outside the approved presentation surface?", which
-# is only meaningful against the point that generation departed from.
-#
-# It was previously the same value as SR_CERTIFIED_TAG_COMMIT below, which
-# conflated two unrelated roles: a release-tag identity pin and a publication
-# diff baseline. Against the SR-gamma release tag the check asked whether
-# anything outside the presentation surface had changed since that *scientific*
-# release, which roughly 190 commits of legitimate later scientific work
-# necessarily violated, so it failed for reasons unrelated to any presentation
-# change. The two concepts are now separate constants and only this one moves
-# when a publication generation lands.
-CURRENT_PUBLICATION_BASE_COMMIT = "0000000000000000000000000000000000000000"
+BASE_COMMIT = "0000000000000000000000000000000000000000"
 README = ROOT / "README.md"
 BRIEF_MD = ROOT / "docs/research_brief/ReBaseGuard_Research_Brief.md"
 BRIEF_PDF = ROOT / "docs/research_brief/ReBaseGuard_Research_Brief.md"
@@ -42,45 +26,28 @@ AFFILIATION = "University of Electronic Science and Technology of China"
 SCHOOL = "School of Information and Software Engineering"
 EMAIL = "maintainer@example.invalid"
 LEVEL4_TAG_COMMIT = "0000000000000000000000000000000000000000"
-#: Identity pin for the historical `rebaseguard-sr-gamma-certified` release
-#: tag. Verified by check_historical_tags(); unrelated to the publication
-#: diff baseline above, and it does not move.
-SR_CERTIFIED_TAG_COMMIT = "0000000000000000000000000000000000000000"
+SR_TAG_COMMIT = "0000000000000000000000000000000000000000"
 APACHE_2_LICENSE_SHA256 = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-#: SHA-256 of the published research brief PDF. Regenerated deterministically
-#: under docs/releases/publication-requirements.txt; update only together with
-#: a justified re-render.
-BRIEF_PDF_SHA256 = "a761151c95ec42c6cb57a8ec06fb83a22ed4088e7b99ae965e5e5fbfa8019f51"
+BRIEF_PDF_SHA256 = "603ec60d070d18d6f3530bd90064b25d78fe57ed6905176f3586d901eeee92af"
 ALLOWED_PATHS = {
     "README.md",
     "CITATION.cff",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
     "docs/releases/LICENSING_READINESS.md",
-    "docs/releases/PUBLICATION_REMAINDERS.md",
-    "docs/releases/publication-requirements.txt",
-    "docs/releases/tests/test_presentation_baseline.py",
     "docs/research_synthesis/PAPER_OUTLINE.md",
     "docs/superpowers/specs/2026-08-28-license-audit-release-design.md",
     "docs/superpowers/specs/2026-08-28-public-facing-documentation-upgrade-design.md",
     "rebaseguard-lean/README.md",
     "scripts/generate_research_brief.py",
-    "scripts/generate_final_figures.py",
     "scripts/verify_academic_presentation.py",
-    "docs/research_synthesis/README.md",
-    "docs/research_synthesis/PS1_CURRENT_STATUS.md",
 }
-ALLOWED_PREFIXES = ("docs/research_brief/", "figures/final/")
+ALLOWED_PREFIXES = ("docs/research_brief/",)
 SELECTED_FIGURES = (
     "figure01_recursive_rebaselining.png",
     "figure02_derivative_instability.png",
     "figure05_p3_policy.png",
     "figure08_negative_crossing.png",
-    "figure09_campaign_lineage.png",
-    "figure10_o9_negative_lineage.png",
-    "figure11_ps1_partition_geometry.png",
-    "figure12_evidence_hierarchy.png",
-    "figure13_ps1_current_boundary.png",
 )
 FORBIDDEN_ASSERTIONS = (
     r"\b(first-ever|unprecedented|globally novel)\b",
@@ -122,15 +89,9 @@ def section(text: str, heading: str) -> str:
 def check_readme_progressive_disclosure() -> None:
     text = README.read_text(encoding="utf-8")
     headings = ["Plain-language abstract", "Why this problem exists", "Results at a glance", "Core mathematical result", "Research status and reproducibility"]
-    for heading in headings:
-        if f"## {heading}" not in text:
-            raise VerificationError(f"README section missing: {heading}")
     positions = [text.index(f"## {heading}") for heading in headings]
     if positions != sorted(positions):
         raise VerificationError("README science-first section order drifted")
-    for token in ("LEVEL-4-CLOSED", "## Research status and reproducibility"):
-        if token not in text:
-            raise VerificationError(f"README closure-status marker missing: {token}")
     if text.index("LEVEL-4-CLOSED") < text.index("## Research status and reproducibility"):
         raise VerificationError("README leads with internal closure terminology")
     abstract = re.sub(r"\[[^]]+]\([^)]+\)|[*_`]", "", section(text, "Plain-language abstract"))
@@ -237,27 +198,12 @@ def check_license_state() -> None:
 
 def check_brief() -> None:
     markdown = BRIEF_MD.read_text(encoding="utf-8")
-    for marker in (
-        AUTHOR, SCHOOL, AFFILIATION, EMAIL, "not a peer-reviewed publication",
-        "## 1. Problem and motivation",
-        "## 6. Negative result on the operational crossing",
-        "## 7. Historical campaign status",
-        "## 8. Successor philosophy and the P4 line",
-        "## 9. O9 certification architecture and governed negative results",
-        "## 10. The PS1 partition successor",
-        "## 12. Exact current closure boundary",
-        "## 14. Limitations",
-        "## 16. Reproducibility and repository",
-        "PS1_PRODUCTION_AUTHORIZATION_CLOSED",
-        "LEVEL4_GLOBAL_CLOSURE",
-        "0/4", "4/4",
-        "original ReBaseGuard material is Apache-2.0", "THIRD_PARTY_NOTICES.md",
-    ):
+    for marker in (AUTHOR, SCHOOL, AFFILIATION, EMAIL, "not a peer-reviewed publication", "## 1. Problem", "## 6. Negative result", "## 8. Limitations", "## 9. Reproducibility and repository", "0/4", "4/4", "original ReBaseGuard material is Apache-2.0", "THIRD_PARTY_NOTICES.md"):
         if marker not in markdown:
             raise VerificationError(f"Research Brief marker missing: {marker}")
     images = re.findall(r"!\[[^]]+]\(([^)]+)\)", markdown)
-    if len(images) != 7:
-        raise VerificationError(f"Research Brief uses {len(images)} figures, expected seven")
+    if len(images) != 4:
+        raise VerificationError(f"Research Brief uses {len(images)} figures, expected four")
     for target in images:
         if not (BRIEF_MD.parent / target).resolve().is_file():
             raise VerificationError(f"Research Brief image is missing: {target}")
@@ -265,8 +211,8 @@ def check_brief() -> None:
     if not data.startswith(b"%PDF-") or len(data) < 100_000:
         raise VerificationError("Research Brief PDF is missing or implausibly small")
     pages = len(re.findall(rb"/Type\s*/Page\b", data))
-    if not 2 <= pages <= 8:
-        raise VerificationError(f"Research Brief PDF has {pages} pages, expected 2-8")
+    if not 2 <= pages <= 4:
+        raise VerificationError(f"Research Brief PDF has {pages} pages, expected 2-4")
     if sha256(BRIEF_PDF) != BRIEF_PDF_SHA256:
         raise VerificationError("Research Brief PDF deterministic hash mismatch")
 
@@ -300,7 +246,7 @@ def check_links_and_figures() -> None:
 
 
 def check_historical_tags() -> None:
-    expected = (("rebaseguard-level4-closed", LEVEL4_TAG_COMMIT), ("rebaseguard-sr-gamma-certified", SR_CERTIFIED_TAG_COMMIT))
+    expected = (("rebaseguard-level4-closed", LEVEL4_TAG_COMMIT), ("rebaseguard-sr-gamma-certified", SR_TAG_COMMIT))
     for tag, commit in expected:
         observed = run_git("rev-list", "-n", "1", tag)
         if observed != commit:
@@ -319,7 +265,7 @@ def validate_changed_paths(paths: list[str]) -> None:
         raise VerificationError("presentation diff touches unapproved paths: " + ", ".join(forbidden))
 
 
-def verify(*, base: str = CURRENT_PUBLICATION_BASE_COMMIT, check_diff: bool = True) -> None:
+def verify(*, base: str = BASE_COMMIT, check_diff: bool = True) -> None:
     check_readme_progressive_disclosure()
     check_author_and_citation()
     check_license_state()
@@ -333,7 +279,7 @@ def verify(*, base: str = CURRENT_PUBLICATION_BASE_COMMIT, check_diff: bool = Tr
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--base", default=CURRENT_PUBLICATION_BASE_COMMIT)
+    parser.add_argument("--base", default=BASE_COMMIT)
     parser.add_argument("--no-diff-check", action="store_true")
     args = parser.parse_args()
     try:
@@ -343,7 +289,7 @@ def main() -> int:
         return 1
     print("ACADEMIC PRESENTATION VERIFICATION OK")
     print("science_first=true author=Contributor_Su citation=true license=Apache-2.0")
-    print("research_brief=2-8_pages figures=7 claims=scoped history=intact")
+    print("research_brief=2-4_pages figures=4 claims=scoped history=intact")
     return 0
 
 
