@@ -1,0 +1,2148 @@
+{
+ "schema": "P309_SCANNER_ALLOWANCE/5",
+ "authority": "owner rulings 2 (governance/OWNER_RULINGS_2_P309_VERBATIM.md), section OWNER RULING - QUARANTINE SCANNER; spec fc2/FC2_SPEC_R2.md section 7; the pending-result ref NAME (in the guard file only) and the two exactly-once sites _arm_marker and _persist_pending (AST-hash-pinned) RATIFIED by the owner's D5 decision (governance/OWNER_D5_RATIFICATION_P309_VERBATIM.md): they may EXIST in the frozen tree; no production ref may be created, mutated or consumed before the owner's explicit execution grant; every other ref-moving path is rejected (schema 3)",
+ "scope": "the research scanner's TARGET_PATH finding for exactly these exactly-once ref NAMES, as inert metadata, in exactly the listed files, under conditions (a)-(e); nothing else",
+ "names": [
+  {
+   "literal": "refs/p5y-k5-cell309-p309-r2/target-consumed",
+   "constant": "PRODUCTION_MARKER",
+   "files": [
+    "code/p309_guard.py",
+    "verify/srk_verify_indep_scoped.py"
+   ]
+  },
+  {
+   "literal": "refs/p5y-k5-cell309-p309-r2/pending-result",
+   "constant": "PENDING_REF",
+   "files": [
+    "code/p309_guard.py"
+   ]
+  }
+ ],
+ "mention_names": [
+  "PRODUCTION_MARKER",
+  "PENDING_REF",
+  "marker_ref",
+  "pending_ref",
+  "ref_namespace",
+  "_PROD_NAMESPACE"
+ ],
+ "mutating_git_verbs": [
+  "update-ref",
+  "push",
+  "tag",
+  "branch",
+  "symbolic-ref",
+  "replace",
+  "notes",
+  "fetch",
+  "-d",
+  "--delete",
+  "-D"
+ ],
+ "production_ref_namespace": "refs/p5y-k5-cell309-p309-r2/",
+ "production_grant_markers": [
+  "P309_GRANT.json",
+  "authorization/P309_GRANT"
+ ],
+ "exactly_once_sites": [
+  {
+   "file": "code/p309_driver.py",
+   "function": "_arm_marker",
+   "ast_sha256": "1ee764b7b1cfca7b2fbda9b394e8af235239a2d308905a9f07f521b39b80be0c"
+  },
+  {
+   "file": "code/p309_driver.py",
+   "function": "_persist_pending",
+   "ast_sha256": "13ee3ec3b7ba4c3ff80103c16671d4697967bfb177f4ae964084c95ab2fbbaaf"
+  }
+ ],
+ "exactly_once_sites_rule": "a MARKER_MUTATION finding is sanctioned only inside a function listed here by file, function name and the sha256 of its ast.dump; every listed function must begin with a call to _assert_execute_context and be referenced only by run_execute, after_marker or run_seal_only (QC12 T4); the two sites are the FC6 exactly-once machinery (rev. 2c A10) and are subject to the independent pre-freeze review",
+ "never_permits": [
+  "creation of the marker ref outside a reviewed exactly-once site",
+  "mutation of the marker",
+  "consumption of the marker",
+  "construction of a production grant",
+  "bypass of quarantine",
+  "hidden evaluation"
+ ],
+ "amendment_rule": "adding a file or a site requires a reviewed amendment of this file before the freeze",
+ "production_tokens": [
+  "refs/p5y-k5-cell309-p309-r2",
+  "refs/p5y-k5-cell309-p309-r1",
+  "target-consumed",
+  "pending-result"
+ ],
+ "planted_control_files": [
+  "tests/planted_control_p309.py",
+  "tests/planted_control_p309_formal.py"
+ ],
+ "ref_mutation_functions": [
+  {
+   "file": "code/checkpoint_push_p309.py",
+   "function": "main",
+   "ast_sha256": "59b2c39084779d54bdac7305f17e585b153054c232b78171f537c1e6c33cef98",
+   "reason": "the owner-authorized single-ref checkpoint push of the formal branch: commits the push record, fetches, pushes one explicit refspec; check 7 refuses any production-namespace ref"
+  },
+  {
+   "file": "code/p309_driver.py",
+   "function": "seal_blob",
+   "ast_sha256": "da8e567cb535e87d42f3d2e968f714a0ef0b054825567a756016f9a472681522",
+   "reason": "the seal: moves ONLY ctx.branch_ref (under refs/heads/, check_branch) by compare-and-swap from HEAD; never a marker-namespace ref"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "new_sandbox",
+   "ast_sha256": "9996a15fcf9bc2aed654101afd5a56f9fb028aebff2141d43ac963346dc60124",
+   "reason": "QC11 sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "build_chain",
+   "ast_sha256": "ba1764f6e9443762134d6f83445a12bbdcecfd99c42aec9f45f4755b358563bd",
+   "reason": "QC11 sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "pre_marker_flows",
+   "ast_sha256": "e615cfb98bdc775f13b2b88985bac1a0d901e05a6f35f4aa9e62882282301af2",
+   "reason": "QC11 sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "admission_flows",
+   "ast_sha256": "2f99ff01f5174d7f965447725eba250754474a1096ecffcd59cca60b26a85149",
+   "reason": "QC11 sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "post_marker_flows",
+   "ast_sha256": "c744bb8ef1f733861f378508b679264b53cf5a5f30d9f720cccc6f8c7d52d936",
+   "reason": "QC11 sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_guard.py",
+   "function": "new_sandbox",
+   "ast_sha256": "51e3a6bb9e1b2caceb0b8693b494ded892e392612e04f03bcd58bb4c733ea572",
+   "reason": "FC2 guard tests, sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_guard.py",
+   "function": "set_head",
+   "ast_sha256": "27de83927c73463155e7f6239cb58ad7eeea8678b5c3090184d3364913c98779",
+   "reason": "FC2 guard tests, sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "tests/test_p309_guard.py",
+   "function": "set_test_ref",
+   "ast_sha256": "d64317c97bf169d0014849077c3bd522c8bd4686058e26c98e63ec9afbd3abde",
+   "reason": "FC2 guard tests, sandbox only: a light repository under the scratchpad with the synthetic TEST names; refs are moved only inside it"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "function": "Sandbox.__init__",
+   "ast_sha256": "a8a819ffde52c3078f9a78f9b047d6014f7077052f6bf0d4d3865d4ebccf4b94",
+   "reason": "verifier-author sandbox helper (E1-6 light sandbox; refuses production-namespace refs): read form of its own branch"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "function": "Sandbox.commit",
+   "ast_sha256": "08c6057bf62bbf441566e8dd4427e0a62b193b2d9171a63cfe0b96e15a826721",
+   "reason": "verifier-author sandbox helper: commits inside its own sandbox only"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "function": "Sandbox.update_ref",
+   "ast_sha256": "ef19ca74ade14fa3cb1fd411f9f4f63dd7645353e1dad1bb5fed8c92eabf46f3",
+   "reason": "verifier-author sandbox helper: TEST refs inside its own sandbox only"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "function": "Sandbox.delete_ref",
+   "ast_sha256": "64fdbd2f08201474b1609e4209c01414482d1345528d306d84234cb396f15349",
+   "reason": "verifier-author sandbox helper: TEST refs inside its own sandbox only"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "function": "Sandbox.reset_hard_index",
+   "ast_sha256": "b8ca940738c00b2a81bf4e6f7f4892d74c03874989b16cdedb7cbd243ed3de81",
+   "reason": "verifier-author sandbox helper: resets its own sandbox branch only"
+  },
+  {
+   "file": "tests/test_p309_guard.py",
+   "function": "run",
+   "ast_sha256": "f35b0adcd633056c4447a52d8130681d9e5375915512ec24cd55a4a9594c3ee4",
+   "reason": "FC2 guard tests (N7j): `checkout --detach` inside a sandbox only (light repository under the scratchpad, TEST names only)"
+  },
+  {
+   "file": "tests/test_p309_site_backstop.py",
+   "function": "run",
+   "ast_sha256": "c3e35695fa76a1893d3c91a56f59732b4dee5c4f685dbb1f6faa40e822bac499",
+   "reason": "backstop controls B07/B09b set the TEST marker in scratch sandboxes (update-ref through the QC11 sandbox runner); TEST names only"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "function": "validate_flows",
+   "ast_sha256": "51ed8ad87236ef634da0fa1fd1660d8ff6200df615095f8c280ffc40e05dc816",
+   "reason": "QC11 V01-V11: moves the SANDBOX branch back to the grant commit's parent (update-ref, reset --hard) so that validate-grant sees HEAD at the would-be parent, and commits a validated TEST grant; sandbox branch only"
+  },
+  {
+   "file": "code/p309_host.py",
+   "function": "system_reads",
+   "ast_sha256": "91c83aa07b10960085c56ec6f095f35f165be87df59a0b320dbb32755913b1f6",
+   "reason": "r2 host package: `git version` only (no repository, no ref; classified ref-moving because `version` is not on the read-verb list)"
+  },
+  {
+   "file": "code/p309_topology_drill.py",
+   "function": "main",
+   "ast_sha256": "9db8d79256f007b817dd8f550e5e22c6e274fbc9ad8e63c86c56b491bc09ff28",
+   "reason": "r2 topology drill: `git clone --single-branch --branch <r2 branch>` of the P309 repository into the drill root and `git remote remove origin` in that clone; nothing in the P309 repository moves (checked before/after)"
+  },
+  {
+   "file": "code/p309_topology_drill.py",
+   "function": "make_topology",
+   "ast_sha256": "9b59c12fa22f27226590d870315370d72bae18a57ef0b70c63217205152b92e8",
+   "reason": "r2 topology drill: `git add` / `git commit` of the synthetic F', FR' and the checkpoint-style record, in the drill clone only"
+  },
+  {
+   "file": "code/p309_topology_drill.py",
+   "function": "controls",
+   "ast_sha256": "5930c65d55e05141292ad968a8eb4429ea5642d28e9f4117fde3b30da0e5df71",
+   "reason": "r2 topology drill controls, in the drill clone or its control repository only: a planted second record commit and `reset --mixed` back (the working tree's ledger rows are kept; the record file's committed bytes are restored); `update-ref` of the TEST-only prior ref refs/p5y-k5-cell309-TEST-ONLY-prior/x and its deletion; `git init` + `remote add` of the push-URL control repository; never a ref in either production namespace (F1)"
+  }
+ ],
+ "ref_mutation_rule": "owner D5: a git call with a ref-moving verb is allowed only inside an exactly-once site or a function listed here by file, qualified name, AST sha256 and reason; entries are added only by review, and code/p309_scan_pins.py refreshes the hashes of listed entries before the freeze only (never the exactly-once sites)",
+ "token_definitions": [
+  {
+   "file": "code/p309_guard.py",
+   "constant": "_PRIOR_NAMESPACE",
+   "reason": "r2 addendum 2, F1 / P18: r1's production ref namespace, kept forbidden; used ONLY to refuse (TestContext) and in the leak checks through _FORBIDDEN_NAMESPACES; never a ref operand of a mutating verb"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "constant": "_FORBIDDEN_REF_PREFIX_R1",
+   "reason": "the verifier author's sandbox helper: r1's production ref namespace, used ONLY to refuse any such ref in a sandbox (module-level constant; r2 V2)"
+  },
+  {
+   "file": "verify/scoped_sandbox.py",
+   "constant": "_FORBIDDEN_REF_PREFIX_R2",
+   "reason": "the verifier author's sandbox helper: r2's production ref namespace, used ONLY to refuse any such ref in a sandbox (module-level constant; r2 V2)"
+  },
+  {
+   "file": "verify/srk_verify_indep_scoped.py",
+   "constant": "PRIOR_PRODUCTION_REF_NAMESPACE",
+   "reason": "the verifier author's variant: r1's production ref namespace, used ONLY to refuse a sandbox that holds such a ref (r2 V2; addendum 2, F1)"
+  },
+  {
+   "file": "tests/test_verify_scoped.py",
+   "constant": "_R1_NAMESPACE",
+   "reason": "the verifier author's V2 static test: the expected r1 namespace value, compared only, never a ref operand"
+  },
+  {
+   "file": "tests/test_verify_scoped.py",
+   "constant": "_R2_NAMESPACE",
+   "reason": "the verifier author's V2 static test: the expected r2 namespace value, compared only, never a ref operand"
+  }
+ ],
+ "process_policy": {
+  "rule": "R4 follow-up F1(b) (reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_P309.md): process execution is ALLOWLISTED. A call that can start a process or run git is a finding unless it lies in an exactly-once site or in a function listed in reviewed_functions (file, qualified name, AST sha256, permits, reason), or it is a git call whose verb is a literal in git_read_verbs (with literal options only; the conditional read forms of symbolic-ref, config, branch, remote, worktree, sparse-checkout and stash are recognised by their arguments). Unknown verbs are ref-moving (REF_MUTATION_UNLISTED unless listed in ref_mutation_functions); git_object_verbs need the git_write permit (or a ref_mutation_functions listing). os.system/popen/exec*/spawn*/posix_spawn*/fork*, pty.spawn, asyncio.create_subprocess_*, subprocess attributes other than run/Popen/call/check_call/check_output, and shell=True are always findings. Aliases of process functions or modules, getattr/vars on them, __import__/import_module of them or with non-literal names, exec/eval/compile of non-literal code, git runners used as values, forbidden git options, and filesystem writes whose target is built from a git directory are findings. A `python -c` code string and a literal exec/eval/compile string are parsed and scanned with every rule. Every file of the scanned tree has an allowed suffix and no executable bit, and no module shadows a research module. Entries are added only by review; code/p309_scan_pins.py refreshes the AST hashes of listed entries before the freeze only.",
+  "git_read_verbs": [
+   "rev-parse",
+   "show",
+   "log",
+   "diff-tree",
+   "diff",
+   "rev-list",
+   "cat-file",
+   "for-each-ref",
+   "ls-tree",
+   "ls-files",
+   "status",
+   "merge-base",
+   "var",
+   "ls-remote"
+  ],
+  "git_object_verbs": [
+   "hash-object",
+   "commit-tree",
+   "write-tree",
+   "read-tree",
+   "update-index",
+   "rm"
+  ],
+  "git_global_options_with_operand": [
+   "-C"
+  ],
+  "git_global_options_flag": [
+   "--no-pager",
+   "--no-optional-locks",
+   "--literal-pathspecs"
+  ],
+  "git_forbidden_options_exact": [
+   "-o"
+  ],
+  "git_forbidden_option_prefixes": [
+   "--exec",
+   "--output",
+   "--upload-pack",
+   "--receive-pack",
+   "--ext-diff",
+   "--textconv",
+   "--filters",
+   "--template",
+   "--separate-git-dir",
+   "--prefix",
+   "--remote",
+   "--config-env",
+   "--super-prefix"
+  ],
+  "python_argv0": [
+   "sys.executable",
+   "PY",
+   "QQ.PY",
+   "python3"
+  ],
+  "file_suffixes": [
+   ".py",
+   ".md",
+   ".json",
+   ".jsonl",
+   ".txt",
+   ".sha256"
+  ],
+  "git_runners": [
+   {
+    "file": "code/p309_driver.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "the driver's git runner: /usr/bin/git -C <repo> <args> with a fixed environment; every caller's verb is classified"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git",
+    "kind": "git",
+    "leading": 1,
+    "reason": "the guard's read runner: git -C <repo> <args>; callers pass the repository first"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git_bytes",
+    "kind": "git",
+    "leading": 1,
+    "reason": "the guard's read runner (bytes); callers pass the repository first"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git_ok",
+    "kind": "git",
+    "leading": 1,
+    "reason": "the guard's read runner (return code); callers pass the repository first"
+   },
+   {
+    "file": "code/make_freeze_manifest.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "manifest tool: git -C <this repository> <args>"
+   },
+   {
+    "file": "code/make_freeze_params.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "freeze-parameter tool: git -C <this repository> <args>"
+   },
+   {
+    "file": "code/make_proposed_authorization.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "proposal tool: git -C <this repository> <args>"
+   },
+   {
+    "file": "code/checkpoint_push_p309.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "checkpoint push tool: git <args> in this repository"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "QC runner: read-only git -C <this repository> <args>"
+   },
+   {
+    "file": "code/p309_self_audit.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "self audit: git <args> in this repository"
+   },
+   {
+    "file": "start_state/verify_start_state.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 0,
+    "reason": "start-state check: git <args> in this repository"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "sh",
+    "kind": "git",
+    "leading": 1,
+    "reason": "QC11 sandbox runner: git -C <sandbox> <args>; callers pass the sandbox first"
+   },
+   {
+    "file": "tests/test_p309_guard.py",
+    "function": "sh",
+    "kind": "git",
+    "leading": 1,
+    "reason": "guard-test sandbox runner: git -C <sandbox> <args>; callers pass the sandbox first"
+   },
+   {
+    "file": "verify/scoped_sandbox.py",
+    "function": "_git",
+    "kind": "git",
+    "leading": 1,
+    "reason": "the verifier author's sandbox runner: git -C <cwd> <args>; callers pass the directory first"
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "_run_git",
+    "kind": "git",
+    "leading": 1,
+    "reason": "the verifier's runner: git -C <repo> + a list; callers pass the repository and a literal list",
+    "list": true
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "_git_ok",
+    "kind": "git",
+    "leading": 2,
+    "reason": "the verifier's checked runner: (repo, label, *git args)"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "run",
+    "kind": "argv",
+    "leading": 0,
+    "reason": "QC runner: runs an argv list (python scripts of the frozen tree or the archive mirror) with a timeout; every caller's argv is checked"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "qc_formal",
+    "kind": "script",
+    "leading": 0,
+    "reason": "QC runner: runs a python script of the frozen tree named literally by the caller (T7 still checks the driver modes)"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "research_test",
+    "kind": "script",
+    "leading": 1,
+    "reason": "QC runner: runs a research test of the archive mirror named literally by the caller"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "qc_research_simple",
+    "kind": "script",
+    "leading": 1,
+    "reason": "QC runner: QC01-QC04 run one research test of the archive mirror named literally by the caller"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "git_read",
+    "kind": "git",
+    "leading": 1,
+    "reason": "r2 host package: git -C <the P309 repository> <args> with a fixed hermetic environment; callers pass the repository first and only read verbs (rev-parse, symbolic-ref -q, for-each-ref, config --list, status)"
+   },
+   {
+    "file": "code/p309_topology_drill.py",
+    "function": "git",
+    "kind": "git",
+    "leading": 1,
+    "reason": "r2 topology drill: git -C <drill root, drill clone or drill control repository> <args> with a fixed hermetic environment; callers pass the directory first; every caller's verb is classified"
+   },
+   {
+    "file": "code/p309_topology_drill.py",
+    "function": "run_py",
+    "kind": "argv",
+    "leading": 0,
+    "reason": "r2 topology drill: runs a python argv of the drill clone's own files (scripts by path, or the drill's literal -c programs) with cwd in the clone and an environment built in the runner (no PYTHONPATH; the drill's scratch root); every caller's argv is checked"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_run",
+    "kind": "argv",
+    "leading": 0,
+    "list": true,
+    "reason": "local-mac adapter: runs only fixed absolute Darwin read-only probe argv with bounded timeout and no shell"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_sysctl",
+    "kind": "argv",
+    "leading": 0,
+    "list": false,
+    "reason": "local-mac adapter: validates one literal sysctl name before forwarding the fixed read-only probe"
+   }
+  ],
+  "reviewed_functions": [
+   {
+    "file": "code/p309_driver.py",
+    "function": "git",
+    "ast_sha256": "6da407af03f0c3a024065102f9d2c27adec4ba78b136a406124849ca6b5dbf35",
+    "permits": [
+     "process"
+    ],
+    "reason": "the driver's git runner: /usr/bin/git --no-replace-objects -C <repo> <args> with the driver's fixed environment; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "_spawn_job",
+    "ast_sha256": "5f7ab03a475f72f6634908429d5d428f9d534f972b1e5a1a3f094f402c5de724",
+    "permits": [
+     "process"
+    ],
+    "reason": "spawns one Stage-1 job: sys.executable -I -S -B <this driver file> _job <spec JSON>, with CPU and core rlimits and signals ignored; program, flags and mode are fixed, the spec is the job's data"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "exec_module",
+    "ast_sha256": "bc58173dd57e3f2064e28db0cd2a5182eafa11930412e6ce211d1045efc04d3b",
+    "permits": [
+     "dynamic_exec",
+     "introspection"
+    ],
+    "reason": "executes the bytes of a pinned consumer / RLR307 module in a fresh module; every caller passes read_pinned(...) (sha256 and git blob verified against the frozen manifest); registers the new module in sys.modules and executes into its __dict__ (R4F2-C1(b))"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "create_run_nonce",
+    "ast_sha256": "de62973e66d9f4b2ff90bcf9d41685cc6a1de17f6b0c6c3aed0d271458ca8070",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "creates the run nonce p309-run-nonce.json in the git dir (O_EXCL, O_NOFOLLOW, 0600; R4 NB6); not a ref"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "remove_run_nonce",
+    "ast_sha256": "2a75aa98195193f2eed14ca1af2094163093e19afe58b1a1bf59b0c1c01bef13",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "removes the run nonce from the git dir; not a ref"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "persist_emergency",
+    "ast_sha256": "231cda794f7545dc41fd28f50c537e0586685775cc62c9a0e9ba9fc78be85fea",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "writes the emergency evidence file in the git dir (O_EXCL, O_NOFOLLOW), reached only after the marker through after_marker; not a ref"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "run_execute",
+    "ast_sha256": "3eab4185400556f553c0cfd8eb395c07c60875107332bdfbd7c889bbce91a918",
+    "permits": [
+     "git_write"
+    ],
+    "reason": "CONTROL_FAILED path: git hash-object -w --stdin of the serialized record (object store only, no ref), then seal_blob (listed); before any marker"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git",
+    "ast_sha256": "654e71dd8ff38c63741b822aa7ae994f075469569d7d02f92312d6f6a494546d",
+    "permits": [
+     "process"
+    ],
+    "reason": "the guard's runner: git -C <repo> <args> with GIT_* removed and then the hermetic GIT_CONFIG_NOSYSTEM=1 / GIT_CONFIG_GLOBAL=/dev/null set (rev. 2c A45) from the environment; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git_bytes",
+    "ast_sha256": "c8af7037024be14427f311e603d87bec54c14bc98108e758d0403926d4847668",
+    "permits": [
+     "process"
+    ],
+    "reason": "the guard's runner (bytes): git -C <repo> <args> with GIT_* removed and then the hermetic GIT_CONFIG_NOSYSTEM=1 / GIT_CONFIG_GLOBAL=/dev/null set (rev. 2c A45); a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_git_ok",
+    "ast_sha256": "b4341f45d6d741c5ff04c0ca51c2aae03f465af627a1eb9cc3054583a0255e05",
+    "permits": [
+     "process"
+    ],
+    "reason": "the guard's runner (return code): git -C <repo> <args> with GIT_* removed and then the hermetic GIT_CONFIG_NOSYSTEM=1 / GIT_CONFIG_GLOBAL=/dev/null set (rev. 2c A45); a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/make_freeze_manifest.py",
+    "function": "git",
+    "ast_sha256": "840a70a7d5e7deca2a57b1045b618d13d610bcdf6c2866e9c5b91b073f553e11",
+    "permits": [
+     "process"
+    ],
+    "reason": "manifest tool runner: git -C <this repository> <args>, check=True; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/make_freeze_params.py",
+    "function": "git",
+    "ast_sha256": "098b4529e5e1f451c036d0a4fe26bc6c120a680f2f540b4b36b58b190d0e42c8",
+    "permits": [
+     "process"
+    ],
+    "reason": "freeze-parameter tool runner: git -C <this repository> <args>, check=True; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/make_proposed_authorization.py",
+    "function": "git",
+    "ast_sha256": "098b4529e5e1f451c036d0a4fe26bc6c120a680f2f540b4b36b58b190d0e42c8",
+    "permits": [
+     "process"
+    ],
+    "reason": "proposal tool runner: git -C <this repository> <args>, check=True; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/checkpoint_push_p309.py",
+    "function": "git",
+    "ast_sha256": "bf1a1f9dc2f20168af9571c4e7c561127ee7124f6b62cb595f3786bbef116cb3",
+    "permits": [
+     "process"
+    ],
+    "reason": "checkpoint push tool runner: git <args> in this repository; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_self_audit.py",
+    "function": "git",
+    "ast_sha256": "46d0fa84bf5b7b2a9ce15429dc3264d1ab1feccdb93b519099f1d743df22544a",
+    "permits": [
+     "process"
+    ],
+    "reason": "self-audit runner: git <args> in this repository, check=True; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "start_state/verify_start_state.py",
+    "function": "git",
+    "ast_sha256": "af8fe676bd4d1cfb93242f2984a57edd0128cfc73246c1a0f579638b1763f186",
+    "permits": [
+     "process"
+    ],
+    "reason": "start-state check runner: git <args> in this repository, check=True; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "git",
+    "ast_sha256": "cd913a26790149f0ed1802bfa6f7a86326e71d4eeea5d7bc7b2ca08bfe54f07d",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC runner: git -C <this repository> <args> (qc13 reads only); a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "run",
+    "ast_sha256": "c834625427077625441d17e9e965f870b7785a8c53d75e8ea9cdc45d01efd578",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC argv runner: subprocess.run(cmd, cwd, timeout) with P309_EVIDENCE_DIR set; a registered argv runner: every caller's argv is checked (python with a literal .py script)"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "qc_formal",
+    "ast_sha256": "8bc184214aea3dec1c3b7818f17de2ff0dec69c813c8d53f4ca0b1b56634972a",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC script runner: runs a python script of the frozen tree that the caller names literally (optionally -I -S -B); registered: callers are checked, and T7 checks the driver modes"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "research_test",
+    "ast_sha256": "01fae563f3b5931a26df7d29a5b15903ffb1f6b11ea1bce330f95a0ef55c3452",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC script runner: runs a research test of the archive mirror that the caller names literally (optionally -O); registered"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "qc_research_simple",
+    "ast_sha256": "675ccfbd330a86434d11356e12541344f36da2660969fd12bead3c395be50495",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC01-QC04: forwards the literal test name to research_test; registered"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "mirror",
+    "ast_sha256": "98254406862c93a64dcc1bd7be05227bb183b25bfcb79de9d9fab6273ab07cf7",
+    "permits": [
+     "process",
+     "forwards_operands"
+    ],
+    "reason": "git archive <freeze commit> <MIRROR_PATHS> piped into tar -x -C <scratch mirror>: a read-only export of the frozen commit into the scratchpad (no ref, no git dir); the parameter reaches only the archive's tree-ish operand",
+    "forwarded": {
+     "freeze_commit": {
+      "how": [
+       "end_of_options",
+       "option_argument"
+      ],
+      "options": [
+       "-C"
+      ]
+     }
+    }
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "sh",
+    "ast_sha256": "35dac82df16210d2c960491a6a24050558f9d727000de2b1e868d5715ff2357e",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC11 sandbox runner: git -C <sandbox> <args> with a test identity; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "commit",
+    "ast_sha256": "6d60ad1a459f23d399d07b44dbfee911bbf25bd989b5ad91c45bac309414b0fb",
+    "permits": [
+     "git_write"
+    ],
+    "reason": "QC11 plumbing commit in a scratch sandbox on a temporary index (read-tree, hash-object, update-index, write-tree, commit-tree); moves no ref"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "_stub_runner",
+    "ast_sha256": "6c587131dcbb521b99a4aba21770594b547ccce49b1b9a3f5d41a87660a34670",
+    "permits": [
+     "process"
+    ],
+    "reason": "QC11 Stage-1 job stub: python -c with generated code (a CPU-burn loop, or os.replace of the stub payload file into the job's output path) so that os.wait4 accounting is genuine; no git"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "new_sandbox",
+    "ast_sha256": "9996a15fcf9bc2aed654101afd5a56f9fb028aebff2141d43ac963346dc60124",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "writes objects/info/alternates and copies the shallow file into the NEW sandbox's git dir (read-only link to this repository's objects)"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "pre_marker_flows",
+    "ast_sha256": "e615cfb98bdc775f13b2b88985bac1a0d901e05a6f35f4aa9e62882282301af2",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "F22 / F22b plant an emergency file / a run nonce in the SANDBOX git dir to prove that execute refuses"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "post_marker_flows",
+    "ast_sha256": "c744bb8ef1f733861f378508b679264b53cf5a5f30d9f720cccc6f8c7d52d936",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "F40 / F41 plant emergency evidence in the SANDBOX git dir for the seal-only D5 gates"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "host_git_flows",
+    "ast_sha256": "546c9aa4c419328bcd38d57aacc9a5bc11626a96bb363c2c07b09aecb72805e3",
+    "permits": [
+     "gitdir_write",
+     "ref_file_write"
+    ],
+    "reason": "R4 follow-up 3 (NF8, NF7, R4F3-C1): H01-H07 plant a repository hook (a plain, non-executable file under hooks/) or a disallowed key (core.hooksPath) in the SANDBOX git dir's config, and restore it, to prove that execute, its re-checks and seal-only refuse with HOST_GIT before any ref write; sandbox only"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "validate_flows",
+    "ast_sha256": "51ed8ad87236ef634da0fa1fd1660d8ff6200df615095f8c280ffc40e05dc816",
+    "permits": [
+     "gitdir_write",
+     "ref_file_write"
+    ],
+    "reason": "R4 follow-up 3 (NF8): V11 plants a plain, non-executable hook file under the SANDBOX git dir's hooks/ to prove that validate-grant's host_git check fails (and only it)"
+   },
+   {
+    "file": "tests/test_p309_guard.py",
+    "function": "sh",
+    "ast_sha256": "6c0b4238be3d9649c1ebe601d12ad78e6d7863f261fc10ccf618b9d65c770e0f",
+    "permits": [
+     "process"
+    ],
+    "reason": "guard-test sandbox runner: git -C <sandbox> <args> with a test identity; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "tests/test_p309_guard.py",
+    "function": "commit",
+    "ast_sha256": "d27d0a160869e47363b04951dc24166e999567b2b2e915b828503025ab413a72",
+    "permits": [
+     "git_write"
+    ],
+    "reason": "guard-test plumbing commit in a scratch sandbox on a temporary index; moves no ref"
+   },
+   {
+    "file": "tests/test_p309_guard.py",
+    "function": "new_sandbox",
+    "ast_sha256": "51e3a6bb9e1b2caceb0b8693b494ded892e392612e04f03bcd58bb4c733ea572",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "writes objects/info/alternates and copies the shallow file into the NEW sandbox's git dir"
+   },
+   {
+    "file": "tests/test_p309_guard.py",
+    "function": "_fail_closed",
+    "ast_sha256": "4bac29589c390bfb745c857aac1cd119bbb26c8642a3b7212265190b6cb63756",
+    "permits": [
+     "runner_alias"
+    ],
+    "reason": "fault injection: replaces G._git_bytes by a raising stub for one admission decision and restores it (fail-closed test)"
+   },
+   {
+    "file": "tests/test_verify_scoped.py",
+    "function": "TestFC2Scoped.test_N10_production_cannot_be_synthesized",
+    "ast_sha256": "b11d41fde6c58ba71a48c7e921eae27a5a43e177096d27beb380219edb0d29cc",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "the verifier author's N10: writes a `.git` gitdir FILE into a scratch directory under the sandbox base (a fake worktree of this repository), asserts TestContext refuses it, and removes the directory; this repository's git dir is not written"
+   },
+   {
+    "file": "tests/test_verify_scoped.py",
+    "function": "TestFC2Scoped.test_N13_fail_closed",
+    "ast_sha256": "83f8185d2945f43c3faf9434564b0cd753fa6037a452465918d805f4d96d4cd1",
+    "permits": [
+     "gitdir_write",
+     "ref_file_write",
+     "runner_alias"
+    ],
+    "reason": "the verifier author's N13: renames the SANDBOX's .git/HEAD away and back (a Sandbox under the sandbox base, isolation asserted by its constructor) and replaces V._run_git by a raising stub (restored), to prove admission fails closed"
+   },
+   {
+    "file": "verify/scoped_sandbox.py",
+    "function": "_git",
+    "ast_sha256": "98218ce05a3d686f6eae848acd36a37739244432c7871a172378411bb218df8b",
+    "permits": [
+     "process"
+    ],
+    "reason": "the verifier author's sandbox runner: git -C <cwd> <args>; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "verify/scoped_sandbox.py",
+    "function": "Sandbox.__init__",
+    "ast_sha256": "a8a819ffde52c3078f9a78f9b047d6014f7077052f6bf0d4d3865d4ebccf4b94",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "writes objects/info/alternates and copies the shallow file into the new sandbox's git dir, after asserting that the git dir lies inside the sandbox"
+   },
+   {
+    "file": "verify/scoped_sandbox.py",
+    "function": "Sandbox._stage",
+    "ast_sha256": "71d8fa2b9780f655e1272a14df1896e2a1dd3de1c92baf1477d24a5055ef1676",
+    "permits": [
+     "git_write"
+    ],
+    "reason": "stages files into the sandbox index (hash-object -w, update-index, rm --cached); moves no ref"
+   },
+   {
+    "file": "verify/scoped_sandbox.py",
+    "function": "Sandbox.commit",
+    "ast_sha256": "08c6057bf62bbf441566e8dd4427e0a62b193b2d9171a63cfe0b96e15a826721",
+    "permits": [
+     "process",
+     "forwards_operands",
+     "gitdir_write"
+    ],
+    "reason": "builds git -C <sandbox> commit-tree <tree> -p <parent>... -m <message> as a list (the parameters reach only the parent and message operands) and removes its temporary index from the sandbox git dir",
+    "forwarded": {
+     "parents": {
+      "how": [
+       "option_argument",
+       "end_of_options"
+      ],
+      "options": [
+       "-p"
+      ]
+     },
+     "message": {
+      "how": "option_argument",
+      "options": [
+       "-m"
+      ]
+     }
+    }
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "_run_git",
+    "ast_sha256": "c058cd12ec09ded37e0255c3d2abc7d82a42256415376f882b1080c742a8ac0c",
+    "permits": [
+     "process"
+    ],
+    "reason": "the verifier's runner: git -C <repo> + a literal list (GIT_PAGER, GIT_OPTIONAL_LOCKS=0); a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "_git_ok",
+    "ast_sha256": "e6213c0d720d22b302aeea9d12b02e6ad96a3055e169c82f190bcd5b70b9ee7a",
+    "permits": [
+     "process"
+    ],
+    "reason": "the verifier's checked runner: forwards (repo, *args) to _run_git; a registered git runner (process_policy.git_runners): the scanner classifies every caller's verb"
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "_changed_paths",
+    "ast_sha256": "0e1c9cf13d35ad1897e63c2e06f12f9a54ca2740f477f83dea9801ec639fb850",
+    "permits": [
+     "process",
+     "forwards_operands"
+    ],
+    "reason": "git diff-tree --no-commit-id --name-only -r <extra> <commit> (read); `extra` is a literal option tuple from its callers ('--diff-filter=A' or none)",
+    "forwarded": {
+     "extra": {
+      "how": "literal_callers",
+      "options": [
+       "--diff-filter="
+      ]
+     }
+    }
+   },
+   {
+    "file": "tests/test_p309_site_backstop.py",
+    "function": "plant_nonce",
+    "ast_sha256": "13bddb370eb9717115c2126547c8dbda3ed305d49f865b5a1301b0327d121c5b",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "writes a run nonce (this or another pid) into a SANDBOX git dir for the backstop controls"
+   },
+   {
+    "file": "tests/test_p309_site_backstop.py",
+    "function": "drop_nonce",
+    "ast_sha256": "3bae2eec6e69e17c2a2dab83b56f71317811ec2c3187de5e376d3fdaff0e8213",
+    "permits": [
+     "gitdir_write"
+    ],
+    "reason": "removes that nonce from the SANDBOX git dir"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "_ind",
+    "ast_sha256": "890621391f166bd8f76fbe275b49b17c75d470dde6f2dcab6829ec85a3cfb290",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "reads the isolated RLR307 reconstruction module back from sys.modules (loaded by load_rlr307)"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "job_stage1a",
+    "ast_sha256": "0ee1beae5bb5008461043467f742eb4cc2a57f01a7f876c4959777faf0ef8af5",
+    "permits": [
+     "introspection",
+     "import:importlib.util"
+    ],
+    "reason": "a Stage-1a job re-verifies the pins of the modules it runs (srk_envelope and srk_float through sys.modules) and loads the pinned variant from its file with importlib.util (spec_from_file_location / module_from_spec)"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "function": "_load_certifier_isolated",
+    "ast_sha256": "2d8d15737ab3ad64202f40bcadb8379aea28ddc2bdd6fcdfba42534f9173eca3",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "saves, isolates and restores the module table (sys.modules) around the certifier's isolated load (FE-8)"
+   },
+   {
+    "file": "code/p309_postexec.py",
+    "function": "reverify",
+    "ast_sha256": "40c2a2fd8562a85c07591725193ce5a0ea10b607f42b3857874da710806256f3",
+    "permits": [
+     "import:importlib.util"
+    ],
+    "reason": "loads the pinned variant from its file with importlib.util for the review-mode re-verification (P10)"
+   },
+   {
+    "file": "code/p309_rehearse.py",
+    "function": "decoy_gate",
+    "ast_sha256": "0d29ba3755ce438b9c9e777618b5f41cb1ef8f178aaa74f546bac3911f01fe99",
+    "permits": [
+     "import:importlib.util"
+    ],
+    "reason": "loads the pinned variant from its file with importlib.util for the rehearsal's in-process verdicts"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_ProducerAdapter.__getattr__",
+    "ast_sha256": "beae3fc5a0132f7fe32ddf386f6952720ad70ad29d4883ea0758ab6e1e46b4d0",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "the producer adapter forwards every attribute it does not override to the research guard (getattr with the requested name)"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "TestContext.__init__",
+    "ast_sha256": "d9e68b2b613bc4e3b846430f292734aa1b695b7578de230c0a0c9306721db9c6",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "sets the immutable context's repository with object.__setattr__ (the class forbids __setattr__)"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_ProducerAdapter.__init__",
+    "ast_sha256": "e78ebfea16708c6f16902c463e8ae96fc8c27872debac928a7f4e5d735c79054",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "sets the immutable adapter's fields with object.__setattr__"
+   },
+   {
+    "file": "code/p309_guard.py",
+    "function": "_Production.__init__",
+    "ast_sha256": "43a86aa4606a8511dc1847204595f77c3e3956031dad24a8f9610b6bcb51e598",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "copies the guard's module-level production constants (globals()) into the immutable production context"
+   },
+   {
+    "file": "tests/test_p309_exactly_once.py",
+    "function": "stage_flows",
+    "ast_sha256": "baeda306fc89c779905dc93ce03c5340d77044c4d5670481ce3a093f41a5ed1f",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "S13 compares the module table (sys.modules) before and after the Stage-1b isolated load"
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "TestContext.__init__",
+    "ast_sha256": "2afbf307f49119f37622a13d3655f1bc782dcbdea77c8e0cf24660ef1864563b",
+    "permits": [
+     "introspection"
+    ],
+    "reason": "the verifier author's immutable TestContext sets its root with object.__setattr__"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "system_reads",
+    "ast_sha256": "91c83aa07b10960085c56ec6f095f35f165be87df59a0b320dbb32755913b1f6",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 host package: seven fixed read-only argvs (systemd-detect-virt, systemd-detect-virt --container, journalctl --list-boots, journalctl -k --since -30d, systemctl is-active unattended-upgrades.service, systemctl is-enabled dnf-automatic.timer, git version), each only if its program exists; no parameter"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "ntp_status",
+    "ast_sha256": "aa74fb15029d0f77e0baccdf5c41fc064d8a2ea123005f86f11ea508366e3487",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 host package: timedatectl show -p NTPSynchronized --value (read-only); no parameter"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "git_read",
+    "ast_sha256": "d817e314cd777d717c1735de64f3f160c356c0447ac88ad174e4e6e9cfc3e938",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 host package: the registered git runner (git -C <P309 repository> <args>; fixed hermetic env)"
+   },
+   {
+    "file": "code/p309_launch.py",
+    "function": "loaded_p309_units",
+    "ast_sha256": "564efd36ecdc5b95cce84d7bfd9a3681499872f0c53951f284c3dd2565bec80c",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 launcher: systemctl list-units --all --no-legend --plain (read-only), filtered to p309-r2-*; no parameter"
+   },
+   {
+    "file": "code/p309_launch.py",
+    "function": "main",
+    "ast_sha256": "420f991897dcb86bdfd3c12e0600bd544683e4a20d861fd2149f90d01e81144f",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 launcher: runs exactly one systemd or reviewed local-mac/cloud process-group command after gates; no retry; command is bound in the launch record"
+   },
+   {
+    "file": "code/p309_topology_drill.py",
+    "function": "git",
+    "ast_sha256": "9bc80915bcd2b8b6e88311d073061e5ff63f84f83e5434c43f8811f0802d19ff",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 topology drill: the registered git runner (fixed hermetic env with a drill identity)"
+   },
+   {
+    "file": "code/p309_topology_drill.py",
+    "function": "run_py",
+    "ast_sha256": "ef69938981a1e5f75568c92d3aa8565ca7c4415d768ddecf7877543a75e13ad4",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 topology drill: the registered argv runner (python of the drill clone's files; environment built here without PYTHONPATH)"
+   },
+   {
+    "file": "code/p309_topology_drill.py",
+    "function": "controls",
+    "ast_sha256": "5930c65d55e05141292ad968a8eb4429ea5642d28e9f4117fde3b30da0e5df71",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 topology drill: runs the two R2-M01 mutant harness copies by path (written into the drill clone only, then deleted), through run_py"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "start_qhost_monitor",
+    "ast_sha256": "489721f2de827a5d72959827d61f781bbf2ecec90358ea6ed94c0034fb44cc65",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 Q-HOST (P10): starts the p309_host.py qhost-monitor of this frozen tree as a child (python + a literal .py script), its output into the attempt; the monitor signals only this process"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "unit_properties",
+    "ast_sha256": "fac8eee61eb56787bb03ca4452b277bafb76b78f2fbcc3549f471b88aaf5281d",
+    "permits": [
+     "process",
+     "proc_read"
+    ],
+    "reason": "r2 delta review C9: `systemctl show --no-pager -p <fixed list> -- <unit>` (read-only) for the P309 unit named in this process's own /proc/self/cgroup (matched against p309-r2-(drill|qualify|hostrerun)-<utc>.service); no parameter; inaccessible paths and the foreign-roots variable are returned only as sha256"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "qhost_monitor",
+    "ast_sha256": "1123f5f22ee76e9f09555ac659cedcf1f0e8cd06b3f6ca5878cdec80a7d95427",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 Q-HOST (P10; follow-up SF1): the monitor loop. It samples /proc through its MonitorIO, writes a start-of-sample row and a result row per sample with monotonic times, and on a failed sample calls io.signal_parent once and returns; it sends no signal itself"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "kill_own_descendants",
+    "ast_sha256": "8738fe91b3ad5fc091f5b62870f8dc6d46f92844c9e03b2e1266945718d17186",
+    "permits": [
+     "proc_read",
+     "signal"
+    ],
+    "reason": "r2 delta review C5 (follow-up FU2, V7, W1): SIGSTOP then SIGKILL of the calling process's own descendants only (the /proc ppid tree below os.getpid(), walked again until nothing new appears and every descendant seen is stopped; every signal only to a pid whose start time is still the one recorded); the runner calls it on a Q-HOST abort"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "proc_access",
+    "ast_sha256": "4887c5de6b6b961fca5077836d4066cf9ae7bd31da8646516795db15661d4dd6",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc listing, mountinfo and pid owners (P9 visibility)"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "_own_tree",
+    "ast_sha256": "456bc0253fb24f90f2974721dec51e0280d66156ec17cfd5107dfef3b98b5bad",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc/<pid>/stat of this process's ancestors"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "_snapshot",
+    "ast_sha256": "813ea689736e2f2b26a806376a2766f566a8dfc88ae86b82a1546d6492ba6f03",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc/<pid>/stat, cmdline, cwd (readlink) and cgroup of every process (cwd only to classify; never recorded)"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "processes",
+    "ast_sha256": "05ddc2e55b4bfcd7c61231963479d09be9eb1abad5a92f727583ba1fdd68aac5",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): two _snapshot samples; records only pid, uid, tag, CPU fraction, cmdline sha256, heavy flag"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "provenance",
+    "ast_sha256": "46a3d66a2fff62a832a5fa297aef0cdf1ede77c7a5ea9aa6fa4f939f104b7021",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): boot id, machine-id and hostname (as sha256), /proc clocks, glibc, interpreter"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "mem_available_gb",
+    "ast_sha256": "38b8f7e4582239a22ff80c98366416e371539490a2d4cdea15ea53a550d85c76",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc/meminfo"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "_children_map",
+    "ast_sha256": "a93ee9e6575488f683013360449005464306f7836d5f1f943065ea689780c298",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc/<pid>/stat parent pids (for kill_own_descendants)"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "audit",
+    "ast_sha256": "917c02750c785c08b20fcd47502767e633ee0dfd98a7d543e2ef541f279835b8",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 addendum 1 P4 / delta review A13: a /proc-reading function of the host package (read-only): /proc/cpuinfo, /proc/meminfo, /proc/uptime and processes() for the read-only 8a audit"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "stop_qhost_monitor",
+    "ast_sha256": "d033e684902dc2b368b4de62a9b404b5024668ba683db59471e4d4cc077486c5",
+    "permits": [
+     "signal"
+    ],
+    "reason": "r2 Q-HOST (P10, C4): terminates (then, after 30 s, kills) its own monitor child only, after noting whether it was still alive"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "stop",
+    "ast_sha256": "1c47d58bc1964755c2a0f5fd33a1abce1ba1255d2f07a75bf5703137854d2118",
+    "permits": [
+     "signal"
+    ],
+    "reason": "r2 delta review C11: SIGKILLs and reaps one TEST child process of this test (Popen.kill on its own child only)"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_p02",
+    "ast_sha256": "2c6aeb7d1cb7745e9a1244fae8fd8af100fcd87224fe2877c23eb4decd97933a",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 delta review C2/C11: setpriv (root only) starts one TEST busy python under TEST uid 64011 with its cwd in a mode-700 TEST root under P309_SCRATCH_ROOT, and runs the host package's gate (the committed p309_host.py fed on standard input) under TEST uid 64012; both literal argvs; the busy process is killed and reaped"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "launcher",
+    "ast_sha256": "1fb8af6128f60da593b87924a4fe546dd55adf4c8454fbbdeab1937bcad32970",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 delta review C11: runs code/p309_launch.py (a literal .py of this tree) with a fixed environment (PATH, LC_ALL, HOME and the TEST P309_SCRATCH_ROOT); refusal and --print-only cases only, nothing is launched"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_q",
+    "ast_sha256": "2e13935e697492fbc44c12db235c33deea92938557e0b94cfc8ccf826c32b361",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 delta review C11: runs the literal Q_CODE program (qhost_preflight refusal cases) with this process's environment minus INVOCATION_ID and P309_LAUNCH_RECORD, plus a TEST launch record path; this process's environment is never changed"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_k01",
+    "ast_sha256": "3a1d5579ec3efa48fb50956e50697e1894d816ca7f4328e6077a6ff60410d767",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 delta review C5 / follow-up FU2: runs the literal TREE program with this environment plus P309_TEST_CODE; TREE builds a TEST tree from its own literal MID, LEAF and FORKER programs (two FORKER descendants keep starting TEST children during the call) and calls kill_own_descendants on it; an outside TEST process (outside()) must stay untouched; every process carries a random TEST token"
+   },
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "function": "verify_cert",
+    "ast_sha256": "065640ec6c2f855caf2bdf1f9e5ed975dd5baf798784ca4478dd21ee63dbbad8",
+    "permits": [
+     "signal"
+    ],
+    "reason": "r2 delta review A7 (registration only; the verifier variant is unchanged): pool.terminate() of the verifier's own multiprocessing pool, on its own worker processes"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_a01",
+    "ast_sha256": "000341bab681f96f39a0a2871fd690f6adcc58b2fa00f86a6715c78ec1d3c6ae",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 follow-up FU2 (b), W7: runs the literal ABORT program with this environment plus P309_TEST_CODE and P309_TEST_DIR (a TEST directory under P309_SCRATCH_ROOT); ABORT installs the runner's own _qhost_abort with the attempt pointed at that TEST directory (label host_rerun: nothing is written in qualification/), starts TEST FORKER processes that keep forking until the abort, then a real monitor with a failing baseline; it must exit 3 after killing its TEST tree. The abort's own ledger row goes to the namespace ledger, preceded by this case's explanatory row (QC12 T7 forbids redirecting the ledger)"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "live_with",
+    "ast_sha256": "d125146c6248e2f48fa578dac70aee4f8023d3f986f2fda5e214de46dceead58",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up FU2: reads /proc/<pid>/cmdline and stat to find live processes carrying a TEST token (read-only)"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "in_unit",
+    "ast_sha256": "751f5b48accbd70929a9f758d4a1fec4446e6ab29c385a3b800dfada9677c586",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 delta review C11: reads /proc/self/cgroup (read-only)"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "_start_time",
+    "ast_sha256": "07c9ee6b27de816be427d4ee9d92e1795bfa7cf8122f161f23eb3219c40504ab",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up V7: /proc/<pid>/stat start time, so that kill_own_descendants never signals a reused pid"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "exclusion_gate",
+    "ast_sha256": "9dde2bdbafe678f2f1ccc8f04cde79da680d2c069d7fb966298ca13881dc1b98",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up V6 (register): the gate reads /proc through proc_access, processes and mem_available_gb, and the load average"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "durability_preflight",
+    "ast_sha256": "0b7a127562ea12bebcc0ce37c7028d52a3ae9b00e9b6de53451303897dc85cc3",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up V6 (register): reads /proc/1/comm and, through provenance, /proc clocks and ids"
+   },
+   {
+    "file": "code/p309_qualify.py",
+    "function": "qhost_preflight",
+    "ast_sha256": "6b930d3524b258741e20ae3ee848388a1a3fbc8e106b76ecec6ef26bb9e0a712",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up V6 (register): reads /proc/self/cgroup and, through p309_host, the unit properties and provenance"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "kill_token",
+    "ast_sha256": "36c6fa56fad64f9b1f4bc49ab2df22519baa362971ee687875294851d0e7b410",
+    "permits": [
+     "proc_read",
+     "signal"
+    ],
+    "reason": "r2 follow-up FU2, X4: cleanup after a failed K01/K02/A01 run; SIGKILLs only live processes whose argv carries the run's random TEST token (only processes the test itself started carry it), repeating until none is left"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "MonitorIO.signal_parent",
+    "ast_sha256": "3524269924c5cbd8026b374ad3c6762b61010df7e6197bec6d4d8be3f06ae650",
+    "permits": [
+     "signal"
+    ],
+    "reason": "r2 Q-HOST (P10; follow-up W2): the host package's one signal, os.kill(parent, SIGTERM) to the monitor's own parent (the P309 runner), sent only if os.getppid() is still that parent immediately before"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "MonitorIO.sample",
+    "ast_sha256": "74b9e829a5f234084be164a88495089164a8be159ce5a0ee29c8ffd57cf60d14",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 Q-HOST (follow-up SF1): one monitor sample, provenance() and processes() (/proc reads)"
+   },
+   {
+    "file": "code/p309_host.py",
+    "function": "_state",
+    "ast_sha256": "d93a8b29a791f130d8e37761fe26c51ed1e8cf76a699a33fa0f5f3ed27d62368",
+    "permits": [
+     "proc_read"
+    ],
+    "reason": "r2 follow-up W1: /proc/<pid>/stat process state, so that kill_own_descendants waits until every SIGSTOP has taken effect"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_u",
+    "ast_sha256": "d909f0c2da04cfc8c9e3c584c504a197632f90460764789a2b3be716b0f68f59",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 follow-up W6, X5 (worker tier only): inside the launched unit, runs the literal Q_CODE program (qhost_preflight) with this environment and P309_LAUNCH_RECORD / P309_HOST_CONFIG pointed at TEST copies in a mode-700 directory under the launch's scratch root (the configuration copy holds TEST bytes only; the record copies are of the redacted launch record), removed at the end; outside a unit it runs nothing"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_k02",
+    "ast_sha256": "8097ebf4e95e59060548378425ccec4afeaad62ab4902413f2c5b9c05fccfcde",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 follow-up X2: runs the literal SLOWTREE program three times with this environment plus P309_TEST_CODE; SLOWTREE starts two TEST SLOWFORKER processes (512 MB resident, starting TEST children with a real fork for at most 30 s) and calls kill_own_descendants on them; every process carries a random TEST token; anything left is killed by kill_token"
+   },
+   {
+    "file": "tests/test_p309_host_controls.py",
+    "function": "case_r01",
+    "ast_sha256": "d943e0f879126e315a17585797e4c62cce5cb3023e74670aea2b35ac32abb65c",
+    "permits": [
+     "process"
+    ],
+    "reason": "r2 follow-up X3: runs the literal RUNSTOP program with this environment plus P309_TEST_CODE and P309_TEST_DIR (a TEST directory under P309_SCRATCH_ROOT); RUNSTOP runs the runner's own start_qhost_monitor / stop_qhost_monitor with a real monitor (interval 4 s; attempt in the TEST directory, label host_rerun: nothing is written in qualification/)"
+   },
+   {
+    "file": "code/p309_cloud.py",
+    "function": "kill_process_group",
+    "permits": [
+     "signal"
+    ],
+    "reason": "Cloud supervisor may terminate only its own child process group.",
+    "ast_sha256": "3dd4646e0f08d0e5ec8a8f836d983cfd71e7d06280c41e85da78aa8dde0a5673"
+   },
+   {
+    "file": "code/p309_cloud.py",
+    "function": "run_cloud",
+    "permits": [
+     "process"
+    ],
+    "reason": "supervisor starts exactly one reviewed Cloud or local-mac command in a new POSIX session and monitors traffic; no retry.",
+    "ast_sha256": "f669e57e61ff7ab721602ffd7eacd9b24a83a03dade2682b200eaad412e3ff42"
+   },
+   {
+    "file": "code/p309_cloud_execute.py",
+    "function": "preflight_execute",
+    "permits": [
+     "process"
+    ],
+    "reason": "Cloud boundary invokes the existing driver validate-grant read-only CLI before any execution.",
+    "ast_sha256": "e5a71f37c7385a7e9cad42fcf7f3124be4111004fb12fab15e5d55dbd47ea7ca"
+   },
+   {
+    "file": "code/p309_cloud.py",
+    "function": "_spawn_cloud",
+    "permits": [
+     "process"
+    ],
+    "reason": "Cloud supervisor starts the caller-bound command in a new POSIX session; the command is set only by run_cloud.",
+    "ast_sha256": "a7f82b69d26c47d7c500c8b2285c408bd331510779c4c3c9b418309f793392b3"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_run",
+    "ast_sha256": "d3f9511449c0af476d88b308524e6b4c3edf3bff3f1b2b13887bd7276e34bf59",
+    "permits": [
+     "process"
+    ],
+    "reason": "approved local-mac adapter boundary: only fixed absolute Darwin probes (sysctl, ioreg, netstat, vm_stat, ps), no shell, bounded timeout and read-only output"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_sysctl",
+    "ast_sha256": "b39d877650e13b56759e6c3cb56e3e009e04a3336f54cbf7298ffac4c061e985",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed read-only Darwin probe through the reviewed _run boundary; no shell or mutable command"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "read_net_bytes",
+    "ast_sha256": "fbf0655a7d056e1f77da05a76696b93a8f3d94136e52b733b84eed40eb759697",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed read-only Darwin probe through the reviewed _run boundary; no shell or mutable command"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_machine_uuid",
+    "ast_sha256": "86a3439311272073df9573a0df897b04d99d1072a098f5216e48ecb8e17b2d7d",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed read-only Darwin probe through the reviewed _run boundary; no shell or mutable command"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "available_memory_gb",
+    "ast_sha256": "881ded7a113b2311ab32acd03e7d1442c9a7199765e83c473aa4b7c63a1c0999",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed read-only Darwin probe through the reviewed _run boundary; no shell or mutable command"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "snapshot",
+    "ast_sha256": "07f1ddb2f83b3c63c898cfee3dc9761e263c57d2871c68e7f7618d4400c53fc5",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed read-only Darwin probe through the reviewed _run boundary; no shell or mutable command"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "runtime_identity",
+    "ast_sha256": "621eba11032f9cb7cfcf8108e8f1c30c8ce5d0445b9e9092989944acecae45fc",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed validated sysctl probe; output is parsed into runtime/boot identity only"
+   },
+   {
+    "file": "code/p309_mac.py",
+    "function": "_boot_seconds",
+    "ast_sha256": "f61aa500a0d2bd8bd1fdcc5cfc106fa5cd896ca8e89236dda2538a4652a20e8c",
+    "permits": [
+     "process"
+    ],
+    "reason": "local-mac adapter: fixed validated sysctl probe; output is parsed into runtime/boot identity only"
+   }
+  ],
+  "git_forbidden_options_note": "global options before the verb are allowlisted (git_global_options_*; anything else, e.g. -c, --git-dir, --work-tree, --exec-path, --namespace, is a finding); after the verb the listed options (program execution, output files, templates, prefixes, remotes) are findings",
+  "git_verb_options": {
+   "cat-file": [
+    "-e"
+   ],
+   "checkout": [
+    "--detach",
+    "-q"
+   ],
+   "commit": [
+    "--allow-empty",
+    "--quiet",
+    "-m",
+    "-q"
+   ],
+   "commit-tree": [
+    "-F",
+    "-m",
+    "-p"
+   ],
+   "config": [
+    "--list",
+    "--show-scope",
+    "--name-only"
+   ],
+   "diff": [
+    "--name-only"
+   ],
+   "diff-tree": [
+    "--name-only",
+    "--no-commit-id",
+    "-r"
+   ],
+   "fetch": [],
+   "for-each-ref": [
+    "--format="
+   ],
+   "hash-object": [
+    "--stdin",
+    "-w"
+   ],
+   "init": [
+    "--quiet",
+    "-q"
+   ],
+   "log": [
+    "--all",
+    "--diff-filter=",
+    "--format=",
+    "-1"
+   ],
+   "ls-files": [
+    "--exclude-standard",
+    "--others"
+   ],
+   "ls-remote": [],
+   "ls-tree": [
+    "--name-only",
+    "-r"
+   ],
+   "merge-base": [
+    "--is-ancestor"
+   ],
+   "push": [
+    "--dry-run",
+    "--porcelain"
+   ],
+   "read-tree": [],
+   "remote": [],
+   "reset": [
+    "--hard",
+    "-q",
+    "--mixed"
+   ],
+   "rev-list": [
+    "--all",
+    "--ancestry-path",
+    "--not",
+    "--parents",
+    "-n",
+    "--reverse"
+   ],
+   "rev-parse": [
+    "--abbrev-ref",
+    "--git-common-dir",
+    "--git-dir",
+    "--git-path",
+    "--path-format=",
+    "--quiet",
+    "--show-toplevel",
+    "--verify",
+    "-q"
+   ],
+   "rm": [
+    "--cached",
+    "--quiet"
+   ],
+   "show": [],
+   "sparse-checkout": [
+    "--no-cone"
+   ],
+   "status": [
+    "--ignored",
+    "--porcelain",
+    "--untracked-files="
+   ],
+   "symbolic-ref": [
+    "-q"
+   ],
+   "update-index": [
+    "--add",
+    "--cacheinfo",
+    "--force-remove"
+   ],
+   "update-ref": [
+    "-d"
+   ],
+   "var": [],
+   "write-tree": [],
+   "archive": [],
+   "add": [],
+   "clone": [
+    "-q",
+    "--single-branch",
+    "--branch"
+   ],
+   "version": []
+  },
+  "git_verb_options_rule": "R4F2-C1(e): a literal option after the verb must be on that verb's list (an entry ending in '=' allows its prefix); a verb absent from the map takes no option; the lists are exactly the options the genuine tree uses (plus --end-of-options for the archive mirror and the scope listing of check_host_git)",
+  "env_keys": [
+   "GIT_INDEX_FILE"
+  ],
+  "env_rule": "R4F2-C1(d): outside a reviewed runner, env / env_extra of a process or runner call is None, a fixed module-level environment, dict(<fixed>) or a dict literal (optionally **<fixed>) whose literal keys are in env_keys, or a local bound only to such values; os.environ mutation is a finding",
+  "proc_read_note": "r2 follow-up V6: the permit 'proc_read' is a REGISTER of the functions that read /proc, kept for review; the scanner does not enforce it (no finding kind depends on it). Every listed entry is AST-pinned like the others, so a change to one shows as a stale pin until it is re-reviewed."
+ },
+ "t7_exemptions_rule": "R4 follow-up F1(c): a test file listed here (module AST sha256, the exempted QC12 T7 rules, a reason) is exempt from exactly those rules; any change to the file's AST voids the exemption; entries are added only by review, and code/p309_scan_pins.py refreshes the hashes of listed entries before the freeze only",
+ "t7_exemptions": [
+  {
+   "file": "tests/test_p309_guard.py",
+   "rules": [
+    "PRODUCTION_REFERENCE",
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "3e546d6ce69ab8a6d7e81d898d9a025a758682ab299c5c3952724b8aef29ede8",
+   "reason": "the guard's own tests: S1 asserts that the guard's PRODUCTION context is immutable (an attempted store must raise), the production-context refusals of the REAL band run with no grant in existence, and _fail_closed swaps G._git_bytes for a raising stub and restores it; the guard never moves a ref and no driver site is referenced"
+  },
+  {
+   "file": "tests/test_p309_site_backstop.py",
+   "rules": [
+    "FORBIDDEN_NAME",
+    "PRODUCTION_REFERENCE"
+   ],
+   "ast_sha256": "e129430c3290ff59193054d70f03163d3d424655d8c6c7c6a6dfd7feeb584d79",
+   "reason": "the runtime backstop controls (R4F F1(a)) must call the two sites, the execute-context assertion and the mode switch; every site call gets a SANDBOX context on a scratch sandbox with the TEST names; the production guard context and marker NAME appear only inside SANDBOX-kind shape controls, which are refused (CONTEXT) before any site check"
+  },
+  {
+   "file": "code/p309_postexec.py",
+   "rules": [
+    "FORBIDDEN_NAME"
+   ],
+   "ast_sha256": "0f871dd2c669685b82e13ea7f3072834287bfe83bdba6d1c2920c05c33b6f6bd",
+   "reason": "R4F2-C1(h), replacing the former blanket T7 exemption: the post-execution tool must name production_context and reverify_production (it re-verifies the sealed production record); it is read-only and creates no ref"
+  },
+  {
+   "file": "code/p309_env.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "fd338ff88ad58c070b1a36edce2930cfc2e06d52df2beb6a9a0174076fba382a",
+   "reason": "points the research guard's two ledger paths (q309_guard.EXEC_LEDGER / EXPOSURE_LEDGER) at this namespace's ledgers, so that no formal run writes a research file"
+  },
+  {
+   "file": "code/p309_scan.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "3d4c27765cee9bd4755d7126382d3ca54c007f9f940d2183102a1076b976fc35",
+   "reason": "points the research scanner at the scanned root (q309_guard.NS) before calling it"
+  },
+  {
+   "file": "code/checkpoint_push_p309.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "e022f018573dbed9aedf7cc492dac3ead043da93cdd9dd4de75f88857261be65",
+   "reason": "the research-namespace scan in its `python -c` child points the research scanner at the research root (q309_guard.NS)"
+  },
+  {
+   "file": "tests/test_p309_exactly_once.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "4a2177e01d15ae85c47e78b35cf46c318a50e6f81a451dd038d3a862edd65712",
+   "reason": "F-flow stub: replaces the driver's persist_emergency by a raising stub and restores it, to prove CONSUMED_UNRECORDED when both evidence channels fail; the stub is not a site and moves no ref"
+  },
+  {
+   "file": "tests/test_verify_scoped.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "0ebcd94a496e58ebc95914273e7c12c08b580cc33416b2ef4d015b597927f24a",
+   "reason": "the verifier author's tests: a tripwire on V.prepare (installed and restored), V.CTX for the shared test context, and N13's fault injection on V._run_git (restored); the variant moves no ref"
+  },
+  {
+   "file": "verify/run_verify_all_scoped.py",
+   "rules": [
+    "MODULE_ATTRIBUTE_STORE"
+   ],
+   "ast_sha256": "5ede1f0f961e49901f41b5563809233753e749e0a3fc0d3dd28f831130e934b3",
+   "reason": "the verifier author's batch runner installs and later restores a tripwire on V.prepare around the unit tests"
+  }
+ ],
+ "import_policy": {
+  "rule": "R4F2-C1(a): every module imported by a file under code/, tests/, verify/ or start_state/ (or inside one of their `python -c` strings) is on that directory's list; a forbidden module is allowed only inside a reviewed function with the permit 'import:<module>', or at module level by a module_level_exemptions entry bound to the file's AST sha256; relative imports are findings",
+  "forbidden": [
+   "ctypes",
+   "cffi",
+   "runpy",
+   "pickle",
+   "marshal",
+   "shelve",
+   "code",
+   "codeop",
+   "inspect",
+   "gc",
+   "multiprocessing",
+   "concurrent",
+   "pty",
+   "builtins",
+   "importlib.machinery",
+   "importlib.util",
+   "importlib.abc"
+  ],
+  "allowed": {
+   "code": [
+    "__future__",
+    "argparse",
+    "ast",
+    "datetime",
+    "fractions",
+    "hashlib",
+    "json",
+    "os",
+    "p309_driver",
+    "p309_env",
+    "p309_guard",
+    "p309_host",
+    "p309_qualify",
+    "p309_rehearse",
+    "p309_scan",
+    "pathlib",
+    "platform",
+    "pwd",
+    "q309_guard",
+    "random",
+    "re",
+    "resource",
+    "shutil",
+    "signal",
+    "socket",
+    "srk_adapter",
+    "srk_certify",
+    "srk_gate",
+    "srk_kernel",
+    "stat",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "time",
+    "types",
+    "urllib",
+    "urllib.request",
+    "dataclasses",
+    "typing",
+    "p309_cloud",
+    "p309_mac"
+   ],
+   "tests": [
+    "__future__",
+    "ast",
+    "copy",
+    "datetime",
+    "fractions",
+    "glob",
+    "hashlib",
+    "importlib",
+    "json",
+    "make_freeze_manifest",
+    "math",
+    "os",
+    "p309_driver",
+    "p309_env",
+    "p309_guard",
+    "p309_host",
+    "p309_launch",
+    "p309_postexec",
+    "p309_qualify",
+    "p309_rehearse",
+    "p309_scan",
+    "p309_static_check",
+    "pathlib",
+    "platform",
+    "random",
+    "re",
+    "resource",
+    "scoped_sandbox",
+    "shutil",
+    "signal",
+    "srk_certify",
+    "srk_gate",
+    "srk_kernel",
+    "srk_verify_indep_scoped",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "test_p309_exactly_once",
+    "time",
+    "types",
+    "unittest",
+    "p309_cloud",
+    "p309_mac"
+   ],
+   "verify": [
+    "argparse",
+    "copy",
+    "datetime",
+    "fractions",
+    "functools",
+    "glob",
+    "hashlib",
+    "json",
+    "math",
+    "os",
+    "p309_env",
+    "platform",
+    "re",
+    "scoped_sandbox",
+    "shutil",
+    "socket",
+    "srk_verify_indep_scoped",
+    "subprocess",
+    "sys",
+    "test_verify_scoped",
+    "time",
+    "types",
+    "unittest",
+    "uuid"
+   ],
+   "start_state": [
+    "hashlib",
+    "json",
+    "subprocess",
+    "sys"
+   ]
+  },
+  "module_level_exemptions": [
+   {
+    "file": "verify/srk_verify_indep_scoped.py",
+    "module": "multiprocessing",
+    "ast_sha256": "56528523686818a0dee8cc7513af42d68e89e8455ceaa152d86c509a3e241247",
+    "reason": "the verifier author's variant: a worker pool for batch verification; the workers run functions of this scanned file; no program is started"
+   },
+   {
+    "file": "verify/run_verify_all_scoped.py",
+    "module": "multiprocessing",
+    "ast_sha256": "5ede1f0f961e49901f41b5563809233753e749e0a3fc0d3dd28f831130e934b3",
+    "reason": "the verifier author's batch runner: a worker pool over the variant's own functions; no program is started"
+   }
+  ],
+  "r2_additions": {
+   "code": {
+    "p309_host": "r2 R2-I4/R2-I6: the read-only host package (provenance, Q-HOST continuity, exclusion gate, isolation, durability preflight, P309_SCRATCH_ROOT validation); imported by p309_env.scratch_dir (lazily), the launcher, the runner's Q-HOST and the drill",
+    "urllib.request": "r2 p309_host.imds only: AWS IMDSv2 read-only metadata at the link-local address 169.254.169.254 through a proxy-free opener, 1 s timeouts; the instance id is recorded only as sha256",
+    "urllib": "r2: the package of urllib.request (p309_host.imds only)",
+    "p309_qualify": "r2: imported ONLY inside the topology drill's literal `python -c` programs, which run in the drill clone (the runner's items_table/run_item); the drill process itself never imports it (addendum 2, F2)",
+    "pwd": "r2 delta review A16: the launcher resolves the unit user's uid (pwd.getpwnam, read-only) to refuse root, a configured cell-308 uid or the owner of a foreign root"
+   },
+   "tests": {
+    "p309_host": "r2: tests/test_p309_host.py tests the host package's pure decisions; tests/test_p309_host_controls.py its real-/proc, process and signal controls",
+    "p309_launch": "r2: tests/test_p309_host.py tests the launcher's pure rules (unit_name, unit_user_check, redact_argv); nothing is launched",
+    "time": "r2 delta review C11: tests/test_p309_host_controls.py waits for its TEST processes (time.sleep)",
+    "p309_qualify": "r2 delta review C11: imported ONLY inside tests/test_p309_host_controls.py's literal `python -c` program, which calls the runner's qhost_preflight (refusal cases; nothing is run, nothing is written in qualification/)",
+    "make_freeze_manifest": "r2 delta review C14: tests/test_p309_host_controls.py compares the generator's runtime_identity with the driver's (no manifest is built)"
+   }
+  }
+ },
+ "backstop_pins": [
+  {
+   "file": "code/p309_driver.py",
+   "name": "_assert_execute_context",
+   "ast_sha256": "c8a2fb51264e7f7b993adb2091fd7cbcf7cad6a9d65df09203206f76152b1d33"
+  },
+  {
+   "file": "code/p309_driver.py",
+   "name": "_site_backstop",
+   "ast_sha256": "80d206ad68780bed1991679f3a5b544bc2956d641c32d718a7d9d6d9fd476815"
+  },
+  {
+   "file": "code/p309_driver.py",
+   "name": "_require_own_run_nonce",
+   "ast_sha256": "23f3021dd77a3005f18fa03aa35f4399dd7876f345cda11122024b3a79cc81de"
+  },
+  {
+   "file": "code/p309_driver.py",
+   "name": "_SITE_CODES",
+   "ast_sha256": "696a61027780f58966def2dbff4c393ddcb160a32ad934ffd45c91b9b3741592"
+  }
+ ],
+ "backstop_pins_rule": "R4F2-C1(g): the runtime backstop (the three functions and the _SITE_CODES statement) is pinned by AST sha256 like the two sites, with the hashes R4 follow-up 2 recorded; QC12 T8 is an equality check against them; code/p309_scan_pins.py never refreshes them; any change is a new delta and is reported to the owner with the D5 record",
+ "production_read_path_pins": {
+  "rule": "r2 review P6(f) / QC12 T13: the call closure of recorded_freeze, check_grant, walk_chain and check_not_evaluated (driver functions and classes; guard functions/classes reached as G.<name>) is pinned by AST sha256 (ast.dump, CPython 3.11). Every hash equals the same function's hash at r1's freeze F 4c754a73 (computed 2026-10-01 by the coordinator; the delta review recomputes). code/p309_scan_pins.py never refreshes these; any change is a new delta and is reported.",
+  "entries": [
+   {
+    "file": "code/p309_driver.py",
+    "name": "ExecContext",
+    "ast_sha256": "0f161c9a40f6d00a3968f7b631ca54979413253d645d05594cbad12b7addc295"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "Refusal",
+    "ast_sha256": "e7a891c7738e63623a93e58e057275b9c27b8211072e772ebff2d0bfc11bd6e4"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "_chain_kind",
+    "ast_sha256": "d9666bbd3f2bfc665b47c0c8fde5ee54b173729ba409ece446d124face3b91e4"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "_only",
+    "ast_sha256": "bf0be73c1484d257fc2eaafbefe44b43cba5aad2cd5b43225c8e6a5f3bdc919a"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "check_grant",
+    "ast_sha256": "2558c41dccda12404dcafcbf9b84be00538c912157c12da6dc7e816441add59b"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "check_not_evaluated",
+    "ast_sha256": "d34414e9987d58fc3ce751e6af1372c0190ae9e7fd9b6b7ea07158918e181d13"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "freeze_commit",
+    "ast_sha256": "fade479ef953d86e628d98c491ea4b283ebc026311128b894c87dce1fb8fd86f"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "git",
+    "ast_sha256": "6da407af03f0c3a024065102f9d2c27adec4ba78b136a406124849ca6b5dbf35"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "git_dir",
+    "ast_sha256": "fcff00ef25cda64c8d4ad1dc68489a1d2f9260ae4d2e8f2809449f60b12fa6ff"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "recorded_freeze",
+    "ast_sha256": "e31631a844e5ce61811c2674f1302268541e932235d54ccbcab3b4262883f278"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "sha",
+    "ast_sha256": "8f82e38b450ea02483f5896de89f4ec6b19f198fbe6d1b8c99ecea9316722715"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "verdict_ok",
+    "ast_sha256": "30e1020074ee5f2d875ee34573f489379ba700f7869e007ebfc5c839974069fa"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "walk_chain",
+    "ast_sha256": "d589dfceb22638a273c9a52aeee9c0dfc0180c0be57c3ccacb3d01a8fe9421b4"
+   }
+  ]
+ },
+ "production_read_path_constant_pins": {
+  "rule": "r2 delta review A10 / QC12 T13: the module-level constants that the production read path's call closure reads, directly or through another constant, are pinned by AST sha256 (ast.dump of the assignment, CPython 3.11). 22 of 23 equal r1's freeze F 4c754a73; NS_REL differs by the relocation only (computed 2026-10-01 by the coordinator; a review recomputes). code/p309_scan_pins.py never refreshes these; any change is a new delta and is reported.",
+  "entries": [
+   {
+    "file": "code/p309_driver.py",
+    "name": "CHECKPOINT_LEDGER_REL",
+    "ast_sha256": "77720af8fbdbb50ef8e1b3d2d9fc9ab52a8256bbaccbbc845dea749ee943aedd",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "CP",
+    "ast_sha256": "45d26475d8d77a57f74313aa4b184c51dd41e9bc5fe3554a72096def20c33054",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "EMERGENCY_NAME",
+    "ast_sha256": "1e39bcfc6802508049fe135142f65ca936f2715fcf0858b377d1a47c2ae62309",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "ENV",
+    "ast_sha256": "6a6a1821467cc112fcc28269c8763bf5c2da6650c6f0521015895fdd50946fa5",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "EXEC_DIR_REL",
+    "ast_sha256": "02e8dc6bf4036841ceb49f38d28775a822ab319c3593cb7b00d50481aca3bdac",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "FREEZE_RECORD_REL",
+    "ast_sha256": "93d51d480120ddc532b7a316c7064a95c98595e6714c1fd38ea5f55a96620d09",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "FROZEN_DIRS",
+    "ast_sha256": "5d18ecd1362cb01764473ce04bdede04695daa832ba12ee197de78d2fd9f11ad",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "HERE",
+    "ast_sha256": "59a1f2b187a5c644106e209d0548c268b214b81875fdd99562b4494e79baac55",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "NS_REL",
+    "ast_sha256": "3567c9fd7bb0eb4345267594440ae9286f95e2216f840048982e72c42ad7aa99",
+    "equals_r1_F": false,
+    "note": "relocation only: r1's assignment with the P8(b) map applied (p5y_k5_cell309_p309_r1 -> _r2) gives these bytes"
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "PRIOR_MARKER_PATTERNS",
+    "ast_sha256": "776e4f085ccfe9cb4e7152e63b60a9f59260a1983570c15a0cce56bb9aa43c03",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "QREVIEW_PREFIX",
+    "ast_sha256": "34badcb0960fde4345c5681c040f67642114db0fd08e002d4ee65b74cc6613ce",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "QREVIEW_REL",
+    "ast_sha256": "3e8b25f60179dacf1c4a5188c9f8773d615583c2a03bc0552a80c476da016e21",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "QUAL_DIR_REL",
+    "ast_sha256": "33a0ea1240b50897edd1b245998483ee274d8b54d2dfc1b10ee33aa77ea28100",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "QUAL_REL",
+    "ast_sha256": "11be0a29ff2c16cf7e0ea2493bc14942f3039ba61b4c3c303d184420d3a1d98a",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "REPO",
+    "ast_sha256": "75c0fb943c089fe1777297fd8181b4eeca697df80e6c839ec7cc1af57f254111",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "RESULT_NAME",
+    "ast_sha256": "e4103a6050587f077f47ef0745d285e00ce45330d8af683480f28e2a66ecba9a",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "RESULT_REL",
+    "ast_sha256": "8dbc644e1701902810493d5962941e621cb1250254b2df690e293a3f5031c2ff",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "RUN_NONCE_NAME",
+    "ast_sha256": "93cfb2a20d80bfaa0ac5ca278067d43217d172869fbbca07c17027296cc0ac66",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "SANDBOX_RESULT_REL",
+    "ast_sha256": "38800b543b3248a7609b6128754de6915900873b0739c891e5feb7a889bc0b3c",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "TARGET_CELL",
+    "ast_sha256": "3929293cdbc7974cfff0305d5a48f941a5b1b4d79afbf0105e074d18575586f9",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "WINDOW_PATHS",
+    "ast_sha256": "b04bca07c76da37d423cba3fc36f257029c7481fef4a55c6eeec9c2580707112",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_driver.py",
+    "name": "WINDOW_PREFIXES",
+    "ast_sha256": "5f72d104e825085cd6b41c86dbe5ff7f65e9395dbbf1d2566c972bfaeb3160f5",
+    "equals_r1_F": true
+   },
+   {
+    "file": "code/p309_guard.py",
+    "name": "_TEST_CELL",
+    "ast_sha256": "9fc575f6be4425e5b94b896ecc317f4234b434f6a96964d27f8a600f18ffc584",
+    "equals_r1_F": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "LEAK_CLASS": "PASS",
+ "disclosure_commit_messages_since_C11": {
+  "commits": 16,
+  "constants_matched": [],
+  "counts_toward_class": false,
+  "matches": 0
+ },
+ "files": [
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/procs/C11R_PROCESS_DETECTOR.json",
+   "matches": 0,
+   "sha256": "b180f278a4eb5bee574d41491f3caf36e3a316932b877ea1d764d6bfc6ff1659"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/b0/C11R_B0.json",
+   "matches": 0,
+   "sha256": "25965ae4c43db9a1b407a30023d7812db8d36dc939c7d46e11597bd9e55ca6c2"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/errata/C11R_ERRATA.json",
+   "matches": 0,
+   "sha256": "b1124314dd80beccc7fba1266258b0df57e5545ff370e3d386cb18955b5b3375"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/table/C11R_N9_STATEMENTS.json",
+   "matches": 0,
+   "sha256": "2e0f7dc4ceb796289d083ba09129116f128f54dc172ad31d45129a255c0487b7"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/equivalence/C11R_EQUIVALENCE.json",
+   "matches": 0,
+   "sha256": "3a8d2cf3d1335365910e1d2caef6f387301e79c120b524df4c768fbfed685cb8"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/validation/C11R_VALIDATION.json",
+   "matches": 0,
+   "sha256": "adbdd477447965fb09f64bf3fce0fda71370e88aa004488b994649904aa0defc"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/cost/C11R_COST.json",
+   "matches": 0,
+   "sha256": "b275b96fad948a96620ad5be352dd7335754372f9a62c4ee762deea3e4d1c3e8"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_POLICY.json",
+   "matches": 0,
+   "sha256": "b8ed06a05cf7bb3ffe8fff2488f58935381eff187610275dff3d7ad30565482c"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/policy/C11R_POLICY_EVIDENCE.json",
+   "matches": 0,
+   "sha256": "e8b6047f1c194f9bd7d451c15c64c98f24d4dec4275ea10f003e7e4048674995"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_CONTRACT.json",
+   "matches": 0,
+   "sha256": "399c935027758352f9fbea26f03c176afd55a9f0ae1b5e77552b5bb3dba25771"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/N9R_GATE_C11R.json",
+   "matches": 0,
+   "sha256": "a65b13157f34311fefa92b9ebce005772ac6220ed22106848550b299269727bd"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/firewall/C11R_FIREWALL.json",
+   "matches": 0,
+   "sha256": "77f096c5dbb0252ede13d93828b3c5c312d18ec914c807bc47e9d51a5e8de49a"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/chain/C11R_CHAIN_CONTROLS.json",
+   "matches": 0,
+   "sha256": "cf955451b96e1f8c40b9f3eb4901455b7fad3a69ef54dca0e2825d9b6704f0dd"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/mutations/C11R_MUTATIONS.json",
+   "matches": 0,
+   "sha256": "4f373216680330d32740e55484e2a42ff3b433934e7844cf0697f203a472121c"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py",
+   "matches": 0,
+   "sha256": "fc88fb0dcc0f757d9ed42b08ecdd9e7ca2c65320181320f009390d67e3155741"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py",
+   "matches": 0,
+   "sha256": "c55e97b9e2dc626992d3fa25ef23833fcccee88e787a916aa02dc23c2f0ab1b2"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py",
+   "matches": 0,
+   "sha256": "60f51bad97c642e90f1b6d96bb038784a0c9265e2a6e7def668acf2ef52eeb85"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py",
+   "matches": 0,
+   "sha256": "6bd427f9e1c0b0da46810dd7a41259cf508031d8d72789147559584a26545177"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py",
+   "matches": 0,
+   "sha256": "af108978de7c25ecb4d9ee235789b064b7445447d59223532355e1663fb930d1"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_chain.py",
+   "matches": 0,
+   "sha256": "75311d56d91e55530ff3f580386da34461f2e2cb519ecfc89a7fca841fdaae04"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py",
+   "matches": 0,
+   "sha256": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_compare.py",
+   "matches": 0,
+   "sha256": "7065cc6af21e2a51f32e82199ff3886af78b2dc35ee9a39e4ba757e8222a9150"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py",
+   "matches": 0,
+   "sha256": "72181ca7faa364139861c41eab4b7550de5ea2166a0cb5e8c2ba56c810e6cb47"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py",
+   "matches": 0,
+   "sha256": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_equiv.py",
+   "matches": 0,
+   "sha256": "6d2941b8fc0c56be135da1a82ead2109ef808842a5f82c7bde4b6dafd3d6f929"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_errata.py",
+   "matches": 0,
+   "sha256": "148b8a53c679bf7ceb081465a4d8d267b4b9be48f279c1c37dabbf8b4067f878"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py",
+   "matches": 0,
+   "sha256": "1cf014c80aba1504b7db9fa69781c670e582d973f8e29a6adc9783ea658f42b7"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_gate.py",
+   "matches": 0,
+   "sha256": "bca20d13ba3b9fea20f704def96188e5112737c7284dbb6ab2a1ebdb4bcf0da7"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py",
+   "matches": 0,
+   "sha256": "dd611a71d1a24373b0631cb2e6e35381300da2c50535f37488068232f3f19a1b"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py",
+   "matches": 0,
+   "sha256": "839faeae408d60f2acc95364988974d9a05eb25254284c32f56642924ff09806"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_mutations.py",
+   "matches": 0,
+   "sha256": "e79f75ddb8a0a0b172ff8e985f98c6838c81d9b96e92e95e52dab8882e43059c"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py",
+   "matches": 0,
+   "sha256": "61eef77bc7d99ce0cdf59bfc31a18a874355c33698f818166d04ff5f4f6b9c77"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py",
+   "matches": 0,
+   "sha256": "1aa2d89a790ddfa4db0c3e7d2b8061093633809085cfa833774cd5641fa6c1c6"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_qualify.py",
+   "matches": 0,
+   "sha256": "95520529eff3632d711c615b1ccf6c4ff7f7606f0e06c2b57bd71e8f762bdbc9"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_regen.py",
+   "matches": 0,
+   "sha256": "9925a59d2b5b50168d76ffda1075ea6837bcf6c7730a758a52dae7f823017e9f"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_runs.py",
+   "matches": 0,
+   "sha256": "d958a45793506613e7749953530eafb1f728a61e828b741f262f90ee41041f7c"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py",
+   "matches": 0,
+   "sha256": "2f2fcfe718d86ba74fb8a8a03c5d0628456959d201d374739759e73f070239a0"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_status.py",
+   "matches": 0,
+   "sha256": "907ba2e18496c23207704d0b5b78bfed5c4bc1d13fc85cd21ae8b9ad2dec2ea7"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py",
+   "matches": 0,
+   "sha256": "30c40e3d5f941d31dac4fb217f8b189b76c4b66ea25c091f11661c6e078b3e9f"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py",
+   "matches": 0,
+   "sha256": "b1ba30d7855849767421f44193e9baf3f13fd0d5784279b2f5143fc68e715138"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py",
+   "matches": 0,
+   "sha256": "bd73b5b46766ca4272cdf5db3c7258e45e81599e712f9984cd03a5455cea9815"
+  },
+  {
+   "constants_matched": [],
+   "file": "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/coverage/K5_COVERAGE_MAP_R5.json",
+   "git_object": "f978eeb6b41188eabaf3c6d590c9178d711f1ce6",
+   "matches": 0
+  }
+ ],
+ "files_scanned": 42,
+ "method": "each original magnitude as its exact rational string; as a decimal ROUNDED and TRUNCATED to 4, 5, 6, 7 and 8 places; to 1, 2 and 3 places when its magnitude is at least 10; to 4-8 SIGNIFICANT figures; and in scientific notation to 4-8 significant figures (review 3, N-4). Each pattern is left-bounded so that it cannot match inside a longer number (12.3456 does not match 2.3456)",
+ "not_scanned": [
+  "the historical review files (immutable, known to quote rounded originals; no production module may read them)",
+  "the quarantine itself",
+  "this artifact and the status report"
+ ],
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py": "2f2fcfe718d86ba74fb8a8a03c5d0628456959d201d374739759e73f070239a0",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py": "30c40e3d5f941d31dac4fb217f8b189b76c4b66ea25c091f11661c6e078b3e9f"
+  },
+  "inputs": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/quarantine/C11R_ORIGINAL_MAGNITUDES.json": "gitobj:219e0122a7febf4347ce9205e5e5ed9f18b20ffb"
+  },
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py",
+  "producer_sha256": "30c40e3d5f941d31dac4fb217f8b189b76c4b66ea25c091f11661c6e078b3e9f"
+ },
+ "schema": "C11R_LEAKCHECK/1",
+ "scope": "every allowlisted pre-result artifact produced before this step, and every module in the campaign's code closure",
+ "sha256": "f6930610e9cb9b38a20e27f25bfff4147719e02c72ff1f4f30e9c9be0dffbb2c",
+ "total_matches": 0
+}

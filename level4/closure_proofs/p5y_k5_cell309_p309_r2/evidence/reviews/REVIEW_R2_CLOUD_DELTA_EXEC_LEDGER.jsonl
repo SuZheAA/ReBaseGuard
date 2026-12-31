@@ -1,0 +1,1 @@
+{"schema":"P309_R2_CLOUD_DELTA_EXEC/1","utc":"2026-10-03T00:00:00Z","phase":"local-validation","action":"cloud-adapter-and-grant-preflight","target_evaluations":0,"marker_armed":false,"pending_written":false,"status":"PASS_WITH_CLOUD_PREREQUISITES","notes":"Pure Cloud tests passed; no owner grant exists; no target input read."}

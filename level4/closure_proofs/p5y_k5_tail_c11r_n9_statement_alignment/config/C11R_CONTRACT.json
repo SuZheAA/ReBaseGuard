@@ -1,0 +1,549 @@
+{
+ "approved_commit": "NOT RECORDED HERE: a commit cannot contain its own hash. The Phase 13 authorization names the reviewed commit A; every boundary checks this file and every frozen path against A.",
+ "artifacts": {
+  "cost": {
+   "body_sha256": "ba72331bde04418a5fa781138f03de1883f75b84970faab8ba143eb6cb345046",
+   "declared_inputs": {},
+   "file_sha256": "b275b96fad948a96620ad5be352dd7335754372f9a62c4ee762deea3e4d1c3e8",
+   "git_blob": "gitobj:a81e09c75b1ec668534de3847b6db45c5694151f",
+   "path": "evidence/cost/C11R_COST.json",
+   "present": true,
+   "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py",
+   "producer_sha256": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a",
+   "schema": "C11R_COST/2",
+   "stored_sha256": "ba72331bde04418a5fa781138f03de1883f75b84970faab8ba143eb6cb345046"
+  },
+  "policy": {
+   "body_sha256": "a6b33ef384376a485d781aa6f6a4f8cca554909f44bdabc33c39623ab2f85e9f",
+   "declared_inputs": {
+    "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/cost/C11R_COST.json": "b275b96fad948a96620ad5be352dd7335754372f9a62c4ee762deea3e4d1c3e8",
+    "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/table/C11R_N9_STATEMENTS.json": "2e0f7dc4ceb796289d083ba09129116f128f54dc172ad31d45129a255c0487b7",
+    "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/validation/C11R_VALIDATION.json": "adbdd477447965fb09f64bf3fce0fda71370e88aa004488b994649904aa0defc"
+   },
+   "file_sha256": "b8ed06a05cf7bb3ffe8fff2488f58935381eff187610275dff3d7ad30565482c",
+   "git_blob": "gitobj:26f56cf89a6dca8e333b6be4f4ae08f9155be501",
+   "path": "config/C11R_POLICY.json",
+   "present": true,
+   "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py",
+   "producer_sha256": "61eef77bc7d99ce0cdf59bfc31a18a874355c33698f818166d04ff5f4f6b9c77",
+   "schema": "C11R_POLICY/4",
+   "stored_sha256": "a6b33ef384376a485d781aa6f6a4f8cca554909f44bdabc33c39623ab2f85e9f"
+  },
+  "statements": {
+   "body_sha256": "b937cace6ae29701b8271a8d659d8817b017cde7094231b1339e4cd3e22a2ca1",
+   "declared_inputs": {
+    "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/registry_c2/REGISTRY_C2.json": "gitobj:1a3adfd3d893790498f9776d32121deb76469077"
+   },
+   "file_sha256": "2e0f7dc4ceb796289d083ba09129116f128f54dc172ad31d45129a255c0487b7",
+   "git_blob": "gitobj:58b4066f5cce7efd139154c1b50e8661b4b5861b",
+   "path": "evidence/table/C11R_N9_STATEMENTS.json",
+   "present": true,
+   "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py",
+   "producer_sha256": "30c40e3d5f941d31dac4fb217f8b189b76c4b66ea25c091f11661c6e078b3e9f",
+   "schema": "C11R_N9_STATEMENTS/1",
+   "stored_sha256": "b937cace6ae29701b8271a8d659d8817b017cde7094231b1339e4cd3e22a2ca1"
+  }
+ },
+ "code": {
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py": {
+   "git_blob": "gitobj:36e60c96777bfab1d7e96527bbb7347c818e3707",
+   "sha256": "fc88fb0dcc0f757d9ed42b08ecdd9e7ca2c65320181320f009390d67e3155741"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py": {
+   "git_blob": "gitobj:1dabd20fc16ae5c31f25b818d049fef44469a7bc",
+   "sha256": "c55e97b9e2dc626992d3fa25ef23833fcccee88e787a916aa02dc23c2f0ab1b2"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py": {
+   "git_blob": "gitobj:a937c102b73612fa77a3744d28b538d7a2a29519",
+   "sha256": "6bd427f9e1c0b0da46810dd7a41259cf508031d8d72789147559584a26545177"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py": {
+   "git_blob": "gitobj:60f84303148dff5ab2b4fa69c100772f6a415f9f",
+   "sha256": "af108978de7c25ecb4d9ee235789b064b7445447d59223532355e1663fb930d1"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": {
+   "git_blob": "gitobj:76634001e738be71f97ee92b45477b98d5fa3b30",
+   "sha256": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_compare.py": {
+   "git_blob": "gitobj:f56acd75d75f7a0bca2dd25c4806c2ffac453bd5",
+   "sha256": "7065cc6af21e2a51f32e82199ff3886af78b2dc35ee9a39e4ba757e8222a9150"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py": {
+   "git_blob": "gitobj:d26103017b5e947fd046f2b2c3ea9415d954b1e9",
+   "sha256": "72181ca7faa364139861c41eab4b7550de5ea2166a0cb5e8c2ba56c810e6cb47"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py": {
+   "git_blob": "gitobj:8103d13b26d3ece87b7246686c8b850fba5e904e",
+   "sha256": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_equiv.py": {
+   "git_blob": "gitobj:6531eb8d0b70b6dd3d30e755c13295d3ebcdf314",
+   "sha256": "6d2941b8fc0c56be135da1a82ead2109ef808842a5f82c7bde4b6dafd3d6f929"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_gate.py": {
+   "git_blob": "gitobj:b8bbc8ba8712380cb860783e6b5abd1f31a0c6fd",
+   "sha256": "bca20d13ba3b9fea20f704def96188e5112737c7284dbb6ab2a1ebdb4bcf0da7"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py": {
+   "git_blob": "gitobj:7b172b1476d7903de56c33e61b78e1a6c035b50e",
+   "sha256": "dd611a71d1a24373b0631cb2e6e35381300da2c50535f37488068232f3f19a1b"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py": {
+   "git_blob": "gitobj:d280ee02fe4ae54ae567da7fe086df28b3414ec4",
+   "sha256": "839faeae408d60f2acc95364988974d9a05eb25254284c32f56642924ff09806"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py": {
+   "git_blob": "gitobj:183fe3eb98db5547cf8bf3074e0b3e092919bdc7",
+   "sha256": "61eef77bc7d99ce0cdf59bfc31a18a874355c33698f818166d04ff5f4f6b9c77"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py": {
+   "git_blob": "gitobj:aa270cab3026362151ecc7934078d6aa9c90c1e0",
+   "sha256": "1aa2d89a790ddfa4db0c3e7d2b8061093633809085cfa833774cd5641fa6c1c6"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_qualify.py": {
+   "git_blob": "gitobj:69d0df6dc70866d55f7f0f8c1adceade11126caf",
+   "sha256": "95520529eff3632d711c615b1ccf6c4ff7f7606f0e06c2b57bd71e8f762bdbc9"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_runs.py": {
+   "git_blob": "gitobj:d964f5b97b9bd80156ce05ca921e11703ac281f2",
+   "sha256": "d958a45793506613e7749953530eafb1f728a61e828b741f262f90ee41041f7c"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py": {
+   "git_blob": "gitobj:0526426cf15647bcc44bc5ab901df0ba408ddef6",
+   "sha256": "2f2fcfe718d86ba74fb8a8a03c5d0628456959d201d374739759e73f070239a0"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py": {
+   "git_blob": "gitobj:008dce674d53ec2930c5f3f8279c230bb3022ff8",
+   "sha256": "30c40e3d5f941d31dac4fb217f8b189b76c4b66ea25c091f11661c6e078b3e9f"
+  },
+  "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py": {
+   "git_blob": "gitobj:be492720abb628184962b54440c99a971c8d9f0a",
+   "sha256": "bd73b5b46766ca4272cdf5db3c7258e45e81599e712f9984cd03a5455cea9815"
+  }
+ },
+ "code_directories": {
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code": [
+   "c11_b0_n9.py",
+   "c11_certifier.py",
+   "c11_common.py",
+   "c11_crosscheck.py",
+   "c11_handover.py",
+   "c11_mutations.py",
+   "c11_result.py",
+   "c11_runs.py"
+  ],
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code": [
+   "c11r_b0.py",
+   "c11r_boxdata.py",
+   "c11r_certificate.py",
+   "c11r_chain.py",
+   "c11r_common.py",
+   "c11r_compare.py",
+   "c11r_contract.py",
+   "c11r_cost.py",
+   "c11r_equiv.py",
+   "c11r_errata.py",
+   "c11r_firewall.py",
+   "c11r_gate.py",
+   "c11r_idrift.py",
+   "c11r_launch.py",
+   "c11r_mutations.py",
+   "c11r_policy.py",
+   "c11r_procs.py",
+   "c11r_qualify.py",
+   "c11r_regen.py",
+   "c11r_runs.py",
+   "c11r_schema.py",
+   "c11r_status.py",
+   "c11r_table.py",
+   "c11r_validate.py"
+  ],
+  "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code": [
+   "c7_b0_audit.py",
+   "c7_certificate.py",
+   "c7_common.py",
+   "c7_factcheck.py",
+   "c7_gaussian.py",
+   "c7_ledger.py",
+   "c7_mutations.py",
+   "c7_primitives_test.py",
+   "c7_psi_monotonicity.py",
+   "c7_theorem.py"
+  ]
+ },
+ "comparison_rule": {
+  "factor": 2,
+  "rule_sha256": "4ac6ece933fc41249d70926ad33682a467c31c5424c53d3ae25cb36d6ef0f951"
+ },
+ "configuration": {
+  "cap_rss_mb": 8192,
+  "cap_seconds": 10800,
+  "depth": 5,
+  "panels": 32,
+  "rule": "from the predeclared finite family CONFIG_CANDIDATES, reject every candidate whose committed-cost estimate x SAFETY_FACTOR exceeds CAP or whose peak RSS exceeds CAP_RSS; evaluate every remaining candidate on the fixed NON-TARGET calibration workload; choose the lexicographic minimum of (worst RELATIVE calibration box loss as defined in calibration_workload.metric, estimated seconds, boxes x (panels + 1), depth, panels). If no candidate passes, the policy REFUSES; the cap is never raised.",
+  "safety_factor": "3/2"
+ },
+ "contains_target_results": false,
+ "cost_host": {
+  "cpu_brand": "Apple A18 Pro",
+  "implementation": "CPython",
+  "machine": "arm64",
+  "ncpu": "6",
+  "node": "workstation.local",
+  "python": "3.14.5"
+ },
+ "frozen_code": {
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py": "60f51bad97c642e90f1b6d96bb038784a0c9265e2a6e7def668acf2ef52eeb85",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_chain.py": "75311d56d91e55530ff3f580386da34461f2e2cb519ecfc89a7fca841fdaae04",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_errata.py": "148b8a53c679bf7ceb081465a4d8d267b4b9be48f279c1c37dabbf8b4067f878",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py": "1cf014c80aba1504b7db9fa69781c670e582d973f8e29a6adc9783ea658f42b7",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_mutations.py": "e79f75ddb8a0a0b172ff8e985f98c6838c81d9b96e92e95e52dab8882e43059c",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_regen.py": "9925a59d2b5b50168d76ffda1075ea6837bcf6c7730a758a52dae7f823017e9f",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_status.py": "907ba2e18496c23207704d0b5b78bfed5c4bc1d13fc85cd21ae8b9ad2dec2ea7",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py": "b1ba30d7855849767421f44193e9baf3f13fd0d5784279b2f5143fc68e715138"
+ },
+ "frozen_paths": [
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py",
+  "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_b0.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_chain.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_compare.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_equiv.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_errata.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_firewall.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_gate.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_mutations.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_qualify.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_regen.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_runs.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_status.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_CONTRACT.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_POLICY.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/N9R_GATE_C11R.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/b0/C11R_B0.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/chain/C11R_CHAIN_CONTROLS.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/cost/C11R_COST.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/equivalence/C11R_EQUIVALENCE.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/errata/C11R_ERRATA.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/firewall/C11R_FIREWALL.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/leakcheck/C11R_LEAKCHECK.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/mutations/C11R_MUTATIONS.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/policy/C11R_POLICY_EVIDENCE.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/procs/C11R_PROCESS_DETECTOR.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/quarantine/C11R_ORIGINAL_MAGNITUDES.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/status/C11R_STATUS.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/table/C11R_N9_STATEMENTS.json",
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/validation/C11R_VALIDATION.json",
+  "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py"
+ ],
+ "launch_policy": {
+  "child_flags": [
+   "-I",
+   "-S",
+   "-B",
+   "--check-hash-based-pycs",
+   "default",
+   "-X",
+   "int_max_str_digits=0"
+  ],
+  "code_directory_prefixes": {
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code": "c11_",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code": "c11r_",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code": "c7_"
+  },
+  "environment_allowed": [
+   "HOME",
+   "LANG",
+   "LC_ALL",
+   "LC_CTYPE",
+   "LOGNAME",
+   "PATH",
+   "TMPDIR",
+   "USER",
+   "__CF_USER_TEXT_ENCODING"
+  ],
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+  "launcher": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py",
+  "launcher_first_line": "#!/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14 -IS",
+  "launcher_refuses_prefixes": [
+   "PYTHON",
+   "__PYVENV_LAUNCHER__",
+   "DYLD_",
+   "LD_"
+  ],
+  "not_covered": "a boundary program started some other way is refused by its barrier before any campaign import, but what the interpreter itself executed at start-up (a sitecustomize or user-site .pth hook, a forged cache of a start-up stdlib module under PYTHONPYCACHEPREFIX) has then already run; native code injected by the dynamic linker (DYLD_*, refused by the launcher) acts before any Python; the interpreter binary and its standard library are the host's",
+  "path": "/usr/bin:/bin:/usr/sbin:/sbin",
+  "required": "isolated (-I: environment ignored, no user site, safe path) and no site (-S); optimize 0; check_hash_based_pycs 'default'; no pycache prefix; no warning options; -X options only {'int_max_str_digits': '0'}"
+ },
+ "lifecycle": {
+  "authorization_is": "immutable evidence, introduced once, never modified or removed",
+  "comparison_transaction": "verify steps 1-12 -> load the original magnitudes IF AND ONLY IF all pass -> compute -> write the comparison artifact exactly once (exclusive create). A refusal before the loader writes NOTHING and leaves the state SEALED; once its cause is removed -- without changing any frozen path or protocol record -- the comparator may be run again: a pre-load refusal saw no magnitude. A failure after the loader was entered writes nothing either and is reported as POST_LOAD_FAILURE; the magnitudes have then been read, so the comparator is not run again without the user's instruction.",
+  "gate_guard_is": "frozen at the approved commit, always DENY",
+  "interrupted_execution": "if the runner stops before it prints its NEXT steps, commit level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_EXECUTION_PERMISSION.json exactly as it is on disk (DENY/EXECUTION_STARTED): the state becomes ABANDONED (terminal). Restoring the GRANT from git instead erases the only record of the attempt and is outside the protocol.",
+  "permission_schema": "C11R_EXECUTION_PERMISSION/1",
+  "permission_transitions": {
+   "EXECUTION_COMPLETED": "DENY",
+   "EXECUTION_STARTED": "DENY",
+   "GRANT": "ALLOW",
+   "REVOKED_BEFORE_EXECUTION": "DENY"
+  },
+  "scope": "Within this repository -- HEAD's complete history after the approved commit, and every commit reachable from any ref, from HEAD or from any reflog entry -- no valid forward transition re-enables execution: a runs artifact, a permission record other than the GRANT, or a comparison anywhere there refuses a new pre-flight (c11r_contract.protocol_history). NOT covered, and not claimed: an execution never committed (a process interrupted after EXECUTION_STARTED whose record is discarded and the GRANT restored from git leaves no trace -- the protocol requires committing that record instead: INTERRUPTED_EXECUTION), an execution in another clone of the repository, and commits reachable from nothing (deleted refs, expired reflogs, dangling objects).",
+  "stage_state": {
+   "authorize": "QUALIFIED",
+   "compare": "SEALED",
+   "run": "AUTHORIZED"
+  },
+  "states": [
+   "FROZEN",
+   "QUALIFIED",
+   "AUTHORIZED",
+   "EXECUTING",
+   "EXECUTED_UNSEALED",
+   "SEALED",
+   "COMPARED",
+   "ABANDONED",
+   "REVOKED_BEFORE_EXECUTION",
+   "MALFORMED"
+  ],
+  "transitions": [
+   {
+    "actor": "Phase 12: c11r_launch.py qualify",
+    "event": "the qualification is written and committed",
+    "execution_permission_after": null,
+    "from": "FROZEN",
+    "to": "QUALIFIED",
+    "writes": [
+     "evidence/qualification/C11R_QUALIFICATION.json"
+    ]
+   },
+   {
+    "actor": "Phase 13: build_authorization (authorization + permission GRANT)",
+    "event": "the authorization AND the execution permission GRANT are committed in ONE commit",
+    "execution_permission_after": "ALLOW",
+    "from": "QUALIFIED",
+    "to": "AUTHORIZED",
+    "writes": [
+     "config/C11R_AUTHORIZATION.json",
+     "config/C11R_EXECUTION_PERMISSION.json"
+    ]
+   },
+   {
+    "actor": "Phase 14: c11r_launch.py run -> c11r_runs.begin_execution",
+    "event": "after the pre-flight passes and BEFORE any science, the runner replaces the permission on disk with DENY/EXECUTION_STARTED (not committed)",
+    "execution_permission_after": "DENY",
+    "from": "AUTHORIZED",
+    "to": "EXECUTING",
+    "writes": [
+     "config/C11R_EXECUTION_PERMISSION.json"
+    ]
+   },
+   {
+    "actor": "Phase 14: c11r_runs.finish_execution",
+    "event": "the runner writes the runs artifact and DENY/EXECUTION_COMPLETED bound to its digest (not committed)",
+    "execution_permission_after": "DENY",
+    "from": "EXECUTING",
+    "to": "EXECUTED_UNSEALED",
+    "writes": [
+     "evidence/runs/C11R_RUNS.json",
+     "config/C11R_EXECUTION_PERMISSION.json"
+    ]
+   },
+   {
+    "actor": "operator",
+    "event": "the runs artifact and the DENY/EXECUTION_COMPLETED record are committed in ONE commit -- the seal; the authorization is not touched",
+    "execution_permission_after": "DENY",
+    "from": "EXECUTED_UNSEALED",
+    "to": "SEALED",
+    "writes": []
+   },
+   {
+    "actor": "Phase 15: c11r_launch.py compare",
+    "event": "the comparator verifies under execution permission DENY and, only when every step passed and the comparison completed, writes the comparison exactly once (a refusal writes nothing and the state stays SEALED: COMPARISON_TRANSACTION)",
+    "execution_permission_after": "DENY",
+    "from": "SEALED",
+    "to": "COMPARED",
+    "writes": [
+     "evidence/comparison/C11R_COMPARISON.json"
+    ]
+   },
+   {
+    "actor": "operator (terminal)",
+    "event": "a DENY/REVOKED_BEFORE_EXECUTION record is committed; nothing runs under A",
+    "execution_permission_after": "DENY",
+    "from": "AUTHORIZED",
+    "to": "REVOKED_BEFORE_EXECUTION",
+    "writes": [
+     "config/C11R_EXECUTION_PERMISSION.json"
+    ]
+   },
+   {
+    "actor": "operator (terminal)",
+    "event": "an interrupted execution's DENY/EXECUTION_STARTED record is committed; nothing further runs or compares under A",
+    "execution_permission_after": "DENY",
+    "from": "EXECUTING",
+    "to": "ABANDONED",
+    "writes": []
+   }
+  ]
+ },
+ "module_identity": {
+  "approved_sources": "the contract's `code` (load-bearing closure) and `frozen_code` (every other Python file of the campaign's code directory), byte-verified",
+  "cache_policy": "__pycache__ holds only regular files named <inventory stem>.<cache tag>[.opt-N].pyc; a cache CPython would accept must equal the compilation of its verified source; a stale cache is ignored by CPython and not a finding",
+  "campaign_directory_closure": "a loaded module with ANY origin inside a campaign code directory must be an approved source, source-backed, loaded from exactly that regular file under its own name; refused whatever its name (L1)",
+  "code_directory_inventory": "exactly the frozen regular, tracked *.py entries and at most a real __pycache__ (S); a standard-library or built-in name is reported too, as defence in depth only (the enumeration is not complete: review 7, N7-3)",
+  "import_path_precedence": "repository directories on sys.path are campaign code directories; entries ahead of the standard library are campaign code directories or inside the interpreter's installation (L3)",
+  "launch_policy": "c11r_launch.py, started isolated by the kernel, execs the program under LAUNCH_POLICY; the barrier, runner_preflight, comparator step 12 and Q4 verify it (L0)",
+  "not_covered": "a file placed after the barrier and removed before the check; exec/eval; a module that rewrites its own metadata or deletes its file once executing; in-memory patching -- arbitrary malicious runtime modification",
+  "origin_agreement": "__file__, __spec__.origin and the loader's path name one file, for every loaded module (L2)",
+  "preimport_barrier": "the boundary programs, run as programs, refuse to start unless the launch policy holds (L0), and always refuse while a code directory holds anything but __pycache__ and regular lower-case *.py files carrying the directory's campaign prefix (B; no standard-library enumeration involved)"
+ },
+ "protocol_dirs": {
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/comparison": [
+   "C11R_COMPARISON.json"
+  ],
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/qualification": [
+   "C11R_QUALIFICATION.json"
+  ],
+  "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/runs": [
+   "C11R_RUNS.json"
+  ]
+ },
+ "protocol_paths": {
+  "authorization": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_AUTHORIZATION.json",
+  "comparison": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/comparison/C11R_COMPARISON.json",
+  "permission": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_EXECUTION_PERMISSION.json",
+  "qualification": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/qualification/C11R_QUALIFICATION.json",
+  "runs": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/runs/C11R_RUNS.json"
+ },
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py": "fc88fb0dcc0f757d9ed42b08ecdd9e7ca2c65320181320f009390d67e3155741",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py": "c55e97b9e2dc626992d3fa25ef23833fcccee88e787a916aa02dc23c2f0ab1b2",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py": "6bd427f9e1c0b0da46810dd7a41259cf508031d8d72789147559584a26545177",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py": "af108978de7c25ecb4d9ee235789b064b7445447d59223532355e1663fb930d1",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py": "72181ca7faa364139861c41eab4b7550de5ea2166a0cb5e8c2ba56c810e6cb47",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py": "dd611a71d1a24373b0631cb2e6e35381300da2c50535f37488068232f3f19a1b",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py": "839faeae408d60f2acc95364988974d9a05eb25254284c32f56642924ff09806",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py": "1aa2d89a790ddfa4db0c3e7d2b8061093633809085cfa833774cd5641fa6c1c6",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py": "2f2fcfe718d86ba74fb8a8a03c5d0628456959d201d374739759e73f070239a0",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py": "bd73b5b46766ca4272cdf5db3c7258e45e81599e712f9984cd03a5455cea9815"
+  },
+  "inputs": {
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/config/C11R_POLICY.json": "b8ed06a05cf7bb3ffe8fff2488f58935381eff187610275dff3d7ad30565482c",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/cost/C11R_COST.json": "b275b96fad948a96620ad5be352dd7335754372f9a62c4ee762deea3e4d1c3e8",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/evidence/table/C11R_N9_STATEMENTS.json": "2e0f7dc4ceb796289d083ba09129116f128f54dc172ad31d45129a255c0487b7"
+  },
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py",
+  "producer_sha256": "72181ca7faa364139861c41eab4b7550de5ea2166a0cb5e8c2ba56c810e6cb47"
+ },
+ "qualification_items": {
+  "Q1": "the execution contract and the gate verify from bytes",
+  "Q10": "LEAK_CLASS = PASS",
+  "Q11": "the status verifier, RUN now, reports CONSISTENT",
+  "Q12": "the equivalence comparator's self-test passes",
+  "Q13": "scalar collapse re-exercised at the NON-TARGET scalar 5/2",
+  "Q14": "K_e = Khat_e + atom re-exercised on NT",
+  "Q15": "the chain controls pass",
+  "Q16": "this host is the host the cost model was measured on",
+  "Q17": "guard prerequisites: gate DENY, lifecycle FROZEN (no authorization, no execution permission, no runs), no campaign worker",
+  "Q18": "disk space for the run",
+  "Q2": "every frozen path equals the approved commit in the tree and in all reachable history",
+  "Q3": "the frozen policy re-derives its configuration from the committed evidence",
+  "Q4": "the certifiers and every loaded load-bearing module are the contract's",
+  "Q5": "no forbidden import graph and no forbidden backend in the code closure",
+  "Q6": "the original certifier's backend is absent from this environment",
+  "Q7": "VALIDATION_CLASS = PASS",
+  "Q8": "MUTATION_CLASS = PASS",
+  "Q9": "FIREWALL_CLASS = PASS (a defence-in-depth heuristic)"
+ },
+ "qualification_proves": "shape, bindings and recorded statuses of an attestation; not the execution of its checks (Q1, Q2, Q16, Q17 facts are re-derived at every later boundary; the rest rest on the operator running the frozen qualifier)",
+ "qualification_unknown_item_rule": "REFUSE",
+ "required_predicates": {
+  "G10": "c11r_certificate.py:screen_order",
+  "G18": "c11r_certificate.py:evaluate_target",
+  "G19": "c11r_certificate.py:configuration_adherence",
+  "G2": "c11r_certificate.py:reconstruct",
+  "G20": "c11r_contract.py:verify_run_identity",
+  "G21": "c11r_contract.py:lifecycle",
+  "G8": "c11r_certificate.py:dispositions"
+ },
+ "roles": {
+  "certificate_reconstruction": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py",
+  "comparator": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_compare.py",
+  "cost_producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py",
+  "execution_contract": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_contract.py",
+  "gate_producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_gate.py",
+  "interval_drift": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py",
+  "launcher": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_launch.py",
+  "policy_producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_policy.py",
+  "process_detector": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py",
+  "production_guards": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_certificate.py",
+  "qualifier": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_qualify.py",
+  "run_schema": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_schema.py",
+  "runner": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_runs.py",
+  "statement_equivalence": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_equiv.py",
+  "statement_table_producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_table.py",
+  "subsolution_certifier": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py",
+  "supersolution_certifier": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py"
+ },
+ "schema": "C11R_CONTRACT/5",
+ "schemas": {
+  "authorization": "C11R_AUTHORIZATION/5",
+  "contract": "C11R_CONTRACT/5",
+  "qualification": "C11R_QUALIFICATION/5",
+  "runs": "C11R_RUNS/4"
+ },
+ "scientific_inputs": {
+  "registry_c2_for_the_statement_table": {
+   "content_free_id": "gitobj:1a3adfd3d893790498f9776d32121deb76469077",
+   "note": "identity only; its content is never read outside the sanctioned reader",
+   "path": "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/registry_c2/REGISTRY_C2.json"
+  },
+  "statement_table_drift_block": [
+   "680769/400000",
+   "17885921/10000000"
+  ]
+ },
+ "scope": {
+  "campaign": "C11R",
+  "cell": 306,
+  "constants": [
+   "C_T",
+   "tau",
+   "Abar",
+   "D_lo",
+   "D1",
+   "D2"
+  ],
+  "drift_block": [
+   "680769/400000",
+   "17885921/10000000"
+  ],
+  "implemented": [
+   "Abar",
+   "tau",
+   "C_T",
+   "D_lo"
+  ],
+  "not_implemented": [
+   "D1",
+   "D2"
+  ]
+ },
+ "sha256": "8e86b50925c709f053a0be5b0c7be44ce1e7f3dcf3da2c9b453beb3ca3108cd8"
+}
