@@ -1,0 +1,10 @@
+{
+  "ahead_behind_head_vs_origin_main": [
+    0,
+    0
+  ],
+  "branch": "main",
+  "origin_main": "0000000000000000000000000000000000000000",
+  "starting_head": "0000000000000000000000000000000000000000",
+  "working_tree_clean": true
+}

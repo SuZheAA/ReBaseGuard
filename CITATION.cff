@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research-software repository, please cite it using the metadata below."
+title: "ReBaseGuard: Stopping-Selected Recursive Re-Baselining in Repeated Sequential Monitoring"
+type: software
+authors:
+  - name: "ReBaseGuard contributors"
+abstract: >-
+  ReBaseGuard studies recursive selection feedback created when observations
+  participating in a sequential alarm are reused to update the next monitoring
+  reference. The repository contains analytic theorems, Lean-checked proof
+  spines, Arb-certified numerical results, scoped policy evaluations,
+  semi-real validation, and a pre-specified negative operational result.
+repository-code: "https://github.com/SuZheAA/ReBaseGuard"

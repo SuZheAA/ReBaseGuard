@@ -1,0 +1,92 @@
+{
+ "all_pass": true,
+ "final_transition": "REFUSED: production_enabled=false",
+ "gates": [
+  "launch_authorization",
+  "host_role",
+  "repository_producer_identity",
+  "bound_hashes_protocol_checkpoint_evidence_shard",
+  "thread_contract_and_runtime_identity",
+  "worker_topology",
+  "scientific_scope",
+  "concurrency_mode",
+  "shard_ownership",
+  "global_accounting_and_cap",
+  "pending_cell_plan"
+ ],
+ "host": "AWS",
+ "key_details": {
+  "concurrency_mode": {
+   "active_host": "AWS",
+   "admission_allowed_on_this_host": true,
+   "mode": "SERIALIZED_ACTIVE_HOST"
+  },
+  "global_accounting_and_cap": {
+   "cap": 4500.0,
+   "charged_cpu_h": 236.9989,
+   "headroom_cpu_h": 4263.0011
+  },
+  "pending_cell_plan": {
+   "completed": 0,
+   "first": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "owned": 247,
+   "pending": 247
+  },
+  "repository_producer_identity": {
+   "binding": "GIT_COMMIT",
+   "head": "0000000000000000000000000000000000000000",
+   "producer_commit": "0000000000000000000000000000000000000000"
+  },
+  "scientific_scope": {
+   "D": 11,
+   "Z": 20,
+   "backend": "O9",
+   "candidates": 46,
+   "cells": 316,
+   "contracts": 102,
+   "obligations": 8849,
+   "precision_bits": 256,
+   "scientific_adapter_hash": "6134970f7c36d7733cba9f5719519dc2b661b27856f693312b2617bb907ad49c"
+  },
+  "shard_ownership": {
+   "owned_cells": 247,
+   "role": "AWS"
+  },
+  "thread_contract_and_runtime_identity": {
+   "backend_libraries_hashed": 4,
+   "runtime_contract_hash": "d49f043755ef658a60e3c4017022ddecf0642a087a6e5bb0c1f2aefbe9721191",
+   "thread_contract": "applied"
+  },
+  "worker_topology": {
+   "core_assignment": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "role": "AWS",
+   "smt_used": false,
+   "workers": 16
+  }
+ },
+ "pending": 247,
+ "role": "AWS"
+}
