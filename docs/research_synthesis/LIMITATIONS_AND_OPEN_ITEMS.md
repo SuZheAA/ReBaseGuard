@@ -45,3 +45,15 @@ and `level4/final_level4_closure/OPEN_ITEMS.md`. Current certificate:
   settings only as new, explicitly scoped science.
 
 These are future tracks, not unfinished mandatory Level-4 requirements.
+
+## P5Y successor: terminal open items (additive, 2026-11-09)
+
+| Item | Classification | Current boundary | Evidence |
+|---|---|---|---|
+| CUSUM K5, m = 5 cells 306–309 | Open; not refuted | 306 OPEN / NOT ADOPTED; 307 closed under RLR, closure only; 308 and 309 routes SUSPENDED_NOT_REFUTED | `level4/closure_proofs/p5y_k5_tail_route_suspension/`; route audit r1 |
+| SR K5 | Scope limitation | NOT_ATTEMPTED: no SR order-3 producer (`AUX3_SR_FEASIBILITY_FAIL` on record) | `level4/closure_proofs/p5y_k5_tail_route_suspension/SR_K5_SCOPE_DISPOSITION.md` |
+| T9, T10 | Conditional | H3a is not adjudicated for any (D, m); T10 also needs S continuous at 0 (not located) | `level4/closure_proofs/p5y_terminal_adjudication/THEOREM_INSTANTIATION_TABLE.md` |
+| Terminal adjudication | Pending | the R3 freeze review, the K5 adjudication and the P5Y terminal adjudication need fresh-context reviewers | `level4/closure_proofs/p5y_k5_partial_closeout_r3/review/REVIEW_BRIEFS_R3.md` |
+| R2 reproducibility | Limitation | two R2 forensic objects were never pushed; R2's checker cannot pass in a public clone | `docs/research_synthesis/TERMINAL_STATE.md` §6 |
+
+These are optional future tracks or pending reviews, not unfinished mandatory Level-4 requirements.

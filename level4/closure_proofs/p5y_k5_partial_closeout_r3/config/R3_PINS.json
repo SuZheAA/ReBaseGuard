@@ -1,0 +1,44 @@
+{
+ "schema": "rebaseguard.p5y.k5.partial-closeout-r3.pins.v1",
+ "purpose": "Owner-record blobs on the terminal line and the tags that preserve every binding or governance object. Any difference stops the chain (O01, R01).",
+ "owner_blobs": {
+  "level4/closure_proofs/p5y_k1_successor_final_adjudication/evidence/FINAL_ADJUDICATION.json": "09011923266637076bbba53ba4950c65121ceaba",
+  "level4/closure_proofs/p5y_k2_k3_final_countersignature/FINAL_COUNTERSIGNATURE.json": "ac0a1af5250bdcb57297d48d183f474b9bbcacf1",
+  "level4/closure_proofs/p5y_k4r1_final_adjudication/K4R1_FINAL_VERDICT.json": "6ebd73213c14c48087ccae678ccaae6c3dcc0b09",
+  "level4/closure_proofs/p5y_k4_frozen_execution_r1/config/K4_EXECUTION_RESULT.json": "9a85d58fd296638712693be1d4809b5a03d067fd",
+  "level4/closure_proofs/p5y_k5_remaining_cell_closure/K5_STATUS.md": "d212f0d52126cd4c7d062fc11c335484482903b0",
+  "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/coverage/K5_COVERAGE_MAP_R5.json": "f978eeb6b41188eabaf3c6d590c9178d711f1ce6",
+  "level4/closure_proofs/p5y_k5_cell307_rlr_r1/adjudication/RLR307_CELL307_ADJUDICATION.md": "07747c779f9a1e78feaa03d80b7e0607e02af0cb",
+  "level4/closure_proofs/p5y_k5_tail_c12r2_cell306_adoption/adjudication/C12R2_ADOPTION_ADJUDICATION.md": "6c4de3f13aed6d7c0084d6b97cd3f2ac030cf740",
+  "level4/closure_proofs/p5y_k5b_independent_countersignature/README.md": "9982a8d98032f6cfd732ddb5620a2d4ff5f6bba3",
+  "level4/closure_proofs/p5y_k5_tail_route_audit/ROUTE_AUDIT_R1.md": "61790c85a79593b9ccac95656d1a012549459ab3",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r2/review/CLOSEOUT_FREEZE_REVIEW_R2.md": "ed88b22a8c8b2fbc452ccc308e8f2fd9cc261354",
+  "level4/closure_proofs/p5y_k1_sr_o9_aux3_successor/config/AUX3_SR_RECORD.json": "47e7b1c7a65d0d206730a2f4ee80a609c76aa936"
+ },
+ "ref_pins": {
+  "p5y-k1-successor-closed": "0000000000000000000000000000000000000000",
+  "p5y-k2-k3-closed": "0000000000000000000000000000000000000000",
+  "p5y-k4-successor-closed": "0000000000000000000000000000000000000000",
+  "rebaseguard-level4-closed": "0000000000000000000000000000000000000000",
+  "rebaseguard-sr-gamma-certified": "0000000000000000000000000000000000000000",
+  "p5y-k1-sr-o9-aux3-sr-feasibility-fail": "0000000000000000000000000000000000000000",
+  "archive/governance/c11rd/r1-execution-consumed": "0000000000000000000000000000000000000000",
+  "archive/governance/c12r2/cell306-pending-result": "0ac46b3d2abe497084ddf7631d894bb819e6ddc6",
+  "archive/governance/c12r2/cell306-target-consumed": "0000000000000000000000000000000000000000",
+  "archive/governance/p5y-k5-cell307-rlr-r1/pending-result": "041611126a32d7064f6a9b1dd6a3439c3f3e15e7",
+  "archive/governance/p5y-k5-cell307-rlr-r1/target-consumed": "0000000000000000000000000000000000000000",
+  "archive/p5y-k5-cell307-rlr-r1": "0000000000000000000000000000000000000000",
+  "archive/p5y-k1-successor-final-assembly": "0000000000000000000000000000000000000000",
+  "archive/p5y-k2-k3-final-closure": "0000000000000000000000000000000000000000",
+  "archive/p5y-k4r1-final-closure": "0000000000000000000000000000000000000000",
+  "archive/codex/cell308-claude-r5-integration": "0000000000000000000000000000000000000000",
+  "archive/codex/cell308-review61-continuation": "0000000000000000000000000000000000000000",
+  "archive/p5y-k5-cell308-mbs-r1-candidate": "0000000000000000000000000000000000000000",
+  "archive/main": "0000000000000000000000000000000000000000"
+ },
+ "r5_blob": "f978eeb6b41188eabaf3c6d590c9178d711f1ce6",
+ "not_publicly_available": {
+  "b83cc6f5": "blob (R2 FORENSIC_OBJECTS; absent from every published ref)",
+  "def4e453": "commit (R2 FORENSIC_OBJECTS; absent from every published ref)"
+ }
+}

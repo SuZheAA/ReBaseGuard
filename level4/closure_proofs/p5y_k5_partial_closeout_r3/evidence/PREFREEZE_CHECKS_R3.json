@@ -1,0 +1,28 @@
+{
+ "checks": {
+  "C01_no_r6_coverage_map": {
+   "hits": [],
+   "pass": true
+  },
+  "O01_owner_record_pins": {
+   "mismatch": {},
+   "pass": true
+  },
+  "R01_ref_pins": {
+   "mismatch": {},
+   "pass": true
+  },
+  "T01_terminal_table_rebuild": {
+   "pass": true
+  },
+  "W00_frozen_text_wording_hygiene": {
+   "hits": {},
+   "pass": true
+  }
+ },
+ "head": "0000000000000000000000000000000000000000",
+ "pass": true,
+ "phase": "freeze",
+ "schema": "rebaseguard.p5y.k5.partial-closeout-r3.checks.v1",
+ "verdict": "CONTINUE"
+}

@@ -1,0 +1,10 @@
+{
+ "pid": 519086,
+ "argv": [
+  "code/qualify_text.py",
+  "--out-dir",
+  "/root/work/k5c-text-evidence/r1"
+ ],
+ "head": "0000000000000000000000000000000000000000",
+ "utc": 1789760635.6428971
+}

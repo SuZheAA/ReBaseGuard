@@ -93,7 +93,7 @@ converts an earlier `PARTIAL` or `FAIL` into a pass.
 | Line | Successors | Recorded outcome |
 |---|---|---|
 | P4 | P4X, P4Y pilots 1-4, P4Z/P4ZA/P4ZB | P4 remains `PARTIAL`; `P4Z = CLOSED` and the P4 scientific line is `CLOSED_BY_LATER_SUCCESSOR`; see below |
-| P5 | P5X -> P5Y -> O9 -> PS1 | P5 remains `PARTIAL`; PS1 is the current frontier |
+| P5 | P5X -> P5Y (K1–K5; O9 -> PS1) | P5 remains `PARTIAL`; K1–K4 closed by successors, K5 partial; terminal record pending adjudication |
 | P6 | P6R -> P6R2 -> P6R2b | Literal-closure repairs within P6's adjudicated scope |
 | P8 | P8R | Temporal-integrity repair lineage, `CLOSED`; P8 remains `FAIL` |
 | P9 | P9R | Synthesis repair lineage, `CLOSED`; P9 remains `PARTIAL` |
@@ -184,39 +184,45 @@ accidental engineering failures.
 The old 316-cell SR campaign and its cell-313 failure remain immutable
 historical evidence. PS1 does not claim them.
 
-## Current frontier: the PS1 successor
+## Terminal state of the P5Y line
 
-PS1 is a **new additive K1 SR successor campaign**, declared behind a pre-result
-temporal anchor. It defines a 369-cell SR universe over the same domain, same
-theorem target, and same thresholds; it replaces only the old-313 region with
-four deterministic successor cells, chosen by a geometry-only rule fixed before
-any successor result existed.
+The P5Y successor line asks whether P5's conditional nonlinear-dynamics theorems
+(T8 fixed-point uniqueness, T9 period-2 branch, T10 noise-floor invisibility) can
+be made unconditional by certifying their hypotheses. It was organized as five
+obligations, K1–K5. The record at the terminal integration line is:
+
+| Obligation | Hypothesis certified | Recorded state | Owner record |
+|---|---|---|---|
+| K1 | H3b: \(\sup_e\lvert R\rvert<2\), both detectors (PS1 369-cell SR cover; CUSUM Aux5 326-cell composite) | `CLOSED_BY_LATER_SUCCESSOR_CAMPAIGN` | [K1 adjudication](level4/closure_proofs/p5y_k1_successor_final_adjudication/README.md) |
+| K2 / K3 | \(\inf_e S>0\); \(M_2<\infty\) | `CLOSED` (independent countersignature) | [K2/K3 packet](level4/closure_proofs/p5y_k2_k3_closure_packet/README.md) |
+| K4 | H2 on \((0,2]\), all 8 \((D,m)\) | `CLOSED_BY_LATER_SUCCESSOR_CAMPAIGN` (K4R1) | [K4R1 adjudication](level4/closure_proofs/p5y_k4r1_final_adjudication/README.md) |
+| K5 CUSUM | H3a, strict decrease of \(s=-R/e\) | coverage `PARTIAL`: m = 1, 2, 3 complete in r5; m = 5 cells 306–309 open | [K5 status](level4/closure_proofs/p5y_k5_remaining_cell_closure/K5_STATUS.md) |
+| K5 SR | H3a | `NOT_ATTEMPTED_SCOPE_LIMITATION` (no SR order-3 producer) | [SR K5 disposition](level4/closure_proofs/p5y_k5_tail_route_suspension/SR_K5_SCOPE_DISPOSITION.md) |
+
+The routes for cells 308 and 309 are `SUSPENDED_NOT_REFUTED` by owner
+decision; cell 307 is closed scientifically under RLR but not adopted. A failed,
+open or suspended cell is not evidence against H3a.
+
+**Proposed consequence, pending independent adjudication.** With H1 exact, H2 on
+\((0,2]\) from K4 and H3b from K1, T8's conclusion holds for all 8 \((D,m)\)
+by a short reduction: for \(e>2\), \(\lvert\rho R(e)\rvert<2<e\) excludes a
+fixed point without needing \(R<0\) there. T9 and T10 remain conditional for every
+\((D,m)\). The proposed terminal record is `P5Y = PARTIAL`; it becomes the
+record only after the frozen
+[R3 closeout chain](level4/closure_proofs/p5y_k5_partial_closeout_r3/README.md)
+and the [P5Y terminal adjudication](level4/closure_proofs/p5y_terminal_adjudication/README.md)
+are accepted by fresh-context reviewers. See the
+[terminal state note](docs/research_synthesis/TERMINAL_STATE.md).
+
+Superseded statements, preserved with their dates: "genuine PS1 production cells
+= 0; production has not started" and "the full 369-cell campaign is NOT RUN"
+(2026-09-12); "CURRENTLY_GRACEFUL_DRAINING" and "PS1/SR is a separate, ongoing
+line" (2026-09-13); "K1 and P5Y remain NOT CLOSED" (2026-09-16). K1 later closed
+by successor adjudication; P5Y has not been closed. The PS1 history is in the
+[PS1 status note](docs/research_synthesis/PS1_CURRENT_STATUS.md) and the
+[PS1 partition result](level4/closure_proofs/p5y_k1_sr_o9_partition_successor/RESULT.md).
 
 ![PS1 partition geometry and certified cover utilisation.](figures/final/figure11_ps1_partition_geometry.png)
-
-The [PS1 partition result](level4/closure_proofs/p5y_k1_sr_o9_partition_successor/RESULT.md)
-records **28/28** obligations for each of the four successor cells and for each
-of the three certified control cells. The
-[cost qualification and production authorization](level4/closure_proofs/p5y_k1_ps1_production_qualification/RESULT.md)
-records a requalified projection of about **4,413-4,642 CPU-h** against a frozen
-**6,600 CPU-h** cap, topology `A_AWS_ONLY`, with Vultr `NOT_QUALIFIED_FOR_PS1`.
-
-![Current PS1 boundary and remaining scientific steps.](figures/final/figure13_ps1_current_boundary.png)
-
-The current classification is **`PS1_PRODUCTION_AUTHORIZATION_CLOSED`** and
-**`AWS_GENUINE_PS1_SR_PRODUCTION_AUTHORIZED_TO_START = YES`**. In this published
-snapshot, however:
-
-- genuine PS1 production cells = **0**; production has **not started**;
-- the full 369-cell genuine production campaign is **NOT RUN**;
-- the SR side of K1 is **NOT CLOSED**, K1 is **NOT CLOSED**, P5Y is **NOT CLOSED**;
-- `LEVEL4_GLOBAL_CLOSURE = NO`.
-
-Authorization to start is a governance state, not a scientific result. The
-[production namespace](level4/closure_proofs/p5y_k1_ps1_production/README.md)
-carries an empty result ledger at freeze, and the recorded start command is
-intentionally not run. See the
-[PS1 status note](docs/research_synthesis/PS1_CURRENT_STATUS.md).
 
 ## Evidence hierarchy and claim boundary
 
@@ -267,7 +273,7 @@ python3 docs/research_synthesis/verify_synthesis.py --no-diff-check
 | Where is the short academic overview? | [Research Brief](docs/research_brief/ReBaseGuard_Research_Brief.md) |
 | Where are frozen artifacts by topic? | [Reviewer-first repository map](docs/research_synthesis/REPOSITORY_MAP.md) |
 | What wording and limitations are authoritative? | [Claim catalog](docs/research_synthesis/CLAIM_CATALOG.md) and [limitations register](docs/research_synthesis/LIMITATIONS_AND_OPEN_ITEMS.md) |
-| What is the current successor state? | [PS1 status note](docs/research_synthesis/PS1_CURRENT_STATUS.md) |
+| What is the terminal state of the P5Y line? | [Terminal state note](docs/research_synthesis/TERMINAL_STATE.md) |
 | How were the figures derived? | [Figure provenance](figures/final/README.md) |
 
 ## Limitations and negative results
@@ -282,8 +288,9 @@ python3 docs/research_synthesis/verify_synthesis.py --no-diff-check
   metrics peaked at the crossing and **4/4** were monotone in \(\log m\).
 - Policy and semi-real evidence are regime-scoped, not production validation;
   the novelty position is scoped to the documented search.
-- PS1 evidence covers seven certified cells. It is not evidence about the
-  remaining 362 cells of the declared universe.
+- K5 coverage is partial: CUSUM m = 5 cells 306–309 are open and SR K5 was not
+  attempted, so T9 and T10 stay conditional. Open or suspended cells are not
+  evidence against H3a.
 
 ## Priority-7 operational consequence
 
@@ -336,8 +343,9 @@ observations, and novelty status.
   the SR recurrence, and A5/A6 reproducibility through the independently
   adjudicated, separately anchored P9R lineage. P9 remains `PARTIAL`; P9R is
   `CLOSED`, with `ASM-DOM` and global monotonicity still unproved.
-- **PS1:** run the declared 369-cell campaign, then submit it to independent
-  adjudication before any K1 or P5Y closure statement is made.
+- **P5Y:** K1–K4 are closed by successors. Reopening K5 (cells 306–309, or SR
+  K5 with a new order-3 producer) is optional new science under fresh
+  authorization, frozen before any recomputation.
 
 ## Research status and reproducibility
 
@@ -346,8 +354,10 @@ The frozen Level-4 ledger records the terminal verdict `LEVEL-4-CLOSED` with
 L4R-13. That is an **internal project-closure designation** under a
 pre-specified checklist. It is **not an external academic standard**,
 certification, endorsement, or peer-review result, and it is not a claim that
-the research programme is finished: K1, P5Y, and global Level-4 closure all
-remain open at this snapshot.
+every question is settled. The historical statement "K1, P5Y, and global
+Level-4 closure all remain open" (2026-09-13) is superseded for K1, which later
+closed by successor adjudication; P5Y's terminal record is pending independent
+adjudication.
 
 The rigorous SR gain certificate is a later, separate upgrade. At the
 **original Level-4 closure** checkpoint it was an optional rigor item that
@@ -372,19 +382,3 @@ implementations, documentation, and figures are licensed under the
 Third-party dependencies, datasets, bibliographic records, and source-derived
 portions retain their respective terms and are excluded from that grant. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the audited boundaries.
-
-## Project branches
-
-The main branch contains the integrated research baseline. The development branches preserve independent research states. Start with [level4-terminal-integration](https://github.com/SuZheAA/ReBaseGuard/tree/level4-terminal-integration) for the latest integrated terminal work and [dev/mac-research](https://github.com/SuZheAA/ReBaseGuard/tree/dev/mac-research) for the separate Mac experiments. This public edition omits machine logs, private archives and identifying metadata. Historical verification manifests may refer to files or checksums that differ in this edition.
-
-- [dev/p309-q11-recovery-20261005](https://github.com/SuZheAA/ReBaseGuard/tree/dev/p309-q11-recovery-20261005)
-- [dev/p5y-k5-cell309-p309-r2](https://github.com/SuZheAA/ReBaseGuard/tree/dev/p5y-k5-cell309-p309-r2)
-- [dev/p309-i2-root-accounting-dev-20261016](https://github.com/SuZheAA/ReBaseGuard/tree/dev/p309-i2-root-accounting-dev-20261016)
-- [dev/p309-local-control-package-dev-20261016](https://github.com/SuZheAA/ReBaseGuard/tree/dev/p309-local-control-package-dev-20261016)
-- [dev/p309-wsl-session-dev-20261015](https://github.com/SuZheAA/ReBaseGuard/tree/dev/p309-wsl-session-dev-20261015)
-- [level4-terminal-integration](https://github.com/SuZheAA/ReBaseGuard/tree/level4-terminal-integration)
-- [p4x-feasibility-audit](https://github.com/SuZheAA/ReBaseGuard/tree/p4x-feasibility-audit)
-- [p4y-pilot4-measurement](https://github.com/SuZheAA/ReBaseGuard/tree/p4y-pilot4-measurement)
-- [p4z-final-closure](https://github.com/SuZheAA/ReBaseGuard/tree/p4z-final-closure)
-- [p5x-compute-opt-r1](https://github.com/SuZheAA/ReBaseGuard/tree/p5x-compute-opt-r1)
-- [dev/mac-research](https://github.com/SuZheAA/ReBaseGuard/tree/dev/mac-research)

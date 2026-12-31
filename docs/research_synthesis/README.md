@@ -153,4 +153,13 @@ campaign mechanically`). Its stored offline reproduction status is `PASS` with
 
 ## Current PS1 successor (additive update)
 
-The public research record now includes the governed P5Y/K1 O9-to-PS1 successor chain. The O9 line preserves its T1/T2/T3/T4/T5 milestones and its negative curvature, operator-norm, and Aux3 feasibility results. PS1 is a new additive 369-cell partition: four deterministic successor cells replace the old-313 region without changing the historical 316-cell SR campaign or its failure. The PS1 region and controls passed 28/28 obligations; qualification and lifecycle acceptance are complete; authorization is closed, while genuine production remains at 0 cells and has not started. See [PS1_CURRENT_STATUS.md](PS1_CURRENT_STATUS.md).
+The public research record now includes the governed P5Y/K1 O9-to-PS1 successor chain. The O9 line preserves its T1/T2/T3/T4/T5 milestones and its negative curvature, operator-norm, and Aux3 feasibility results. PS1 is a new additive 369-cell partition: four deterministic successor cells replace the old-313 region without changing the historical 316-cell SR campaign or its failure. The PS1 region and controls passed 28/28 obligations; qualification and lifecycle acceptance are complete; authorization is closed. Updated 2026-09-13:
+- PS1/SR (the SR side of K1) is QUALIFIED_AND_AUTHORIZED_ON_AWS, PRODUCTION_STARTED, CURRENTLY_GRACEFUL_DRAINING and NOT_CLOSED.
+- CUSUM Aux5 composite closure is CLOSED (updated 2026-09-16): a 326-cell governed composite over 0-325, 128 carry-over cells plus 198 successor cells, K4 attestation PASS. This supersedes "CUSUM is CURRENT_PRODUCER_FULL_RERUN_REQUIRED".
+- K1 is NOT_CLOSED.
+
+The earlier wording "genuine production remains at 0 cells and has not started" is superseded. See [PS1_CURRENT_STATUS.md](PS1_CURRENT_STATUS.md).
+
+## Terminal state of the P5Y line (additive update, 2026-11-09)
+
+The 2026-09-13 bullets above are superseded where they describe live state: "PRODUCTION_STARTED, CURRENTLY_GRACEFUL_DRAINING and NOT_CLOSED" for PS1/SR, and "K1 is NOT_CLOSED". K1 later closed by successor adjudication (`CLOSED_BY_LATER_SUCCESSOR_CAMPAIGN`). K2 and K3 are closed, and K4 is closed by the K4R1 successor. K5 coverage is partial: CUSUM m = 5 cells 306–309 are open and SR K5 was not attempted. The proposed terminal record (P5Y = PARTIAL, T8 unconditional for all 8 (D, m), T9/T10 conditional) is pending the frozen R3 closeout chain and the P5Y terminal adjudication. See [TERMINAL_STATE.md](TERMINAL_STATE.md).

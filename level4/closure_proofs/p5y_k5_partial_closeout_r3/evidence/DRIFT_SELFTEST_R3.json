@@ -1,0 +1,96 @@
+{
+ "schema": "rebaseguard.p5y.k5.partial-closeout-r3.drift-selftest.v1",
+ "real_repository_refs_unchanged": true,
+ "scenarios": [
+  {
+   "scenario": "S0 no change",
+   "expected": "CONTINUE",
+   "observed": "CONTINUE",
+   "failed_checks": [],
+   "ok": true
+  },
+  {
+   "scenario": "S1 (R2 B1) owner-record edit bundled with a new coverage map",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "C01_no_r6_coverage_map",
+    "D01_drift_fail_closed",
+    "O01_owner_record_pins"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S2 (R2 B2) prose K-state claim at a new path",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "D01_drift_fail_closed"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S3 owner-record edit in an unparsed field",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "D01_drift_fail_closed",
+    "O01_owner_record_pins"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S4 binding tag rewound",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "R01_ref_pins"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S5 change inside the adjudication allowlist",
+   "expected": "CONTINUE",
+   "observed": "CONTINUE",
+   "failed_checks": [],
+   "ok": true
+  },
+  {
+   "scenario": "S6 blob-valued governance tag retargeted",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "R01_ref_pins"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S7 change then revert (net diff empty)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "D01_drift_fail_closed"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S8 evil merge edits a non-allowlisted file",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "D01_drift_fail_closed"
+   ],
+   "ok": true
+  },
+  {
+   "scenario": "S9 binding tag deleted",
+   "expected": "STOP",
+   "observed": "STOP",
+   "failed_checks": [
+    "R01_ref_pins"
+   ],
+   "ok": true
+  }
+ ],
+ "pass": true
+}

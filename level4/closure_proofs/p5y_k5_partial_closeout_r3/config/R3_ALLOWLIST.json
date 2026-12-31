@@ -1,0 +1,67 @@
+{
+ "schema": "rebaseguard.p5y.k5.partial-closeout-r3.allowlist.v1",
+ "rule": "After the freeze commit, every path touched by any commit (merges included) or by the net diff must match a pattern of the current phase. Anything else stops the chain (D01). No content heuristic decides relevance.",
+ "frozen_files": [
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/README.md",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/protocol/K5_PARTIAL_CLOSEOUT_PROTOCOL_R3.md",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/code/closeout_checks_r3.py",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/code/drift_selftest_r3.py",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/config/R3_PINS.json",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/config/R3_ALLOWLIST.json",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/evidence/PREFREEZE_CHECKS_R3.json",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/evidence/DRIFT_SELFTEST_R3.json",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/review/REVIEW_BRIEFS_R3.md",
+  "level4/closure_proofs/p5y_terminal_adjudication/README.md",
+  "level4/closure_proofs/p5y_terminal_adjudication/THEOREM_INSTANTIATION_TABLE.md",
+  "level4/closure_proofs/p5y_terminal_adjudication/THEOREM_INSTANTIATION_TABLE.json",
+  "level4/closure_proofs/p5y_terminal_adjudication/code/terminal_check.py",
+  "level4/closure_proofs/p5y_terminal_adjudication/tests/test_terminal_check.py",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r2/README.md",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r2/protocol/K5_PARTIAL_CLOSEOUT_PROTOCOL_R2.md",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r2/code/closeout_checks_r2.py",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r2/review/CLOSEOUT_FREEZE_REVIEW_R2.md"
+ ],
+ "phases": {
+  "adjudication": [
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/review/CLOSEOUT_FREEZE_REVIEW_R3.md",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/evidence/PREADJUDICATION_CHECKS_R3.json",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/adjudication/K5_CUSUM_FINAL_ADJUDICATION_R3.md",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/review/K5_ADJUDICATION_REVIEW_R3.md",
+   "level4/closure_proofs/p5y_terminal_adjudication/adjudication/P5Y_TERMINAL_ADJUDICATION.md",
+   "level4/closure_proofs/p5y_terminal_adjudication/review/P5Y_TERMINAL_ADJUDICATION_REVIEW.md",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/evidence/PREPUBLICATION_CHECKS_R3.json"
+  ],
+  "publication": [
+   "README.md",
+   "CITATION.cff",
+   "docs/research_synthesis/README.md",
+   "docs/research_synthesis/TERMINAL_STATE.md",
+   "docs/research_synthesis/LIMITATIONS_AND_OPEN_ITEMS.md",
+   "docs/research_synthesis/CLAIM_CATALOG.md",
+   "docs/research_synthesis/PS1_CURRENT_STATUS.md",
+   "docs/releases/TERMINAL_RELEASE_NOTES.md",
+   "docs/paper/*",
+   "docs/research_brief/*",
+   "figures/final/*",
+   "scripts/generate_final_figures.py",
+   "scripts/generate_research_brief.py",
+   "scripts/verify_academic_presentation.py",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/README.md",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/publication/K5_CUSUM_CLOSEOUT_STATUS.md",
+   "level4/closure_proofs/p5y_terminal_adjudication/P5Y_TERMINAL_VERDICT.json",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/review/PUBLICATION_CONFORMANCE_R3.md",
+   "level4/closure_proofs/p5y_k5_partial_closeout_r3/evidence/PUBLICATION_CHECKS_R3.json"
+  ]
+ },
+ "wording_hygiene_files": [
+  "level4/closure_proofs/p5y_k5_tail_route_suspension/README.md",
+  "level4/closure_proofs/p5y_k5_tail_route_suspension/CELL309_SIDECAR_DISPOSITION.md",
+  "level4/closure_proofs/p5y_terminal_adjudication/THEOREM_INSTANTIATION_TABLE.md",
+  "level4/closure_proofs/p5y_terminal_adjudication/README.md",
+  "level4/closure_proofs/p5y_k5_partial_closeout_r3/README.md",
+  "docs/research_synthesis/TERMINAL_STATE.md",
+  "docs/paper/ReBaseGuard_manuscript.md",
+  "level4/closure_proofs/p5y_k5_tail_route_suspension/SR_K5_SCOPE_DISPOSITION.md",
+  "level4/closure_proofs/p5y_k5_tail_route_suspension/OWNER_DECISION_SUSPEND_308_309.md"
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "schema": "rebaseguard.p5y.terminal-instantiation.v1",
+ "sources": {
+  "P5_THEOREM": {
+   "path": "level4/closure_proofs/p5_nonlinear_dynamics/THEOREM.md",
+   "sha256": "207951a9ea64b995685862240c8605fa62313762ac77e652e6176e0311688ca3"
+  },
+  "FORWARD_AUDIT": {
+   "path": "level4/closure_proofs/p5y_k2k5_forward_audit/FORWARD_AUDIT.md",
+   "sha256": "3b95c3141e802fe73cabc9650281ebbf261d5d0038dc2344618cece789cf61ec"
+  },
+  "K1_OWNER": {
+   "path": "level4/closure_proofs/p5y_k1_successor_final_adjudication/evidence/FINAL_ADJUDICATION.json",
+   "sha256": "e45e8859345c65ac1fe4f13959b11838ace44d3ea7196251500d7c49a0c2ffc6"
+  },
+  "K2K3_OWNER": {
+   "path": "level4/closure_proofs/p5y_k2_k3_final_countersignature/FINAL_COUNTERSIGNATURE.json",
+   "sha256": "0a04998d2f25a00e5b15e67fdb305f841341561712ff313c33200853f94c9a3f"
+  },
+  "K4_OWNER": {
+   "path": "level4/closure_proofs/p5y_k4r1_final_adjudication/K4R1_FINAL_VERDICT.json",
+   "sha256": "7f7051f3c4ff64745fb212b03e1b9a3614c713e6716e39ef6b577233f6d33407"
+  },
+  "K5_STATUS": {
+   "path": "level4/closure_proofs/p5y_k5_remaining_cell_closure/K5_STATUS.md",
+   "sha256": "b33ab6a3cff7598c6e7b6286d85bbba9a17eea7884992abf616ad43d90238d9a"
+  },
+  "R5_MAP": {
+   "path": "level4/closure_proofs/p5y_k5_tail_c2_closure/evidence/coverage/K5_COVERAGE_MAP_R5.json",
+   "sha256": "e2197051e493df898295a692c580ed676e771f7dfae5a1675d8d8e9b979f684c"
+  },
+  "K5B_COUNTERSIGNATURE": {
+   "path": "level4/closure_proofs/p5y_k5b_independent_countersignature/README.md",
+   "sha256": "bc0564c1cdec1ecad22d77f046ed140a60e23377733c0c899cc20fd9f75a4d7c"
+  },
+  "AUX3_SR": {
+   "path": "level4/closure_proofs/p5y_k1_sr_o9_aux3_successor/config/AUX3_SR_RECORD.json",
+   "sha256": "181a148c8296330cb2b3d7deeb6cee4980ffaeb13f61d446985d316860fd5a2a"
+  }
+ },
+ "rows": {
+  "CUSUM|m=1": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "COVERAGE_COMPLETE_K5B_APPLICATION_NOT_ADJUDICATED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": []
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a_ADJUDICATION",
+    "T10": "CONDITIONAL_ON_H3a_ADJUDICATION_AND_S_CONTINUITY"
+   }
+  },
+  "CUSUM|m=2": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "COVERAGE_COMPLETE_K5B_APPLICATION_NOT_ADJUDICATED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": []
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a_ADJUDICATION",
+    "T10": "CONDITIONAL_ON_H3a_ADJUDICATION_AND_S_CONTINUITY"
+   }
+  },
+  "CUSUM|m=3": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "COVERAGE_COMPLETE_K5B_APPLICATION_NOT_ADJUDICATED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": []
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a_ADJUDICATION",
+    "T10": "CONDITIONAL_ON_H3a_ADJUDICATION_AND_S_CONTINUITY"
+   }
+  },
+  "CUSUM|m=5": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "OPEN",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": [
+     [
+      306,
+      309
+     ]
+    ]
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a",
+    "T10": "CONDITIONAL_ON_H3a_AND_S_CONTINUITY"
+   }
+  },
+  "SR|m=1": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "NOT_ATTEMPTED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": null
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a",
+    "T10": "CONDITIONAL_ON_H3a_AND_S_CONTINUITY"
+   }
+  },
+  "SR|m=2": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "NOT_ATTEMPTED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": null
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a",
+    "T10": "CONDITIONAL_ON_H3a_AND_S_CONTINUITY"
+   }
+  },
+  "SR|m=3": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "NOT_ATTEMPTED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": null
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a",
+    "T10": "CONDITIONAL_ON_H3a_AND_S_CONTINUITY"
+   }
+  },
+  "SR|m=5": {
+   "premises": {
+    "H1": "ESTABLISHED",
+    "H2_on_0_2": "ESTABLISHED",
+    "H3b": "ESTABLISHED",
+    "T8_reduction": "ESTABLISHED_BY_REDUCTION",
+    "H3a": "NOT_ATTEMPTED",
+    "S_continuous_at_0": "NOT_LOCATED",
+    "K2_s_min_positive": "ESTABLISHED",
+    "open_ranges_r5": null
+   },
+   "conclusions": {
+    "T8": "UNCONDITIONAL_PROPOSED_PENDING_ADJUDICATION",
+    "T9": "CONDITIONAL_ON_H3a",
+    "T10": "CONDITIONAL_ON_H3a_AND_S_CONTINUITY"
+   }
+  }
+ }
+}

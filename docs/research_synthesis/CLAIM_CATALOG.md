@@ -22,6 +22,10 @@ language that must not appear as an asserted ReBaseGuard conclusion.
 | External validation | SEMI-REAL EMPIRICAL | Frozen public sequential tasks | Three tasks support the scoped package against two required; P2 safety is regime-dependent. | The method is production-proven or deployment-ready. |
 | Novelty | Scoped search audit | Documented indexes, queries, and access limitations | Within the documented search scope, no work was identified that combines the same alarm-stopped next-reference mechanism with the reported derivative and stability results. | First, first-ever, unprecedented, unique, or absolute priority. |
 | Non-Gaussian extension | Ledger status | Strong extension | L4R-13 remains partial and nonmandatory. | Non-Gaussian robustness is closed generally. |
+| P5Y K1–K4 | Owner records (successor adjudications, countersignature) | P5Y line, both detectors, m ∈ {1,2,3,5} | K1 and K4 are closed by later successor campaigns; K2 and K3 are closed. | P5 or P5X is closed; the historical K4 verdict was changed. |
+| P5Y K5 | r5 coverage map; route suspension; SR K5 disposition | CUSUM and SR | K5 coverage is partial: CUSUM m = 5 cells 306–309 are open and SR K5 was not attempted. Open cells are not evidence against H3a. | K5 is complete; any tail cell is shown impossible to close; H3a fails. |
+| T8 instantiation (proposed) | THEOREM_INSTANTIATION_TABLE, pending adjudication | Deterministic skeleton ρR, all 8 (D, m) | It is proposed, pending independent adjudication, that T8's unique-fixed-point conclusion holds unconditionally via H1, H2 on (0,2] and H3b. | T8 is adjudicated; H2 holds for e > 2; the stochastic chain has a unique attractor. |
+| T9, T10 | P5 THEOREM (conditional) | all (D, m) | T9 and T10 remain conditional on H3a (and T10 on S continuous at 0). | The period-2 branch or noise-floor invisibility is proved unconditionally. |
 
 The terminal status and firewall are authoritative at
 `level4/final_level4_closure/results/final_decision.json` and
