@@ -200,6 +200,22 @@ observations, and novelty status.
 
 ## Research status and reproducibility
 
+The frozen Level-4 ledger records the terminal verdict `LEVEL-4-CLOSED` with
+**16/16 satisfied** mandatory requirements and one nonmandatory partial,
+L4R-13. That is an **internal project-closure designation** under a
+pre-specified checklist. It is **not an external academic standard**,
+certification, endorsement, or peer-review result. It describes the
+[original Level-4 closure](docs/releases/LEVEL4_RELEASE_NOTES.md), not global
+completion of the research programme: K1, P5Y, and global Level-4 closure
+remain open at this snapshot.
+
+The rigorous SR gain certificate is a later, separate upgrade. At the
+**original Level-4 closure** checkpoint it was an optional rigor item that
+**remained open**; it was **closed later** as the additive post-Level-4
+[`SR-GAMMA-CERTIFIED` result](docs/releases/SR_GAMMA_CERTIFIED_RELEASE_NOTES.md).
+That upgrade does not change the terminal Level-4 ledger or establish a
+detector-general result.
+
 The status labels above are internal, scope-bound research designations. They
 are not an external academic standard, certification, endorsement, or
 peer-review result. Frozen artifacts and campaign records remain authoritative;
@@ -217,5 +233,3 @@ implementations, documentation, and figures are licensed under the
 Third-party dependencies, datasets, bibliographic records, and source-derived
 portions retain their respective terms and are excluded from that grant. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the audited boundaries.
-
-[exit_code=0]
