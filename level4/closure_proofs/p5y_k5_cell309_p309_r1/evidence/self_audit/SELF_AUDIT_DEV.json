@@ -1,0 +1,203 @@
+{
+ "checks": {
+  "A10_probe_envelope": true,
+  "A1_target_counters_zero": true,
+  "A2_no_band_drift": true,
+  "A3_immutable_governance": true,
+  "A4_formal_static_scan": true,
+  "A5_producer_lock": true,
+  "A6_r5_unchanged_no_r6": true,
+  "A7_formal_namespace_only_research_unchanged": true,
+  "A8_refs_ordinary_no_marker": true,
+  "A9_variant_independent_imports": true
+ },
+ "detail": {
+  "A11_dirty": [
+   "M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/make_freeze_params.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/make_proposed_authorization.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/p309_driver.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/p309_guard.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/p309_self_audit.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/code/p309_static_check.py",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/config/SCANNER_ALLOWANCE_P309.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/fc2/GUARD_TESTS.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/fc2/SCAN_ALLOWANCE_CONTROLS.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/fc6/EXACTLY_ONCE_FLOWS.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/fc6/SITE_BACKSTOP_CONTROLS.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/fc6/STATIC_CHECK.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/u2/U2_CONTROLS_V2.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/evidence/u2/U2_STRUCTURE_CHECK_V2.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/freeze/P309_FREEZE_MANIFEST.json",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/governance/D5_SITE_BACKSTOP_REPORT_P309.md",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/governance/P309_REV2C_AMENDMENTS.md",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/ledger/ZERO_TARGET_LEDGER.jsonl",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/reviews/BRIEF_QUALIFICATION_REVIEW_P309.md",
+   " M level4/closure_proofs/p5y_k5_cell309_p309_r1/tests/test_p309_d5_exception.py"
+  ],
+  "A11_local_head": "0000000000000000000000000000000000000000",
+  "A11_remote_head": "0000000000000000000000000000000000000000",
+  "band_hits": [],
+  "immutable": {
+   "config/FORMAL_QUARANTINE_P309.json": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "fc2/FC2_SPEC.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "fc2/FC2_SPEC_R2.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/D5_OWNER_RATIFICATION_REQUEST_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/INCIDENT_P309F_01_FC2_REV1_INSTRUCTION.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/OWNER_D5_RATIFICATION_P309_VERBATIM.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/OWNER_DECISIONS_P309_VERBATIM.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/OWNER_RULINGS_2_P309_VERBATIM.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/U2_CORRECTED_PROPOSITION.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "governance/briefs_recovered/AGENT_BRIEFS_TRANSCRIPT.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_DELTA_INCIDENT_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_FC2_VERIFIER_VARIANT_AUTHOR.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_FC2_VERIFIER_VARIANT_AUTHOR_FOLLOWUP_1.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_FC2_VERIFIER_VARIANT_AUTHOR_FOLLOWUP_2.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_INCIDENT_INDEPENDENCE_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_PREFREEZE_R4_FOLLOWUP_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_PREFREEZE_R4_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/BRIEF_U2_CHECK_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/R4_FOLLOWUP2_MUTANTS.py.txt": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/R4_FOLLOWUP_D5_MUTANTS.py.txt": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA3_INCIDENT_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA3_INCIDENT_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA4_INCIDENT_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA4_INCIDENT_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA_INCIDENT_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_DELTA_INCIDENT_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_INCIDENT_INDEPENDENCE_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_INCIDENT_INDEPENDENCE_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_2_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_2_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_3_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_3_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_FOLLOWUP_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_PREFREEZE_R4_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_U2_CHECK_P309.md": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   },
+   "reviews/REVIEW_U2_CHECK_P309_EXEC_LEDGER.jsonl": {
+    "first_commit": "0000000000000000000000000000000000000000",
+    "unchanged": true
+   }
+  },
+  "ledger_lines": 915,
+  "odd_refs": [],
+  "outside": [],
+  "producer_fp": "377057bef1d1f21be4db38488235596c0e4134bb75ffdced08e667e6c48cc8db"
+ },
+ "label": "DEV",
+ "ok": true,
+ "statement": "NEW \u0393309 TARGET EVALUATIONS = 0 per the formal ledger",
+ "utc": "2026-09-30T11:12:10Z"
+}

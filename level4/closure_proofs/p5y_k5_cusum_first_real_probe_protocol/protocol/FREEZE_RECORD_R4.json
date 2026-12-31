@@ -1,0 +1,8 @@
+{
+ "freeze_commit": "0000000000000000000000000000000000000000",
+ "freeze_parent": "0000000000000000000000000000000000000000",
+ "note": "records the r4 freeze identity in a strictly later published commit; never edited",
+ "published_ref": "origin/p5y-postk1-frontier",
+ "schema": "rebaseguard.p5y.k5.cusum-first-real-probe.freeze-record.v1",
+ "science_sha256": "9ace6896d70b7a17225c03cd6d8092e3d33089d001dd3e2736894dd866f3780a"
+}
