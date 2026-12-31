@@ -1,0 +1,411 @@
+{
+ "block": "NON-TARGET [5/2, 5/2 + 108337/1250000] only",
+ "derived": {
+  "per_panels": {
+   "128": {
+    "peak_rss_mb": 25.0,
+    "per_box_panel_seconds_max": "2487/5375",
+    "per_box_panel_seconds_mean": "68729/150500"
+   },
+   "32": {
+    "peak_rss_mb": 25.0,
+    "per_box_panel_seconds_max": "48491/110000",
+    "per_box_panel_seconds_mean": "326327/770000"
+   },
+   "64": {
+    "peak_rss_mb": 25.0,
+    "per_box_panel_seconds_max": "307941/650000",
+    "per_box_panel_seconds_mean": "1029641/2275000"
+   }
+  },
+  "rule": "per_box_panel = max over sampled boxes of (data + certification seconds) / (P + 1); screen = measured total for the full 15x15 grid",
+  "screen_states": 84,
+  "screen_total_seconds": "5759/100"
+ },
+ "host": {
+  "cpu_brand": "Apple A18 Pro",
+  "executable": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+  "implementation": "CPython",
+  "machine": "arm64",
+  "memsize": "8589934592",
+  "ncpu": "6",
+  "node": "workstation.local",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.5"
+ },
+ "manufactured_weights": {
+  "K_e": "12 - 3/2 m",
+  "Khat_e": "8 - m",
+  "sub-solution": "1/2 + m/20"
+ },
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py": "fc88fb0dcc0f757d9ed42b08ecdd9e7ca2c65320181320f009390d67e3155741",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py": "c55e97b9e2dc626992d3fa25ef23833fcccee88e787a916aa02dc23c2f0ab1b2",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py": "6bd427f9e1c0b0da46810dd7a41259cf508031d8d72789147559584a26545177",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py": "dd611a71d1a24373b0631cb2e6e35381300da2c50535f37488068232f3f19a1b",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_procs.py": "1aa2d89a790ddfa4db0c3e7d2b8061093633809085cfa833774cd5641fa6c1c6",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py": "bd73b5b46766ca4272cdf5db3c7258e45e81599e712f9984cd03a5455cea9815"
+  },
+  "inputs": {},
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_cost.py",
+  "producer_sha256": "6a3ca12192b28f9d3a247dfe411f04c1377bb033410c2cead9c412b6f25d151a"
+ },
+ "raw": {
+  "panels": {
+   "128": {
+    "panels": 128,
+    "peak_rss_mb": 25.0,
+    "per_box": [
+     {
+      "box": [
+       "0",
+       "5/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 25.4634,
+      "data_seconds": 32.8616
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "15/16",
+       "5/4"
+      ],
+      "certification_seconds": 25.7613,
+      "data_seconds": 32.8602
+     },
+     {
+      "box": [
+       "5/2",
+       "45/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 26.4539,
+      "data_seconds": 32.334
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "5/4",
+       "25/16"
+      ],
+      "certification_seconds": 26.6163,
+      "data_seconds": 32.2798
+     },
+     {
+      "box": [
+       "45/16",
+       "25/8",
+       "5/16",
+       "5/8"
+      ],
+      "certification_seconds": 26.4676,
+      "data_seconds": 32.2975
+     },
+     {
+      "box": [
+       "65/32",
+       "35/16",
+       "15/16",
+       "35/32"
+      ],
+      "certification_seconds": 26.8032,
+      "data_seconds": 32.4872
+     },
+     {
+      "box": [
+       "85/32",
+       "45/16",
+       "0",
+       "5/32"
+      ],
+      "certification_seconds": 27.1427,
+      "data_seconds": 32.5453
+     }
+    ]
+   },
+   "32": {
+    "panels": 32,
+    "peak_rss_mb": 25.0,
+    "per_box": [
+     {
+      "box": [
+       "0",
+       "5/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 6.073,
+      "data_seconds": 7.2886
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "15/16",
+       "5/4"
+      ],
+      "certification_seconds": 6.0375,
+      "data_seconds": 7.2987
+     },
+     {
+      "box": [
+       "5/2",
+       "45/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 6.2666,
+      "data_seconds": 7.6028
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "5/4",
+       "25/16"
+      ],
+      "certification_seconds": 6.3984,
+      "data_seconds": 7.8415
+     },
+     {
+      "box": [
+       "45/16",
+       "25/8",
+       "5/16",
+       "5/8"
+      ],
+      "certification_seconds": 6.3098,
+      "data_seconds": 7.9333
+     },
+     {
+      "box": [
+       "65/32",
+       "35/16",
+       "15/16",
+       "35/32"
+      ],
+      "certification_seconds": 6.3956,
+      "data_seconds": 8.1517
+     },
+     {
+      "box": [
+       "85/32",
+       "45/16",
+       "0",
+       "5/32"
+      ],
+      "certification_seconds": 6.4279,
+      "data_seconds": 7.8727
+     }
+    ]
+   },
+   "64": {
+    "panels": 64,
+    "peak_rss_mb": 25.0,
+    "per_box": [
+     {
+      "box": [
+       "0",
+       "5/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 12.4355,
+      "data_seconds": 14.6606
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "15/16",
+       "5/4"
+      ],
+      "certification_seconds": 13.5861,
+      "data_seconds": 14.9807
+     },
+     {
+      "box": [
+       "5/2",
+       "45/16",
+       "0",
+       "5/16"
+      ],
+      "certification_seconds": 14.3156,
+      "data_seconds": 15.6161
+     },
+     {
+      "box": [
+       "0",
+       "5/16",
+       "5/4",
+       "25/16"
+      ],
+      "certification_seconds": 14.4183,
+      "data_seconds": 15.3757
+     },
+     {
+      "box": [
+       "45/16",
+       "25/8",
+       "5/16",
+       "5/8"
+      ],
+      "certification_seconds": 14.2717,
+      "data_seconds": 15.3034
+     },
+     {
+      "box": [
+       "65/32",
+       "35/16",
+       "15/16",
+       "35/32"
+      ],
+      "certification_seconds": 14.9965,
+      "data_seconds": 15.7976
+     },
+     {
+      "box": [
+       "85/32",
+       "45/16",
+       "0",
+       "5/32"
+      ],
+      "certification_seconds": 14.4132,
+      "data_seconds": 15.7572
+     }
+    ]
+   }
+  },
+  "screen": {
+   "states": 84,
+   "total_seconds": 57.59
+  }
+ },
+ "sample_boxes": [
+  [
+   "0",
+   "5/16",
+   "0",
+   "5/16"
+  ],
+  [
+   "0",
+   "5/16",
+   "15/16",
+   "5/4"
+  ],
+  [
+   "5/2",
+   "45/16",
+   "0",
+   "5/16"
+  ],
+  [
+   "0",
+   "5/16",
+   "5/4",
+   "25/16"
+  ],
+  [
+   "45/16",
+   "25/8",
+   "5/16",
+   "5/8"
+  ],
+  [
+   "65/32",
+   "35/16",
+   "15/16",
+   "35/32"
+  ],
+  [
+   "85/32",
+   "45/16",
+   "0",
+   "5/32"
+  ]
+ ],
+ "schema": "C11R_COST/2",
+ "sequential": {
+  "background_sample_period_seconds": 10.0,
+  "background_samples": 75,
+  "background_workers_seen": 0,
+  "campaign_workers_seen": 0,
+  "detector": "code/c11r_procs.py (revision 4)",
+  "foreign_python_max": 5,
+  "samples": [
+   {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "load_average": [
+     2.2,
+     2.21,
+     2.25
+    ],
+    "stage": "before",
+    "t": 1790266649.4,
+    "workers": []
+   },
+   {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "load_average": [
+     1.81,
+     2.11,
+     2.2
+    ],
+    "stage": "after P=32",
+    "t": 1790266747.3,
+    "workers": []
+   },
+   {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "load_average": [
+     2.35,
+     2.57,
+     2.42
+    ],
+    "stage": "after P=64",
+    "t": 1790266953.3,
+    "workers": []
+   },
+   {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "load_average": [
+     2.1,
+     2.02,
+     2.18
+    ],
+    "stage": "after P=128",
+    "t": 1790267365.7,
+    "workers": []
+   },
+   {
+    "foreign_python": 5,
+    "interpreters_seen": 7,
+    "load_average": [
+     1.65,
+     1.9,
+     2.12
+    ],
+    "stage": "after",
+    "t": 1790267423.3,
+    "workers": []
+   }
+  ],
+  "what_it_does_not_establish": "the absence of competing computation in general: foreign Python processes and other load are COUNTED, not excluded (the load average is recorded at every sample); work between samples, programs read from stdin or run interactively, imports by computed names, unreadable or non-.py wrapper sources, non-Python executables and other users or hosts are not recognised (the detector artifact's not_checked list)",
+  "what_it_establishes": "at every sample (before, between every stage, every 10 s in the background, after) no process that the recorded detector revision RECOGNISES as campaign work was running: a campaign script, -m of a campaign module, a -c / -Bc payload naming one, or a wrapper script whose argv names one or whose readable .py source (<= 1 MB) imports one"
+ },
+ "sha256": "ba72331bde04418a5fa781138f03de1883f75b84970faab8ba143eb6cb345046",
+ "wall_seconds": 774.1
+}

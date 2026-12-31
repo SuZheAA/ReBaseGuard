@@ -1,0 +1,794 @@
+{
+ "VALIDATION_CLASS": "PASS",
+ "block": "NON-TARGET [5/2, 5/2 + 108337/1250000]; scalar e = 5/2",
+ "checks": [
+  {
+   "detail": {
+    "enclosures": [
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -1.000429023635312e-76,
+      1.000429023635312e-76
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -1.4606263745075554e-74,
+      1.4606263745075554e-74
+     ],
+     [
+      3.0,
+      3.0
+     ]
+    ],
+    "target": [
+     1,
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   "id": "V1",
+   "name": "standard-normal moments are exactly 1, 0, 1, 0, 3",
+   "pass": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "h1": [
+       0.0013498980316304012,
+       0.0017879801261189694
+      ],
+      "in01": true,
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "h1": [
+       0.022750314151105892,
+       0.027853170805698563
+      ],
+      "in01": true,
+      "state": [
+       "3",
+       "1"
+      ]
+     },
+     {
+      "h1": [
+       0.9772498680518211,
+       0.9815409944656077
+      ],
+      "in01": true,
+      "state": [
+       "0",
+       "5"
+      ]
+     },
+     {
+      "h1": [
+       0.002361960236894473,
+       0.0031378781577484417
+      ],
+      "in01": true,
+      "state": [
+       "5",
+       "0"
+      ]
+     },
+     {
+      "h1": [
+       0.1586552545078747,
+       0.18053440024366402
+      ],
+      "in01": true,
+      "state": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "h1": [
+       0.0015944356153471588,
+       0.002124909391795228
+      ],
+      "in01": true,
+      "state": [
+       "23/5",
+       "0"
+      ]
+     },
+     {
+      "h1": [
+       0.00297976323505687,
+       0.0038685701742634223
+      ],
+      "in01": true,
+      "state": [
+       "1/4",
+       "1/4"
+      ]
+     }
+    ]
+   },
+   "id": "V2",
+   "name": "the alarm probability lies in [0, 1] uniformly over the block",
+   "pass": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "separation": -0.005067044334640582,
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "separation": -0.03997362190653574,
+      "state": [
+       "3",
+       "1"
+      ]
+     },
+     {
+      "separation": -0.004628962240745253,
+      "state": [
+       "0",
+       "5"
+      ]
+     },
+     {
+      "separation": -0.010169796540587743,
+      "state": [
+       "5",
+       "0"
+      ]
+     },
+     {
+      "separation": -0.041952763595478434,
+      "state": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "separation": -0.01512018571115037,
+      "state": [
+       "23/5",
+       "0"
+      ]
+     },
+     {
+      "separation": -0.00408551964639582,
+      "state": [
+       "1/4",
+       "1/4"
+      ]
+     }
+    ]
+   },
+   "id": "V3",
+   "name": "kernel/alarm identity holds uniformly over the block",
+   "pass": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "separation": -0.08726405917313337,
+      "state": [
+       "0",
+       "0"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.6735994844263095,
+      "state": [
+       "3",
+       "1"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.04470118260933503,
+      "state": [
+       "0",
+       "5"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.17607307644289363,
+      "state": [
+       "5",
+       "0"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.558237433096508,
+      "state": [
+       "2",
+       "2"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.26738907881267404,
+      "state": [
+       "23/5",
+       "0"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.0655400911822658,
+      "state": [
+       "1/4",
+       "1/4"
+      ],
+      "w": "const9"
+     },
+     {
+      "separation": -0.2597868226500362,
+      "state": [
+       "0",
+       "0"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -1.1168784954721078,
+      "state": [
+       "3",
+       "1"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.05349904393450155,
+      "state": [
+       "0",
+       "5"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.43399928869293425,
+      "state": [
+       "5",
+       "0"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.9132669168013348,
+      "state": [
+       "2",
+       "2"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.6000147355643959,
+      "state": [
+       "23/5",
+       "0"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.2265980873133685,
+      "state": [
+       "1/4",
+       "1/4"
+      ],
+      "w": "m_only"
+     },
+     {
+      "separation": -0.09374684647638891,
+      "state": [
+       "0",
+       "0"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.46927563666442784,
+      "state": [
+       "3",
+       "1"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.02167380761840264,
+      "state": [
+       "0",
+       "5"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.20069560630292482,
+      "state": [
+       "5",
+       "0"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.3708576506653446,
+      "state": [
+       "2",
+       "2"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.26907364132812,
+      "state": [
+       "23/5",
+       "0"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.08138816056741391,
+      "state": [
+       "1/4",
+       "1/4"
+      ],
+      "w": "mixed"
+     },
+     {
+      "separation": -0.16212596158248488,
+      "state": [
+       "0",
+       "0"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.9842047356158484,
+      "state": [
+       "3",
+       "1"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.10913945023943399,
+      "state": [
+       "0",
+       "5"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.6984671532660791,
+      "state": [
+       "5",
+       "0"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.8875106906422957,
+      "state": [
+       "2",
+       "2"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.8374722253089921,
+      "state": [
+       "23/5",
+       "0"
+      ],
+      "w": "deg2"
+     },
+     {
+      "separation": -0.1336420400346189,
+      "state": [
+       "1/4",
+       "1/4"
+      ],
+      "w": "deg2"
+     }
+    ]
+   },
+   "id": "V4",
+   "name": "atom decomposition K_e = Khat_e + atom (4 weights x 7 states)",
+   "pass": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "atom_window": true,
+      "predicted": true,
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "atom_window": true,
+      "predicted": true,
+      "state": [
+       "1/4",
+       "1/4"
+      ]
+     },
+     {
+      "atom_window": false,
+      "predicted": false,
+      "state": [
+       "1/2",
+       "1/2"
+      ]
+     },
+     {
+      "atom_window": false,
+      "predicted": false,
+      "state": [
+       "3/4",
+       "1/2"
+      ]
+     },
+     {
+      "atom_window": false,
+      "predicted": false,
+      "state": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "atom_window": false,
+      "predicted": false,
+      "state": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "atom_window": true,
+      "predicted": true,
+      "state": [
+       "0",
+       "9/10"
+      ]
+     }
+    ]
+   },
+   "id": "V5",
+   "name": "the atom window is non-empty exactly when p + m < 2K = 1",
+   "pass": true
+  },
+  {
+   "detail": {
+    "comparisons": 51,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "scalar": "5/2"
+   },
+   "id": "V6",
+   "name": "scalar collapse: a degenerate block reproduces C11 BIT FOR BIT",
+   "pass": true
+  },
+  {
+   "detail": {
+    "failures": [],
+    "probes": 12
+   },
+   "id": "V7",
+   "name": "the block enclosure contains the scalar result at every probed drift",
+   "pass": true
+  },
+  {
+   "detail": {
+    "Phi_increasing": true,
+    "phi_even": true,
+    "phi_peak": true,
+    "straddle": true
+   },
+   "id": "V8",
+   "name": "Phi increasing, phi even and peaked at 0, monomial extrema",
+   "pass": true
+  },
+  {
+   "detail": {
+    "narrow": [
+     6.7864676580368455,
+     6.918718781626236
+    ],
+    "wide": [
+     6.690584242361664,
+     6.9503710650117005
+    ]
+   },
+   "id": "V9",
+   "name": "a wider drift block gives a wider enclosure",
+   "pass": true
+  },
+  {
+   "detail": {
+    "16": 9.481169317271174,
+    "32": 9.233000359188672,
+    "8": 9.921150916242475
+   },
+   "id": "V10",
+   "name": "precision escalation: the box bound tightens monotonically with panels",
+   "pass": true
+  },
+  {
+   "detail": {
+    "comparisons": 32,
+    "max_abs_difference": 2.9108084906139924e-96
+   },
+   "id": "V11",
+   "name": "the factored box margin equals the REVIEWED kernel_box_upper_iv",
+   "pass": true
+  },
+  {
+   "detail": {
+    "A": "5909/1000",
+    "B": "951/1000",
+    "block": "NON-TARGET",
+    "config": [
+     3,
+     16
+    ],
+    "margin_one_step_below": -0.0003642541624131341,
+    "reviewed_margin": 0.00027017609433560666
+   },
+   "id": "V12",
+   "name": "the selector's choice certifies, and one grid step less violates a box",
+   "pass": true
+  },
+  {
+   "detail": {
+    "checks": 27,
+    "smallest_slack": 0.026573912883645877
+   },
+   "id": "V13",
+   "name": "the Khat_e box LOWER bound never exceeds the pointwise value",
+   "pass": true
+  },
+  {
+   "detail": {
+    "alpha": "69/200",
+    "beta": "27/1000",
+    "block": "NON-TARGET",
+    "certified": true,
+    "config": [
+     3,
+     16
+    ],
+    "float_d_at_atom_reference": {
+     "3233337/1250000": 0.9820852239034809,
+     "5/2": 0.9779091362427059,
+     "6358337/2500000": 0.9800909020481963
+    },
+    "gaps_reference_minus_alpha": {
+     "3233337/1250000": 0.6370852239034809,
+     "5/2": 0.632909136242706,
+     "6358337/2500000": 0.6350909020481963
+    },
+    "h_min": 0.0013498980316304012,
+    "inflated_by_one_tenth_certified": false,
+    "note": "the float reference is not rigorous (grid 41x41); it is a soundness check"
+   },
+   "id": "V14",
+   "name": "the D_lo sub-solution bound is certified, lies below an independent float d(atom) at every probed drift, and an inflated u fails",
+   "pass": true
+  },
+  {
+   "detail": {},
+   "id": "V15",
+   "name": "the Phi cache changes no bit",
+   "pass": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.222891336607505,
+      "direct": 2.222891336607505,
+      "kernel": "K",
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.483748173522483,
+      "direct": 2.428200626640659,
+      "kernel": "H",
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.1550111667712744,
+      "direct": 1.1550111667712744,
+      "kernel": "K",
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.3506537944575079,
+      "direct": 1.3089931342961396,
+      "kernel": "H",
+      "state": [
+       "0",
+       "0"
+      ]
+     },
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.326711297945743,
+      "direct": 2.319852160275317,
+      "kernel": "K",
+      "state": [
+       "5/14",
+       "15/14"
+      ]
+     },
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.326711297945743,
+      "direct": 2.319852160275317,
+      "kernel": "H",
+      "state": [
+       "5/14",
+       "15/14"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.2517626832439483,
+      "direct": 1.2471899247969973,
+      "kernel": "K",
+      "state": [
+       "5/14",
+       "15/14"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.2517626832439483,
+      "direct": 1.2471899247969973,
+      "kernel": "H",
+      "state": [
+       "5/14",
+       "15/14"
+      ]
+     },
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.739114838431183,
+      "direct": 2.739114838431183,
+      "kernel": "K",
+      "state": [
+       "5/2",
+       "0"
+      ]
+     },
+     {
+      "A": "12",
+      "B": "3/2",
+      "coefficient_form": 2.739114838431183,
+      "direct": 2.739114838431183,
+      "kernel": "H",
+      "state": [
+       "5/2",
+       "0"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.5286470756098387,
+      "direct": 1.5286470756098387,
+      "kernel": "K",
+      "state": [
+       "5/2",
+       "0"
+      ]
+     },
+     {
+      "A": "9",
+      "B": "1",
+      "coefficient_form": 1.5286470756098387,
+      "direct": 1.5286470756098387,
+      "kernel": "H",
+      "state": [
+       "5/2",
+       "0"
+      ]
+     }
+    ]
+   },
+   "id": "V16",
+   "name": "the pointwise coefficient form upper-bounds L, so the screen is conservative",
+   "pass": true
+  },
+  {
+   "detail": {
+    "at_beta": "3/500",
+    "block": "NON-TARGET",
+    "ceiling_alpha": 0.974762782544852,
+    "ceiling_to_reference_min": 0.992543985816705,
+    "float_reference_d_at_atom": {
+     "3233337/1250000": 0.9820852239034809,
+     "5/2": 0.9779091362427059,
+     "6358337/2500000": 0.9800909020481963
+    },
+    "grid": "15x15 on R",
+    "reading": "the ceiling is what the FAMILY can reach at the pointwise level; the gap between it and V14's certified alpha is box and panel loss at the coarse V14 configuration. Neither figure is a statement about cell 306.",
+    "states": 84,
+    "states_skipped_nonpositive_coefficient": 28,
+    "v14_alpha_below_ceiling": true,
+    "v14_certified_alpha": 0.345,
+    "v14_config": [
+     3,
+     16
+    ]
+   },
+   "id": "V17",
+   "name": "the D_lo family's own pointwise ceiling on NT bounds what V14 certified",
+   "pass": true
+  }
+ ],
+ "failed": [],
+ "provenance": {
+  "code_closure": {
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_certifier.py": "fc88fb0dcc0f757d9ed42b08ecdd9e7ca2c65320181320f009390d67e3155741",
+   "level4/closure_proofs/p5y_k5_tail_c11_n9_independent_certifier/code/c11_common.py": "c55e97b9e2dc626992d3fa25ef23833fcccee88e787a916aa02dc23c2f0ab1b2",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_boxdata.py": "6bd427f9e1c0b0da46810dd7a41259cf508031d8d72789147559584a26545177",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_common.py": "df853733230543539721e40e720c50355bd905dc9e571d9ccb93c1eec0d42f90",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_idrift.py": "dd611a71d1a24373b0631cb2e6e35381300da2c50535f37488068232f3f19a1b",
+   "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py": "b1ba30d7855849767421f44193e9baf3f13fd0d5784279b2f5143fc68e715138",
+   "level4/closure_proofs/p5y_k5_tail_c7_e2_lambda309/code/c7_gaussian.py": "bd73b5b46766ca4272cdf5db3c7258e45e81599e712f9984cd03a5455cea9815"
+  },
+  "inputs": {},
+  "producer": "level4/closure_proofs/p5y_k5_tail_c11r_n9_statement_alignment/code/c11r_validate.py",
+  "producer_sha256": "b1ba30d7855849767421f44193e9baf3f13fd0d5784279b2f5143fc68e715138"
+ },
+ "schema": "C11R_VALIDATION/3",
+ "seconds": 468.1,
+ "sha256": "4672d78ed804d4881896f02ff8348431879b0d33be49e554753009ea584dce21",
+ "why_non_target": "every check is drift-independent mathematics; running them off every open cell removes all contact with target-block quantities"
+}

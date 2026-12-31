@@ -1,0 +1,21 @@
+{
+ "mode": "post",
+ "origin": {
+  "r2": "0000000000000000000000000000000000000000",
+  "candidate": "0000000000000000000000000000000000000000",
+  "r1": "0000000000000000000000000000000000000000",
+  "main": "0000000000000000000000000000000000000000"
+ },
+ "protected_refs_on_origin": [],
+ "r2_tree": "684d8540db014d9b3009c5ac6f1811e1dd6ae4a5",
+ "checks": {
+  "candidate is a119e978": true,
+  "r1 unchanged": true,
+  "main unchanged": true,
+  "no protected ref on origin": true,
+  "local object a119e978 is a commit": true,
+  "r2 is exactly a119e978 (no new commit)": true,
+  "101ef2cb is an ancestor of r2": true
+ },
+ "ok": true
+}

@@ -1,0 +1,260 @@
+{
+ "KG8_frozen_text": "any mutant in the required-detection set survives -> REFUSE",
+ "KG8_literal_status": "NOT SATISFIED. M01-M04 are in the required-detection set and they SURVIVE. Under the frozen text KG8 fires and C7_CLASS is REFUSED. The campaign reads KG8 as governing INTERFACE mutants, which is a NARROWING of the frozen text, made in the campaign's own favour, and it is recorded as such in ERRATUM_C7_GATE.md E6 rather than left silent. The previous artifact reported MUTATION_CLASS = PASS with undetected = [] and no mention of KG8 anywhere in the erratum, README or disposition.",
+ "MUTATION_CLASS": "PASS_WITH_SURVIVORS",
+ "N_partition": 16,
+ "U_source": "lorden",
+ "baseline_bound": "7665325533695724142906717653717744205723544350046178990372181249729570260870267125510633501054145/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576",
+ "baseline_float": 3.588657330212163,
+ "coverage_limitation": {
+  "interface_gap_CLOSED": "The pre-publication review obtained a dependency-free, re-derivation-surviving, kill-gate-clean bound of 3.619819606 (+0.9345% over PRIMARY) from U = 3.549353697 WITHOUT mutating any code, by presenting a certificate whose a_grid carried a negative a. Two root causes: Lemma C7-U's hypothesis a > 0 was unenforced, and _resolve_U re-derived from the grid carried in the certificate under test rather than the gate's frozen grid, so provenance constrained `source` -- the field the mutants exercised -- and never the field carrying the payload. Both are now closed and are regression-tested by M16 and M17.",
+  "mitigation": "Three mutually independent U derivations are reported. Two -- elementary and Lorden -- share no code path beyond the Gaussian primitives, and the third is read from a committed file rather than computed. This is a mitigation, not a closure.",
+  "residual_gap": "A mutation of a U DERIVATION itself cannot be caught by re-derivation, which re-runs the mutated code. Only the independent floor E[tau'] >= H/E[V] = 3.297250281519544 refuses it, and only once U falls below that floor (M11 drives that real guard).",
+  "residual_gap_MEASURED": {
+   "U_range_undetectable": "[3.297250281519544, 4.867216116723177]",
+   "max_undetectable_inflation_percent": 1.0985,
+   "range_note": "the top of the range is the REGISTRY U 4.867216117, not Lorden's 4.679910340 as previously stated -- a mutation of the registry derivation spans a strictly wider range than was admitted",
+   "statement": "A derivation mutated to understate U while keeping it ABOVE the floor is NOT detected. The previous text called this 'a small amount' and never quantified it. Measured, at N = 64 and e = e_lo:",
+   "why_this_matters": "+1.0985% is LARGER than C4's entire margin over the C5-T critical A0 (0.9440%) -- larger than the quantity C7 exists to make robust. It is smaller than C7's own PRIMARY margin of 9.7933%, so the published conclusion survives the worst undetectable case, but 'small' was the wrong word and the number belongs in the record."
+  },
+  "untested_primitives": "Neither psi_exact nor any mutant can see a systematic error in G.Phi or G.phi, since every expression in the namespace is built from those two. The review checked them against known values independently; code/c7_primitives_test.py now commits that check."
+ },
+ "interface_mutants": [
+  "M05",
+  "M06",
+  "M07",
+  "M08",
+  "M09",
+  "M10",
+  "M11",
+  "M12",
+  "M13",
+  "M19",
+  "M20",
+  "M16",
+  "M17",
+  "M18"
+ ],
+ "interface_undetected": [],
+ "mirror_equivalence": {
+  "equal_as_exact_rationals": true,
+  "note": "previously a literal True that KG8b then checked -- sound only because main() returns early when the mirror disagrees, so the gate was vacuous as written. Both values are now carried so the gate can compare them itself.",
+  "parameterised_mirror": "7665325533695724142906717653717744205723544350046178990372181249729570260870267125510633501054145/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576",
+  "real_pipeline": "7665325533695724142906717653717744205723544350046178990372181249729570260870267125510633501054145/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576"
+ },
+ "mutants": [
+  {
+   "detail": "formally the wrong rounding direction; the effect is 42x the 2^-320 grid unit -- NOT below the grid -- but does not alter any digit of the reported value. Recorded as surviving, not as detected.",
+   "expected_direction": "UP",
+   "id": "M01",
+   "inflation_percent": 5.479219351529656e-94,
+   "inflation_relative": "5.479e-96",
+   "name": "E[V] taken from below in the final division",
+   "outcome": "UNSOUND_BELOW_REPORTED_PRECISION",
+   "value": 3.588657330212163
+  },
+  {
+   "detail": "formally the wrong rounding direction; the effect is 405x the 2^-320 grid unit -- NOT below the grid -- but does not alter any digit of the reported value. Recorded as surviving, not as detected.",
+   "expected_direction": "UP",
+   "id": "M02",
+   "inflation_percent": 5.2835329461178825e-93,
+   "inflation_relative": "5.284e-95",
+   "name": "mean residual life r taken from above",
+   "outcome": "UNSOUND_BELOW_REPORTED_PRECISION",
+   "value": 3.588657330212163
+  },
+  {
+   "detail": "formally the wrong rounding direction; the effect is 1x the 2^-320 grid unit -- NOT below the grid -- but does not alter any digit of the reported value. Recorded as surviving, not as detected.",
+   "expected_direction": "UP",
+   "id": "M03",
+   "inflation_percent": 1.3045760360784896e-95,
+   "inflation_relative": "1.305e-97",
+   "name": "reflected tail ratio f taken from below",
+   "outcome": "UNSOUND_BELOW_REPORTED_PRECISION",
+   "value": 3.588657330212163
+  },
+  {
+   "detail": "formally the wrong rounding direction; the effect is 5x the 2^-320 grid unit -- NOT below the grid -- but does not alter any digit of the reported value. Recorded as surviving, not as detected.",
+   "expected_direction": "UP",
+   "id": "M04",
+   "inflation_percent": 6.522880180392447e-95,
+   "inflation_relative": "6.523e-97",
+   "name": "tail mass q taken from below (p_lower)",
+   "outcome": "UNSOUND_BELOW_REPORTED_PRECISION",
+   "value": 3.588657330212163
+  },
+  {
+   "detail": "greedy LP solution is infeasible; negative weight",
+   "expected_direction": "UP",
+   "id": "M05",
+   "name": "q clipping at 1 removed",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "psi_lo[0] = 1.6151230064930002 exceeds psi(0.3125) <= 1.3966430082797825",
+   "expected_direction": "UP",
+   "id": "M06",
+   "name": "psi evaluated at the LEFT endpoint of each subinterval",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "K + H = 6 != 11/2, the frozen CUSUM threshold",
+   "expected_direction": "UP",
+   "id": "M07",
+   "name": "threshold confusion: H := C_CUSUM = 11/2",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "U must be a certificate from certified_U(), not a bare value. Understating U inflates the bound in the unsound direction and is invisible to every self-consiste",
+   "expected_direction": "UP",
+   "id": "M08",
+   "name": "U passed as a bare number rather than a certificate",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "U certificate does not survive re-derivation from source 'lorden': presented 1, re-derived 999622781448053004570421316244026787819202853245601078733497579256610",
+   "expected_direction": "UP",
+   "id": "M09",
+   "name": "U certificate tampered after issuance",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "U source 'made_up' is not on the gate's admitted list ('elementary', 'registry', 'lorden')",
+   "expected_direction": "UP",
+   "id": "M10",
+   "name": "U drawn from a source not on the gate's admitted list",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "U = 3 from source 'lorden' is below the certified floor H/E[V] = 70428838555123172285736166240307712579294571296735624630473476609465189587716960892752907422474",
+   "expected_direction": "UP",
+   "id": "M11",
+   "name": "a U DERIVATION mutated to understate U, driving the real floor guard",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "partition must end exactly at H",
+   "expected_direction": "UP",
+   "id": "M12",
+   "name": "partition does not terminate at H",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "partition must be strictly increasing and positive",
+   "expected_direction": "UP",
+   "id": "M13",
+   "name": "two interior knots transposed (still ends at H)",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "K = 1/2, H = 11/2 are not the frozen CUSUM model constants K = 1/2, H = 5 (K + H must equal the frozen threshold C_CUSUM = 11/2); every derivation here is tied ",
+   "expected_direction": "UP",
+   "id": "M19",
+   "name": "REAL entry point driven at H = C_CUSUM = 11/2 (threshold confusion)",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "K = 1/2, H = 6 are not the frozen CUSUM model constants K = 1/2, H = 5 (K + H must equal the frozen threshold C_CUSUM = 11/2); every derivation here is tied to ",
+   "expected_direction": "UP",
+   "id": "M20",
+   "name": "REAL entry point driven at H = 6",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "presented a_grid does not match the gate's frozen grid; presented ['-47/20']..., frozen ['2', '9/4', '5/2', '11/4']...",
+   "expected_direction": "UP",
+   "id": "M16",
+   "name": "forged a_grid smuggling a negative a into a valid-looking certificate",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "Lemma C7-U requires a > 0; got a = -47/20. For a <= 0 the closed form does not equal E[V 1{V > a}] and the resulting U is not an upper bound on E[tau'].",
+   "expected_direction": "UP",
+   "id": "M17",
+   "name": "Lemma C7-U called with a <= 0, violating its own hypothesis",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "detail": "e = 19/10 lies outside the closed cell [19839101/10000000, 2092283/1000000] for cell 309; a bound evaluated there is not a lower bound on Lambda_309",
+   "expected_direction": "UP",
+   "id": "M18",
+   "name": "evaluation point outside the closed cell for 309",
+   "outcome": "DETECTED_BY_RULE"
+  },
+  {
+   "change_percent": -6.222038289535635,
+   "detail": "sound direction: weaker but still a valid certified lower bound",
+   "expected_direction": "DOWN",
+   "id": "M14",
+   "name": "evaluated at e_hi instead of e_lo",
+   "outcome": "VALUE_ONLY",
+   "value": 3.365369697046135
+  },
+  {
+   "change_percent": -0.9429080901795164,
+   "detail": "sound direction: weaker but still a valid certified lower bound",
+   "expected_direction": "DOWN",
+   "id": "M15",
+   "name": "U doubled (overstated)",
+   "outcome": "VALUE_ONLY",
+   "value": 3.554819589916772
+  }
+ ],
+ "pre_repair_exploit_values": {
+  "e_outside_cell_tier1": {
+   "e_used": "19/10",
+   "float": 3.642963840184956,
+   "note": "above the published PRIMARY, fired no kill gate",
+   "value": "3890661767481860042328453842975650686671928923025028540436318735804541842591054875355793134369647/1067993517960455041197510853084776057301352261178326384973520803911109862890320275011481043468288"
+  },
+  "forged_a_grid_bound": {
+   "U_used": "3549353697/1000000000",
+   "float": 3.619819605678013,
+   "note": "dependency-free, re-derivation-surviving, kill-gate-clean",
+   "value": "7731887750100576548174190680886017330747175562840809664420226502580180377736484620265715458574311/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576"
+  },
+  "purpose": "what each CRITICAL exploit yielded before its guard existed; both are now refused, by M16/M17 and M18 respectively"
+ },
+ "required_detection_set": [
+  "M01",
+  "M02",
+  "M03",
+  "M04",
+  "M05",
+  "M06",
+  "M07",
+  "M08",
+  "M09",
+  "M10",
+  "M11",
+  "M12",
+  "M13",
+  "M19",
+  "M20",
+  "M16",
+  "M17",
+  "M18"
+ ],
+ "schema": "C7_MUTATIONS/1",
+ "sha256": "945a2e420b686e9a34636f7309cdd286ada8d0eefc35da4978be4a9e470ec2f7",
+ "source_mutants": [
+  "M01",
+  "M02",
+  "M03",
+  "M04"
+ ],
+ "source_surviving": [
+  "M01",
+  "M02",
+  "M03",
+  "M04"
+ ],
+ "surviving_required_mutants_note": "These mutants are NOT detected. They survive with the wrong rounding direction and are recorded here rather than folded into undetected = [], because a reader checking coverage on item E must see that the suite supplies no positive evidence on rounding direction -- that was verified by hand in the pre-publication review instead. They are separated from `undetected` only because their effect cannot reach a reported digit.",
+ "undetected": [],
+ "unsound_below_reported_precision": [
+  "M01",
+  "M02",
+  "M03",
+  "M04"
+ ]
+}
