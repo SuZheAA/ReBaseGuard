@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-16T02:14:10.2645653Z",
+  "scope": "ONE_READ_ONLY_COUNTER_METADATA_AND_EXISTING_SCHEDULER_EVENT_QUERY",
+  "elevated": false,
+  "categories": [
+    {
+      "name": "Hyper-V Hypervisor Logical Processor",
+      "instance_names": [],
+      "count": 0,
+      "error": null
+    },
+    {
+      "name": "Hyper-V Hypervisor Root Virtual Processor",
+      "instance_names": [],
+      "count": 0,
+      "error": null
+    },
+    {
+      "name": "Hyper-V Hypervisor Virtual Processor",
+      "instance_names": [],
+      "count": 0,
+      "error": null
+    }
+  ],
+  "last_scheduler_event": {
+    "id": 2,
+    "record_id": 538133,
+    "utc": "2026-10-16T00:02:34.2836607Z",
+    "message": "虚拟机监控程序计划程序类型为 0x4。",
+    "xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Hyper-V-Hypervisor' Guid='{52fc89f8-995e-434c-a91e-199986449890}'/><EventID>2</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x8000400000000000</Keywords><TimeCreated SystemTime='2026-10-16T00:02:34.2836607Z'/><EventRecordID>538133</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>WORKSTATION</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='SchedulerType'>0x4</Data></EventData></Event>"
+  },
+  "sampling_started": false,
+  "policy_changed": false
+}

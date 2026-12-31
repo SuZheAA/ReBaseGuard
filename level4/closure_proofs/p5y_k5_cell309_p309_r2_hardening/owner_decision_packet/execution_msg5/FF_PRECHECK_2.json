@@ -1,0 +1,33 @@
+{
+ "mode": "pre",
+ "origin": {
+  "r2": "0000000000000000000000000000000000000000",
+  "candidate": "0000000000000000000000000000000000000000",
+  "r1": "0000000000000000000000000000000000000000",
+  "main": "0000000000000000000000000000000000000000"
+ },
+ "protected_refs_on_origin": [],
+ "range_commits": [
+  "0000000000000000000000000000000000000000",
+  "0000000000000000000000000000000000000000"
+ ],
+ "range_paths": [
+  "level4/closure_proofs/p5y_k5_cell309_p309_r2/code/p309_qualify.py",
+  "level4/closure_proofs/p5y_k5_cell309_p309_r2/code/p309_topology_drill.py",
+  "level4/closure_proofs/p5y_k5_cell309_p309_r2/config/SCANNER_ALLOWANCE_P309.json",
+  "level4/closure_proofs/p5y_k5_cell309_p309_r2/governance/R2_REPIN_LIST_SUPPLEMENT_5.json"
+ ],
+ "checks": {
+  "candidate is a119e978": true,
+  "r1 unchanged": true,
+  "main unchanged": true,
+  "no protected ref on origin": true,
+  "local object a119e978 is a commit": true,
+  "r2 is exactly 101ef2cb": true,
+  "101ef2cb is an ancestor of a119e978 (fast-forward)": true,
+  "range is exactly the two reviewed commits": true,
+  "range is exactly the four reviewed paths": true,
+  "no local branch named r2 yet": false
+ },
+ "ok": false
+}
